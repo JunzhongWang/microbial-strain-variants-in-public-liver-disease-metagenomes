@@ -246,7 +246,7 @@ Qin cases with a non-negative deposited MELD score (n = 123) or a Child–Pugh c
 
 ### Linkage disequilibrium and haplotype structure of candidate top sites
 
-For the eight strongest LMM sites of each Qin species, dosages were taken from the Qin dosage matrix for samples genotyped at both sites and pairwise Pearson r computed without imputation; contig identity, contig positions and distances came from the variant dictionary, and sites were clustered in 1-kb windows. Read-backed phasing was not attempted: the short-read GT-Pro genotypes at 5–15× per-site coverage do not link sites whose dosages are already perfectly correlated, so LD is reported as dosage correlation and a shared haplotype is inferred only where r ≈ 1 on the same contig (`m3_snv/scripts/extra_ld_top_sites.py`).
+For the eight strongest LMM sites of each Qin species, dosages were taken from the Qin dosage matrix for samples genotyped at both sites and pairwise Pearson r computed without imputation; contig identity, contig positions and distances came from the variant dictionary, and sites were clustered in 1-kb windows. Read-backed phasing was not attempted: the short-read GT-Pro genotypes at 5–15× per-site coverage do not link sites whose dosages are already perfectly correlated, so LD is reported as dosage correlation and a shared haplotype is inferred only where r ≈ 1 on the same contig (`m3_snv/scripts/extra_ld_equiv_tax_v16.py`).
 
 ### Taxonomy
 
@@ -268,7 +268,7 @@ GT-Pro (genotyping; 17); fastp (trimming; 27); GEMMA 0.98.5 (site-level LMM; 18)
 
 ## Data availability
 
-All sequencing data are public: Qin 2014 (NCBI Sequence Read Archive [SRA]/ENA BioProject PRJEB6337 as deposited by the original authors; 10), Loomba 2017 (NCBI SRA as deposited; 14), and the EPoS metagenomes (ENA PRJEB55534; 16). Processed dosage matrices, per-species callability tables, permutation outputs, the sensitivity layers, equivalence bounds, dense planning subsamples, matching-sensitivity and shrinkage outputs (`m3_snv/results/v3_20261223/`, `m3_snv/results/v16/`) and all analysis scripts are provided as supplementary data files and are also contained in `m3_snv/scripts/` and `m3_snv/aws/`; a versioned archival copy with a persistent DOI will be deposited in a public repository before publication.
+All sequencing data are public: Qin 2014 (NCBI Sequence Read Archive [SRA]/ENA BioProject PRJEB6337 as deposited by the original authors; 10), Loomba 2017 (NCBI SRA as deposited; 14), and the EPoS metagenomes (ENA PRJEB55534; 16). Processed dosage matrices, per-species callability tables, permutation outputs, the sensitivity layers, equivalence bounds, dense planning subsamples, matching-sensitivity and shrinkage outputs (`m3_snv/results/v3_20261223/`, `m3_snv/results/v16/`) and all analysis scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v3.0.1) and archived at Zenodo (DOI 10.5281/zenodo.25568363).
 
 ---
 

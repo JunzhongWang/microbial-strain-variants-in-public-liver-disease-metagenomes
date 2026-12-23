@@ -293,6 +293,23 @@ chk('Qin sites>=200 gate equals baseline and is named',
     and has('The ≥200 used-sites gate reproduced the baseline (31 species, 8 nominal)'),
     '31/8 same p', (_g['n'], _g['nominal']))
 
+# --- 2026-12-23 22:xx: public archive URL/DOI and machine-path cleanup ---
+chk('Data availability gives GitHub repo + tag and Zenodo concept DOI',
+    has('https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes')
+    and has('tag v3.0.1') and '10.5281/zenodo.25568363' in md and re.search(r'10\.5281/zenodo\.\d+', md) is not None
+    and 'will be deposited' not in md and 'persistent DOI' not in md, 'GitHub+Zenodo DOI')
+chk('main text has no /mnt paths and correct LD script name',
+    '/mnt/' not in md and 'extra_ld_equiv_tax_v16.py' in md and 'extra_ld_top_sites.py' not in md
+    and os.path.exists(os.path.join(ROOT, 'scripts/extra_ld_equiv_tax_v16.py')), 'extra_ld_equiv_tax_v16.py')
+_s17 = open(os.path.join(T, 'Table_S8_reproducibility.tsv'), encoding='utf-8').read()
+chk('Table S17 has no machine paths or Cloud archive references',
+    '/mnt/' not in _s17 and 'Cloud archive' not in _s17 and 'salvaged_data' not in _s17
+    and _s17.count('Archived working copy (MD5-verified); available from the corresponding author on request.') == 10,
+    '10 archived-copy rows')
+chk('cover letter data availability updated to archive',
+    'will be archived in a public repository' not in cl and 'tag v3.0.1' in cl
+    and re.search(r'10\.5281/zenodo\.\d+', cl) is not None, 'CL archive')
+
 out = pd.DataFrame(checks)
 out.to_csv(os.path.join(V3, 'number_audit_v3.tsv'), sep='\t', index=False)
 print(out.to_string())

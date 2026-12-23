@@ -17,7 +17,7 @@ We assessed three public chronic-liver-disease cohorts — a Chinese cirrhosis c
 
 We believe this is a needed "what is measurable" paper for the field: it pairs a negative result with a positive, usable design rule, and documents a selection-bias mechanism — a coverage gate used for sample selection manufactured 15 spurious Bonferroni hits in our first design — that others working with shallow metagenomes are likely to encounter. Our intent is complementary to, not critical of, earlier strain-level reports: we state explicitly where the arithmetic of prior findings stands and where the limits lie.
 
-All sequencing data are public. Processed matrices, permutation outputs and analysis scripts are provided as supplementary data files and will be archived in a public repository with a persistent DOI before publication. The manuscript is not published and is not under consideration elsewhere; all authors have approved the submission and declare no competing interests.
+All sequencing data are public. Processed matrices, permutation outputs and analysis scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v3.0.1) and archived at Zenodo (DOI 10.5281/zenodo.25568363). The manuscript is not published and is not under consideration elsewhere; all authors have approved the submission and declare no competing interests.
 
 The manuscript is 4,672 words excluding Materials and Methods, references, tables and figure legends (abstract 197 words; Importance 124 words), within the mSystems Research Article limits.
 

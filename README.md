@@ -1,10 +1,11 @@
-# m3_snv — analysis code and derived data (release v3.0.0)
+# m3_snv — analysis code and derived data (release v3.0.1)
 
 Companion repository for the manuscript **“A detectability boundary for microbial strain
 variants in public liver disease metagenomes”** (submitted to *mSystems*, 2026).
 
-Release: `v3.0.0` (2026-12-23). This release matches the numbers reported in the v3.0
-manuscript (237 unique Qin subjects; 86 Loomba; 170 EPoS).
+Release: `v3.0.1` (2026-12-23). This release matches the numbers reported in the v3.0
+manuscript (237 unique Qin subjects; 86 Loomba; 170 EPoS) and supersedes `v3.0.0`,
+whose archived snapshot predated the final Data-availability, Table S17 and audit edits.
 
 ## What the study does
 
@@ -32,7 +33,7 @@ m3_snv/
                         ec2/   (site-level LMM summary, sensitivity layers, matching)
                         severity/ (exploratory severity associations)
                         inputs/ (primary metadata and coverage tables)
-                        number_audit_v3.tsv  (101/101 PASS)
+                        number_audit_v3.tsv  (105/105 PASS)
     v16/                threshold, matching, equivalence and planning sensitivities
     v15_20261222/       canonical Qin species table copied into the v3 analysis
     qin_extra_20261222/ batch/positive-control/permutation extras
@@ -51,12 +52,14 @@ Three intermediate dosage matrices are omitted from the Git repository for size:
 `results/v3_20261223/inputs/qin_targets_dosage_primary.tsv` (~55 MB),
 `results/v3_20261223/inputs/qin32_targets_dosage_primary.tsv` (~152 MB) and
 `results/qin_extra_20261222/qin_targets_dosage.tsv` (~141 MB). They are included in the
-archived release (Zenodo) and can be regenerated with the scripts in `aws/`.
+archived Zenodo release as three xz-compressed files in the same record
+(`qin_targets_dosage_primary.tsv.xz`, `qin32_targets_dosage_primary.tsv.xz`,
+`qin_targets_dosage.tsv.xz`) and can be regenerated with the scripts in `aws/`.
 
 ## Number audit
 
 ```bash
-python3 m3_snv/scripts/check_numbers_v3.py      # expects 101 PASS / 0 FAIL
+python3 m3_snv/scripts/check_numbers_v3.py      # expects 105 PASS / 0 FAIL
 ```
 
 The audit recomputes key numbers from the result tables and JSON files and checks every
@@ -79,6 +82,7 @@ Python 3.13 (`numpy`, `pandas`, `scipy`, `matplotlib`, `reportlab`, `pymupdf`), 
 
 ## Archiving and citation
 
-Archived release: Zenodo DOI to be inserted upon deposit
-(concept DOI will resolve to all versions). Please cite the manuscript and the archived
-release.
+Archived release: https://doi.org/10.5281/zenodo.25568363
+(concept DOI, resolves to the latest version; v3.0.1 = 10.5281/zenodo.25571177, v3.0.0 =
+10.5281/zenodo.25568364). Code repository: https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes
+(tag `v3.0.1`). Please cite the manuscript and the archived release.

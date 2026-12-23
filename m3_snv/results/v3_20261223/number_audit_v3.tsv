@@ -100,3 +100,7 @@ cover letter uses assess, no audit	PASS	CL assess
 Methods states upper-tail binomial test for nominal excess	PASS	upper tail	
 Methods states HiSeq/same-block binomial tests were two-sided	PASS	two-sided	
 Qin sites>=200 gate equals baseline and is named	PASS	31/8 same p	('31', '8')
+Data availability gives GitHub repo + tag and Zenodo concept DOI	PASS	GitHub+Zenodo DOI	
+main text has no /mnt paths and correct LD script name	PASS	extra_ld_equiv_tax_v16.py	
+Table S17 has no machine paths or Cloud archive references	PASS	10 archived-copy rows	
+cover letter data availability updated to archive	PASS	CL archive	
