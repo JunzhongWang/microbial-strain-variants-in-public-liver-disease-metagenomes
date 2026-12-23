@@ -1,0 +1,32 @@
+{
+ "n_canonical": 203,
+ "canon_nominal": 28,
+ "hiseq": {
+  "n_tested": 182,
+  "nominal": 18,
+  "min_p": 0.0011499425028748563,
+  "binom_p": 0.0056655968150963855,
+  "median_pairs": 54.0
+ },
+ "sameblock": {
+  "n_tested": 135,
+  "nominal": 12,
+  "min_p": 0.0039998000099995,
+  "binom_p": 0.04665131372001258,
+  "median_pairs": 39.0
+ },
+ "rho_T_canon_vs_hiseq": 0.955,
+ "n_both_nominal_canon_hiseq": 15,
+ "rho_T_canon_vs_sameblock": 0.851,
+ "n_both_nominal_canon_sameblock": 4,
+ "rho_T_vs_disc_block_frac": 0.033,
+ "rho_p_vs_disc_block_frac": 0.099,
+ "n_pairs_platform_discordant_species": 203,
+ "rho_T_vs_disc_platform_frac": 0.162,
+ "canonical_exp05": 10.2,
+ "canonical_ratio": 2.76,
+ "hiseq_exp05": 9.1,
+ "hiseq_ratio": 1.98,
+ "sameblock_exp05": 6.8,
+ "sameblock_ratio": 1.78
+}

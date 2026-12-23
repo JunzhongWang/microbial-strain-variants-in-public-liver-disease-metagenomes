@@ -1,0 +1,14 @@
+{
+ "cohort": "qin",
+ "species": "102438",
+ "nperm": 20000,
+ "draws": 20,
+ "sites_used": 4000,
+ "samples": 237,
+ "cases": 123,
+ "ctrls": 114,
+ "T_before": 0.002369934692978859,
+ "null_p95_T": 0.0029369427356868982,
+ "null_p95_delta_f": 0.05419356729065635,
+ "seed": 20261222
+}

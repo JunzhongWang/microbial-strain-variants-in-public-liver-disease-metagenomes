@@ -1,0 +1,6 @@
+written docs/submission/pdf/M3A_manuscript_v3.0.pdf
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+written docs/submission/pdf/M3A_Supplementary_Materials_v3.0.pdf
+written docs/submission/word/M3A_manuscript_v3.0.docx
+written docs/submission/word/M3A_manuscript_v3.0_line_numbers.docx line_numbers= True footer rId= rId15

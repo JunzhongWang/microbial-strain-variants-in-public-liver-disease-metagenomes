@@ -1,0 +1,238 @@
+run_id	primary	study	sample_code	sample_alias	disease_status	outcome_binary	sex	age	bmi	child_pugh	meld	subset
+ERR527006	yes	QinG_2014	HV1	Qin_2014_liver_cirrhosis.HV1S_Validation	CTR	0	male	43	20.94			Validation
+ERR527009	yes	QinG_2014	HV11	Qin_2014_liver_cirrhosis.HV11S_Validation	CTR	0	male	34	22.86			Validation
+ERR527010	yes	QinG_2014	HV12	Qin_2014_liver_cirrhosis.HV12S_Validation	CTR	0	male	60	23.36			Validation
+ERR527014	yes	QinG_2014	HV14	Qin_2014_liver_cirrhosis.HV14S_Validation	CTR	0	male	35	26.89			Validation
+ERR527022	yes	QinG_2014	HV19	Qin_2014_liver_cirrhosis.HV19S_Validation	CTR	0	male	49	23.66			Validation
+ERR527028	yes	QinG_2014	HV23	Qin_2014_liver_cirrhosis.HV23S_Validation	CTR	0	male	38	24.16			Validation
+ERR527029	yes	QinG_2014	HV24	Qin_2014_liver_cirrhosis.HV24S_Validation	CTR	0	male	49	25.95			Validation
+ERR527032	yes	QinG_2014	HV27	Qin_2014_liver_cirrhosis.HV27S_Validation	CTR	0	male	35	25.19			Validation
+ERR527035	yes	QinG_2014	HV3	Qin_2014_liver_cirrhosis.HV3S_Validation	CTR	0	female	46	21.3			Validation
+ERR527040	yes	QinG_2014	HV5	Qin_2014_liver_cirrhosis.HV5S_Validation	CTR	0	male	53	23.53			Validation
+ERR527046	yes	QinG_2014	HD-10	Qin_2014_liver_cirrhosis.HD-10S_Discovery	CTR	0	female	40	20.2			Discovery
+ERR527047	yes	QinG_2014	HD-11	Qin_2014_liver_cirrhosis.HD-11S_Discovery	CTR	0	female	38	19.95			Discovery
+ERR527056	yes	QinG_2014	HD-17	Qin_2014_liver_cirrhosis.HD-17S_Discovery	CTR	0	male	46	23.05			Discovery
+ERR527059	yes	QinG_2014	HD-18	Qin_2014_liver_cirrhosis.HD-18S_Discovery	CTR	0	male	43	22.31			Discovery
+ERR527062	yes	QinG_2014	HD-2	Qin_2014_liver_cirrhosis.HD-2S_Discovery	CTR	0	female	46	20.83			Discovery
+ERR527064	yes	QinG_2014	HD-21	Qin_2014_liver_cirrhosis.HD-21S_Discovery	CTR	0	male	37	22.66			Discovery
+ERR527067	yes	QinG_2014	HD-24	Qin_2014_liver_cirrhosis.HD-24S_Discovery	CTR	0	male	36	20.7			Discovery
+ERR527068	yes	QinG_2014	HD-25	Qin_2014_liver_cirrhosis.HD-25S_Discovery	CTR	0	female	49	22.89			Discovery
+ERR527078	yes	QinG_2014	HD-32	Qin_2014_liver_cirrhosis.HD-32S_Discovery	CTR	0	female	54	22.72			Discovery
+ERR527082	yes	QinG_2014	HD-36	Qin_2014_liver_cirrhosis.HD-36S_Discovery	CTR	0	female	32	20.32			Discovery
+ERR527084	yes	QinG_2014	HD-37	Qin_2014_liver_cirrhosis.HD-37S_Discovery	CTR	0	female	45	20.17			Discovery
+ERR527089	yes	QinG_2014	HD-40	Qin_2014_liver_cirrhosis.HD-40S_Discovery	CTR	0	male	41	20.57			Discovery
+ERR527098	yes	QinG_2014	HD-46	Qin_2014_liver_cirrhosis.HD-46S_Discovery	CTR	0	male	35	24.06			Discovery
+ERR527103	yes	QinG_2014	HD-49	Qin_2014_liver_cirrhosis.HD-49S_Discovery	CTR	0	female	41	20.83			Discovery
+ERR527112	yes	QinG_2014	HD-55	Qin_2014_liver_cirrhosis.HD-55S_Discovery	CTR	0	male	37	22.04			Discovery
+ERR527115	yes	QinG_2014	HD-57	Qin_2014_liver_cirrhosis.HD-57S_Discovery	CTR	0	male	32	20.9			Discovery
+ERR527118	yes	QinG_2014	HD-59	Qin_2014_liver_cirrhosis.HD-59S_Discovery	CTR	0	female	23	22.91			Discovery
+ERR527121	yes	QinG_2014	HD-60	Qin_2014_liver_cirrhosis.HD-60S_Discovery	CTR	0	male	34	20.52			Discovery
+ERR527142	yes	QinG_2014	LD-10	Qin_2014_liver_cirrhosis.LD-10S_Discovery	liver cirrhosis	1	female	45	24.03	7.0	-0.8	Discovery
+ERR527143	yes	QinG_2014	LD-11	Qin_2014_liver_cirrhosis.LD-11S_Discovery	liver cirrhosis	1	male	51	23.66	5.0	0.3	Discovery
+ERR527147	yes	QinG_2014	LD-14	Qin_2014_liver_cirrhosis.LD-14S_Discovery	liver cirrhosis	1	female	74	19.43	6.0	0.1	Discovery
+ERR527159	yes	QinG_2014	LD-22	Qin_2014_liver_cirrhosis.LD-22S_Discovery	liver cirrhosis	1	female	55	22.86	7.0	8.3	Discovery
+ERR527168	yes	QinG_2014	LD-27	Qin_2014_liver_cirrhosis.LD-27S_Discovery	liver cirrhosis	1	male	55	20.2	12.0	14.5	Discovery
+ERR527171	yes	QinG_2014	LD-29	Qin_2014_liver_cirrhosis.LD-29S_Discovery	liver cirrhosis	1	male	44	25.51	5.0	4.4	Discovery
+ERR527175	yes	QinG_2014	LD-30	Qin_2014_liver_cirrhosis.LD-30S_Discovery	liver cirrhosis	1	male	64	23.88	8.0	11.6	Discovery
+ERR527195	yes	QinG_2014	LD-42	Qin_2014_liver_cirrhosis.LD-42S_Discovery	liver cirrhosis	1	male	59	22.39	7.0	10.1	Discovery
+ERR527199	yes	QinG_2014	LD-46	Qin_2014_liver_cirrhosis.LD-46S_Discovery	liver cirrhosis	1	male	70	23.18	6.0	9.4	Discovery
+ERR527206	yes	QinG_2014	LD-5	Qin_2014_liver_cirrhosis.LD-5S_Discovery	liver cirrhosis	1	male	49	21.22	8.0	7.9	Discovery
+ERR527210	yes	QinG_2014	LD-53	Qin_2014_liver_cirrhosis.LD-53S_Discovery	liver cirrhosis	1	male	52	24.49	12.0	12.1	Discovery
+ERR527213	yes	QinG_2014	LD-55	Qin_2014_liver_cirrhosis.LD-55S_Discovery	liver cirrhosis	1	female	39	21.63	6.0	3.6	Discovery
+ERR527215	yes	QinG_2014	LD-56	Qin_2014_liver_cirrhosis.LD-56S_Discovery	liver cirrhosis	1	male	48	22.65	8.0	15.3	Discovery
+ERR527218	yes	QinG_2014	LD-59	Qin_2014_liver_cirrhosis.LD-59S_Discovery	liver cirrhosis	1	female	58	19.56	7.0	4.7	Discovery
+ERR528292	yes	QinG_2014	LV1	Qin_2014_liver_cirrhosis.LV1S_Validation	liver cirrhosis	1	male	42	19.03	6.0	6.6	Validation
+ERR528294	yes	QinG_2014	LV10	Qin_2014_liver_cirrhosis.LV10S_Validation	liver cirrhosis	1	female	62	24.03	8.0	-0.2	Validation
+ERR528300	yes	QinG_2014	LV14	Qin_2014_liver_cirrhosis.LV14S_Validation	liver cirrhosis	1	male	45	21.63	13.0	21.1	Validation
+ERR528306	yes	QinG_2014	LV18	Qin_2014_liver_cirrhosis.LV18S_Validation	liver cirrhosis	1	male	45	23.45	9.0	20.0	Validation
+ERR528310	yes	QinG_2014	LV20	Qin_2014_liver_cirrhosis.LV20S_Validation	liver cirrhosis	1	male	76	20.28	8.0	21.8	Validation
+ERR528319	yes	QinG_2014	LV3	Qin_2014_liver_cirrhosis.LV3S_Validation	liver cirrhosis	1	male	44	25.14	6.0	8.7	Validation
+ERR528321	yes	QinG_2014	LV4	Qin_2014_liver_cirrhosis.LV4S_Validation	liver cirrhosis	1	male	41	25.35	5.0	4.1	Validation
+ERR528322	yes	QinG_2014	LV5	Qin_2014_liver_cirrhosis.LV5S_Validation	liver cirrhosis	1	male	40	22.58	5.0	7.4	Validation
+ERR528331	yes	QinG_2014	HD-79	Qin_2014_liver_cirrhosis.HD-79S_Discovery	CTR	0	male	25	20.93			Discovery
+ERR528337	yes	QinG_2014	HD-9	Qin_2014_liver_cirrhosis.HD-9S_Discovery	CTR	0	female	39	18.73			Discovery
+ERR528724	yes	QinG_2014	LD-61	Qin_2014_liver_cirrhosis.LD-61S_Discovery	liver cirrhosis	1	male	49	21.47	8.0	13.5	Discovery
+ERR528725	yes	QinG_2014	LD-62	Qin_2014_liver_cirrhosis.LD-62S_Discovery	liver cirrhosis	1	male	42	25.69	9.0	12.6	Discovery
+ERR528731	yes	QinG_2014	LD-65	Qin_2014_liver_cirrhosis.LD-65S_Discovery	liver cirrhosis	1	male	38	21.55	7.0	11.7	Discovery
+ERR528741	yes	QinG_2014	LD-71	Qin_2014_liver_cirrhosis.LD-71S_Discovery	liver cirrhosis	1	male	37	20.28	9.0	15.9	Discovery
+ERR528743	yes	QinG_2014	LD-73	Qin_2014_liver_cirrhosis.LD-73S_Discovery	liver cirrhosis	1	male	42	21.72	9.0	11.9	Discovery
+ERR532377	yes	QinG_2014	HD-81	Qin_2014_liver_cirrhosis.HD-81S_Discovery	CTR	0	male	45	20.05			Discovery
+ERR532379	yes	QinG_2014	LD-80	Qin_2014_liver_cirrhosis.LD-80S_Discovery	liver cirrhosis	1	male	44	21.8	10.0	11.3	Discovery
+ERR532382	yes	QinG_2014	LD-83	Qin_2014_liver_cirrhosis.LD-83S_Discovery	liver cirrhosis	1	male	52	23.12	9.0	5.4	Discovery
+ERR532390	yes	QinG_2014	LD-90	Qin_2014_liver_cirrhosis.LD-90S_Discovery	liver cirrhosis	1	male	55	21.45	7.0	10.0	Discovery
+ERR532391	yes	QinG_2014	LD-91	Qin_2014_liver_cirrhosis.LD-91S_Discovery	liver cirrhosis	1	female	58	24.24	13.0	17.4	Discovery
+ERR527012	yes	QinG_2014	HV13	Qin_2014_liver_cirrhosis.HV13S_Validation	CTR	0	male	70	19.97			Validation
+ERR527016	yes	QinG_2014	HV15	Qin_2014_liver_cirrhosis.HV15S_Validation	CTR	0	male	52	23.33			Validation
+ERR527023	yes	QinG_2014	HV2	Qin_2014_liver_cirrhosis.HV2S_Validation	CTR	0	male	58	19.96			Validation
+ERR527025	yes	QinG_2014	HV20	Qin_2014_liver_cirrhosis.HV20S_Validation	CTR	0	male	30	20.68			Validation
+ERR527034	yes	QinG_2014	HV29	Qin_2014_liver_cirrhosis.HV29S_Validation	CTR	0	male	54	22.96			Validation
+ERR527036	yes	QinG_2014	HV30	Qin_2014_liver_cirrhosis.HV30S_Validation	CTR	0	male	39	24.27			Validation
+ERR527039	yes	QinG_2014	HV4	Qin_2014_liver_cirrhosis.HV4S_Validation	CTR	0	female	42	22.04			Validation
+ERR527045	yes	QinG_2014	HV9	Qin_2014_liver_cirrhosis.HV9S_Validation	CTR	0	male	37	21.01			Validation
+ERR527050	yes	QinG_2014	HD-13	Qin_2014_liver_cirrhosis.HD-13S_Discovery	CTR	0	female	56	21.48			Discovery
+ERR527063	yes	QinG_2014	HD-20	Qin_2014_liver_cirrhosis.HD-20S_Discovery	CTR	0	male	45	22.79			Discovery
+ERR527065	yes	QinG_2014	HD-22	Qin_2014_liver_cirrhosis.HD-22S_Discovery	CTR	0	female	41	24.44			Discovery
+ERR527070	yes	QinG_2014	HD-26	Qin_2014_liver_cirrhosis.HD-26S_Discovery	CTR	0	female	40	20.32			Discovery
+ERR527085	yes	QinG_2014	HD-38	Qin_2014_liver_cirrhosis.HD-38S_Discovery	CTR	0	male	40	20.05			Discovery
+ERR527088	yes	QinG_2014	HD-4	Qin_2014_liver_cirrhosis.HD-4S_Discovery	CTR	0	male	38	20.05			Discovery
+ERR527096	yes	QinG_2014	HD-45	Qin_2014_liver_cirrhosis.HD-45S_Discovery	CTR	0	male	37	22.4			Discovery
+ERR527104	yes	QinG_2014	HD-5	Qin_2014_liver_cirrhosis.HD-5S_Discovery	CTR	0	female	43	22.38			Discovery
+ERR527106	yes	QinG_2014	HD-51	Qin_2014_liver_cirrhosis.HD-51S_Discovery	CTR	0	male	37	22.86			Discovery
+ERR527120	yes	QinG_2014	HD-6	Qin_2014_liver_cirrhosis.HD-6S_Discovery	CTR	0	female	38	21.48			Discovery
+ERR527123	yes	QinG_2014	HD-62	Qin_2014_liver_cirrhosis.HD-62S_Discovery	CTR	0	male	62	20.58			Discovery
+ERR527133	yes	QinG_2014	HD-72	Qin_2014_liver_cirrhosis.HD-72S_Discovery	CTR	0	male	47	22.46			Discovery
+ERR527139	yes	QinG_2014	HD-78	Qin_2014_liver_cirrhosis.HD-78S_Discovery	CTR	0	male	32	17.86			Discovery
+ERR527146	yes	QinG_2014	LD-13	Qin_2014_liver_cirrhosis.LD-13S_Discovery	liver cirrhosis	1	male	52	24.06	5.0	3.6	Discovery
+ERR527149	yes	QinG_2014	LD-16	Qin_2014_liver_cirrhosis.LD-16S_Discovery	liver cirrhosis	1	male	49	23.81	5.0	0.7	Discovery
+ERR527150	yes	QinG_2014	LD-17	Qin_2014_liver_cirrhosis.LD-17S_Discovery	liver cirrhosis	1	male	18	17.93	7.0	11.1	Discovery
+ERR527154	yes	QinG_2014	LD-2	Qin_2014_liver_cirrhosis.LD-2S_Discovery	liver cirrhosis	1	male	51	24.54	8.0	7.0	Discovery
+ERR527162	yes	QinG_2014	LD-24	Qin_2014_liver_cirrhosis.LD-24S_Discovery	liver cirrhosis	1	female	61	25.63	7.0	14.8	Discovery
+ERR527165	yes	QinG_2014	LD-26	Qin_2014_liver_cirrhosis.LD-26S_Discovery	liver cirrhosis	1	male	38	25.88	9.0	19.8	Discovery
+ERR527172	yes	QinG_2014	LD-3	Qin_2014_liver_cirrhosis.LD-3S_Discovery	liver cirrhosis	1	male	43	21.28	8.0	5.9	Discovery
+ERR527178	yes	QinG_2014	LD-31	Qin_2014_liver_cirrhosis.LD-31S_Discovery	liver cirrhosis	1	male	48	22.04	6.0	2.6	Discovery
+ERR527183	yes	QinG_2014	LD-35	Qin_2014_liver_cirrhosis.LD-35S_Discovery	liver cirrhosis	1	male	60	24.98	6.0	-0.6	Discovery
+ERR527186	yes	QinG_2014	LD-36	Qin_2014_liver_cirrhosis.LD-36S_Discovery	liver cirrhosis	1	male	66	30.86	7.0	5.5	Discovery
+ERR527189	yes	QinG_2014	LD-39	Qin_2014_liver_cirrhosis.LD-39S_Discovery	liver cirrhosis	1	female	73	21.78	8.0	11.8	Discovery
+ERR527193	yes	QinG_2014	LD-40	Qin_2014_liver_cirrhosis.LD-40S_Discovery	liver cirrhosis	1	female	47	19.53	6.0	4.4	Discovery
+ERR527194	yes	QinG_2014	LD-41	Qin_2014_liver_cirrhosis.LD-41S_Discovery	liver cirrhosis	1	female	47	24.17	6.0	4.2	Discovery
+ERR527197	yes	QinG_2014	LD-44	Qin_2014_liver_cirrhosis.LD-44S_Discovery	liver cirrhosis	1	female	60	19.98	10.0	10.2	Discovery
+ERR527205	yes	QinG_2014	LD-49	Qin_2014_liver_cirrhosis.LD-49S_Discovery	liver cirrhosis	1	female	66	22.38	9.0	-0.4	Discovery
+ERR527208	yes	QinG_2014	LD-51	Qin_2014_liver_cirrhosis.LD-51S_Discovery	liver cirrhosis	1	male	46	25.62	8.0	7.4	Discovery
+ERR527209	yes	QinG_2014	LD-52	Qin_2014_liver_cirrhosis.LD-52S_Discovery	liver cirrhosis	1	female	37	19.1	5.0	0.6	Discovery
+ERR527216	yes	QinG_2014	LD-57	Qin_2014_liver_cirrhosis.LD-57S_Discovery	liver cirrhosis	1	male	60	24.22	6.0	14.2	Discovery
+ERR528304	yes	QinG_2014	LV17	Qin_2014_liver_cirrhosis.LV17S_Validation	liver cirrhosis	1	male	61	18.73	7.0	-6.1	Validation
+ERR528307	yes	QinG_2014	LV19	Qin_2014_liver_cirrhosis.LV19S_Validation	liver cirrhosis	1	male	41	21.22	8.0	8.3	Validation
+ERR528314	yes	QinG_2014	LV24	Qin_2014_liver_cirrhosis.LV24S_Validation	liver cirrhosis	1	male	60	19.57	6.0	3.1	Validation
+ERR528324	yes	QinG_2014	LV6	Qin_2014_liver_cirrhosis.LV6S_Validation	liver cirrhosis	1	male	42	21.87	5.0	-2.3	Validation
+ERR528326	yes	QinG_2014	LV7	Qin_2014_liver_cirrhosis.LV7S_Validation	liver cirrhosis	1	male	42	19.96	11.0	12.5	Validation
+ERR528332	yes	QinG_2014	HD-8	Qin_2014_liver_cirrhosis.HD-8S_Discovery	CTR	0	female	60	26.04			Discovery
+ERR528333	yes	QinG_2014	HD-80	Qin_2014_liver_cirrhosis.HD-80S_Discovery	CTR	0	male	43	22.95			Discovery
+ERR528335	yes	QinG_2014	HD-82	Qin_2014_liver_cirrhosis.HD-82S_Discovery	CTR	0	male	58	21.97			Discovery
+ERR528735	yes	QinG_2014	LD-68	Qin_2014_liver_cirrhosis.LD-68S_Discovery	liver cirrhosis	1	female	29	20.31	10.0	11.1	Discovery
+ERR528736	yes	QinG_2014	LD-69	Qin_2014_liver_cirrhosis.LD-69S_Discovery	liver cirrhosis	1	male	52	29.02	8.0	7.1	Discovery
+ERR528747	yes	QinG_2014	LD-77	Qin_2014_liver_cirrhosis.LD-77S_Discovery	liver cirrhosis	1	male	42	29.03	9.0	13.1	Discovery
+ERR532378	yes	QinG_2014	LD-8	Qin_2014_liver_cirrhosis.LD-8S_Discovery	liver cirrhosis	1	male	47	22.41	5.0	6.9	Discovery
+ERR532380	yes	QinG_2014	LD-81	Qin_2014_liver_cirrhosis.LD-81S_Discovery	liver cirrhosis	1	male	42	19.72	5.0	3.5	Discovery
+ERR532385	yes	QinG_2014	LD-86	Qin_2014_liver_cirrhosis.LD-86S_Discovery	liver cirrhosis	1	female	58	20.55	11.0	13.3	Discovery
+ERR532388	yes	QinG_2014	LD-88	Qin_2014_liver_cirrhosis.LD-88S_Discovery	liver cirrhosis	1	female	28	25.56	9.0	1.6	Discovery
+ERR532389	yes	QinG_2014	LD-89	Qin_2014_liver_cirrhosis.LD-89S_Discovery	liver cirrhosis	1	male	66	15.94	6.0	7.3	Discovery
+ERR532621	yes	QinG_2014	LD-97	Qin_2014_liver_cirrhosis.LD-97S_Discovery	liver cirrhosis	1	female	41	20.83	11.0	13.2	Discovery
+ERR526291	yes	QinG_2014	HD-1	Qin_2014_liver_cirrhosis.HD-1S_Discovery	CTR	0	female	40	20.03			Discovery
+ERR527020	yes	QinG_2014	HV18	Qin_2014_liver_cirrhosis.HV18S_Validation	CTR	0	male	56	20.91			Validation
+ERR527026	yes	QinG_2014	HV21	Qin_2014_liver_cirrhosis.HV21S_Validation	CTR	0	male	27	20.98			Validation
+ERR527030	yes	QinG_2014	HV25	Qin_2014_liver_cirrhosis.HV25S_Validation	CTR	0	male	32	22.94			Validation
+ERR527033	yes	QinG_2014	HV28	Qin_2014_liver_cirrhosis.HV28S_Validation	CTR	0	male	51	19.76			Validation
+ERR527042	yes	QinG_2014	HV7	Qin_2014_liver_cirrhosis.HV7S_Validation	CTR	0	male	69	22.77			Validation
+ERR527048	yes	QinG_2014	HD-12	Qin_2014_liver_cirrhosis.HD-12S_Discovery	CTR	0	male	40	22.55			Discovery
+ERR527053	yes	QinG_2014	HD-15	Qin_2014_liver_cirrhosis.HD-15S_Discovery	CTR	0	male	56	19.81			Discovery
+ERR527055	yes	QinG_2014	HD-16	Qin_2014_liver_cirrhosis.HD-16S_Discovery	CTR	0	female	41	24.44			Discovery
+ERR527072	yes	QinG_2014	HD-28	Qin_2014_liver_cirrhosis.HD-28S_Discovery	CTR	0	male	33	21.29			Discovery
+ERR527075	yes	QinG_2014	HD-3	Qin_2014_liver_cirrhosis.HD-3S_Discovery	CTR	0	male	45	19.58			Discovery
+ERR527081	yes	QinG_2014	HD-35	Qin_2014_liver_cirrhosis.HD-35S_Discovery	CTR	0	male	48	23.89			Discovery
+ERR527091	yes	QinG_2014	HD-42	Qin_2014_liver_cirrhosis.HD-42S_Discovery	CTR	0	male	50	25.91			Discovery
+ERR527107	yes	QinG_2014	HD-52	Qin_2014_liver_cirrhosis.HD-52S_Discovery	CTR	0	female	50	19.53			Discovery
+ERR527116	yes	QinG_2014	HD-58	Qin_2014_liver_cirrhosis.HD-58S_Discovery	CTR	0	male	52	19.03			Discovery
+ERR527122	yes	QinG_2014	HD-61	Qin_2014_liver_cirrhosis.HD-61S_Discovery	CTR	0	male	31	20.18			Discovery
+ERR527125	yes	QinG_2014	HD-64	Qin_2014_liver_cirrhosis.HD-64S_Discovery	CTR	0	female	29	17.85			Discovery
+ERR527132	yes	QinG_2014	HD-71	Qin_2014_liver_cirrhosis.HD-71S_Discovery	CTR	0	female	36	20.09			Discovery
+ERR527135	yes	QinG_2014	HD-74	Qin_2014_liver_cirrhosis.HD-74S_Discovery	CTR	0	female	40	19.92			Discovery
+ERR527136	yes	QinG_2014	HD-75	Qin_2014_liver_cirrhosis.HD-75S_Discovery	CTR	0	male	35	21.55			Discovery
+ERR527140	yes	QinG_2014	LD-1	Qin_2014_liver_cirrhosis.LD-1S_Discovery	liver cirrhosis	1	male	44	20.76	5.0	6.5	Discovery
+ERR527152	yes	QinG_2014	LD-18	Qin_2014_liver_cirrhosis.LD-18S_Discovery	liver cirrhosis	1	female	55	21.88	9.0	5.6	Discovery
+ERR527153	yes	QinG_2014	LD-19	Qin_2014_liver_cirrhosis.LD-19S_Discovery	liver cirrhosis	1	male	44	28.03	8.0	7.0	Discovery
+ERR527158	yes	QinG_2014	LD-21	Qin_2014_liver_cirrhosis.LD-21S_Discovery	liver cirrhosis	1	male	53	20.76	9.0	8.7	Discovery
+ERR527170	yes	QinG_2014	LD-28	Qin_2014_liver_cirrhosis.LD-28S_Discovery	liver cirrhosis	1	male	51	21.48	8.0	8.7	Discovery
+ERR527182	yes	QinG_2014	LD-34	Qin_2014_liver_cirrhosis.LD-34S_Discovery	liver cirrhosis	1	female	48	26.67	7.0	9.5	Discovery
+ERR527196	yes	QinG_2014	LD-43	Qin_2014_liver_cirrhosis.LD-43S_Discovery	liver cirrhosis	1	female	56	17.58	13.0	18.5	Discovery
+ERR527201	yes	QinG_2014	LD-47	Qin_2014_liver_cirrhosis.LD-47S_Discovery	liver cirrhosis	1	female	53	19.23	8.0	7.6	Discovery
+ERR527207	yes	QinG_2014	LD-50	Qin_2014_liver_cirrhosis.LD-50S_Discovery	liver cirrhosis	1	female	45	19.2	10.0	9.9	Discovery
+ERR527211	yes	QinG_2014	LD-54	Qin_2014_liver_cirrhosis.LD-54S_Discovery	liver cirrhosis	1	male	62	25.53	9.0	11.3	Discovery
+ERR528295	yes	QinG_2014	LV11	Qin_2014_liver_cirrhosis.LV11S_Validation	liver cirrhosis	1	male	66	25.1	5.0	3.8	Validation
+ERR528296	yes	QinG_2014	LV12	Qin_2014_liver_cirrhosis.LV12S_Validation	liver cirrhosis	1	male	47	27.44	5.0	3.5	Validation
+ERR528297	yes	QinG_2014	LV13	Qin_2014_liver_cirrhosis.LV13S_Validation	liver cirrhosis	1	male	32	31.14	7.0	9.1	Validation
+ERR528302	yes	QinG_2014	LV15	Qin_2014_liver_cirrhosis.LV15S_Validation	liver cirrhosis	1	female	34	23.31	13.0	18.6	Validation
+ERR528309	yes	QinG_2014	LV2	Qin_2014_liver_cirrhosis.LV2S_Validation	liver cirrhosis	1	female	36	24.24	11.0	15.6	Validation
+ERR528312	yes	QinG_2014	LV22	Qin_2014_liver_cirrhosis.LV22S_Validation	liver cirrhosis	1	female	52	22.48	6.0	7.8	Validation
+ERR528327	yes	QinG_2014	LV8	Qin_2014_liver_cirrhosis.LV8S_Validation	liver cirrhosis	1	male	65	35.16	11.0	7.7	Validation
+ERR528722	yes	QinG_2014	LD-6	Qin_2014_liver_cirrhosis.LD-6S_Discovery	liver cirrhosis	1	female	47	23.73	5.0	1.8	Discovery
+ERR528728	yes	QinG_2014	LD-64	Qin_2014_liver_cirrhosis.LD-64S_Discovery	liver cirrhosis	1	female	63	25.39	5.0	3.9	Discovery
+ERR528734	yes	QinG_2014	LD-67	Qin_2014_liver_cirrhosis.LD-67S_Discovery	liver cirrhosis	1	female	71	24.34	6.0	7.3	Discovery
+ERR532381	yes	QinG_2014	LD-82	Qin_2014_liver_cirrhosis.LD-82S_Discovery	liver cirrhosis	1	male	52	20.72	6.0	4.0	Discovery
+ERR532384	yes	QinG_2014	LD-85	Qin_2014_liver_cirrhosis.LD-85S_Discovery	liver cirrhosis	1	male	46	21.48	7.0	10.0	Discovery
+ERR532623	yes	QinG_2014	LD-98	Qin_2014_liver_cirrhosis.LD-98S_Discovery	liver cirrhosis	1	male	53	23.03	14.0	17.2	Discovery
+ERR527017	yes	QinG_2014	HV16	Qin_2014_liver_cirrhosis.HV16S_Validation	CTR	0	female	34	20.2			Validation
+ERR527037	yes	QinG_2014	HV31	Qin_2014_liver_cirrhosis.HV31S_Validation	CTR	0	male	47	20.05			Validation
+ERR527041	yes	QinG_2014	HV6	Qin_2014_liver_cirrhosis.HV6S_Validation	CTR	0	male	45	23.94			Validation
+ERR527079	yes	QinG_2014	HD-33	Qin_2014_liver_cirrhosis.HD-33S_Discovery	CTR	0	female	34	20.57			Discovery
+ERR527080	yes	QinG_2014	HD-34	Qin_2014_liver_cirrhosis.HD-34S_Discovery	CTR	0	female	40	18.59			Discovery
+ERR527087	yes	QinG_2014	HD-39	Qin_2014_liver_cirrhosis.HD-39S_Discovery	CTR	0	female	51	22.86			Discovery
+ERR527090	yes	QinG_2014	HD-41	Qin_2014_liver_cirrhosis.HD-41S_Discovery	CTR	0	male	52	19.92			Discovery
+ERR527093	yes	QinG_2014	HD-43	Qin_2014_liver_cirrhosis.HD-43S_Discovery	CTR	0	male	36	19.71			Discovery
+ERR527094	yes	QinG_2014	HD-44	Qin_2014_liver_cirrhosis.HD-44S_Discovery	CTR	0	male	41	23.92			Discovery
+ERR527100	yes	QinG_2014	HD-47	Qin_2014_liver_cirrhosis.HD-47S_Discovery	CTR	0	male	58	23.62			Discovery
+ERR527110	yes	QinG_2014	HD-54	Qin_2014_liver_cirrhosis.HD-54S_Discovery	CTR	0	male	47	20.76			Discovery
+ERR527113	yes	QinG_2014	HD-56	Qin_2014_liver_cirrhosis.HD-56S_Discovery	CTR	0	male	31	19.03			Discovery
+ERR527124	yes	QinG_2014	HD-63	Qin_2014_liver_cirrhosis.HD-63S_Discovery	CTR	0	female	42	19.92			Discovery
+ERR527126	yes	QinG_2014	HD-65	Qin_2014_liver_cirrhosis.HD-65S_Discovery	CTR	0	female	43	24.98			Discovery
+ERR527128	yes	QinG_2014	HD-67	Qin_2014_liver_cirrhosis.HD-67S_Discovery	CTR	0	male	32	19.24			Discovery
+ERR527137	yes	QinG_2014	HD-76	Qin_2014_liver_cirrhosis.HD-76S_Discovery	CTR	0	female	54	24.51			Discovery
+ERR527164	yes	QinG_2014	LD-25	Qin_2014_liver_cirrhosis.LD-25S_Discovery	liver cirrhosis	1	female	59	24.03	5.0	3.3	Discovery
+ERR527179	yes	QinG_2014	LD-32	Qin_2014_liver_cirrhosis.LD-32S_Discovery	liver cirrhosis	1	female	62	26.71	12.0	14.1	Discovery
+ERR527181	yes	QinG_2014	LD-33	Qin_2014_liver_cirrhosis.LD-33S_Discovery	liver cirrhosis	1	male	54	21.26	8.0	2.2	Discovery
+ERR527187	yes	QinG_2014	LD-37	Qin_2014_liver_cirrhosis.LD-37S_Discovery	liver cirrhosis	1	male	36	24.22	5.0	6.9	Discovery
+ERR527188	yes	QinG_2014	LD-38	Qin_2014_liver_cirrhosis.LD-38S_Discovery	liver cirrhosis	1	male	54	25.46	6.0	0.5	Discovery
+ERR527190	yes	QinG_2014	LD-4	Qin_2014_liver_cirrhosis.LD-4S_Discovery	liver cirrhosis	1	male	41	25.06	8.0	7.2	Discovery
+ERR528303	yes	QinG_2014	LV16	Qin_2014_liver_cirrhosis.LV16S_Validation	liver cirrhosis	1	female	68	27.77	13.0	17.7	Validation
+ERR528313	yes	QinG_2014	LV23	Qin_2014_liver_cirrhosis.LV23S_Validation	liver cirrhosis	1	male	48	22.84	7.0	16.8	Validation
+ERR528315	yes	QinG_2014	LV25	Qin_2014_liver_cirrhosis.LV25S_Validation	liver cirrhosis	1	male	59	20.76	6.0	4.3	Validation
+ERR528336	yes	QinG_2014	HD-83	Qin_2014_liver_cirrhosis.HD-83S_Discovery	CTR	0	male	42	21.62			Discovery
+ERR528723	yes	QinG_2014	LD-60	Qin_2014_liver_cirrhosis.LD-60S_Discovery	liver cirrhosis	1	male	32	24.22	8.0	2.3	Discovery
+ERR528726	yes	QinG_2014	LD-63	Qin_2014_liver_cirrhosis.LD-63S_Discovery	liver cirrhosis	1	male	43	19.72	8.0	10.0	Discovery
+ERR528732	yes	QinG_2014	LD-66	Qin_2014_liver_cirrhosis.LD-66S_Discovery	liver cirrhosis	1	male	55	22.65	7.0	14.5	Discovery
+ERR528737	yes	QinG_2014	LD-7	Qin_2014_liver_cirrhosis.LD-7S_Discovery	liver cirrhosis	1	female	35	24.22	6.0	1.3	Discovery
+ERR528739	yes	QinG_2014	LD-70	Qin_2014_liver_cirrhosis.LD-70S_Discovery	liver cirrhosis	1	female	56	20.55	8.0	6.1	Discovery
+ERR528742	yes	QinG_2014	LD-72	Qin_2014_liver_cirrhosis.LD-72S_Discovery	liver cirrhosis	1	male	50	24.39	7.0	6.2	Discovery
+ERR528745	yes	QinG_2014	LD-75	Qin_2014_liver_cirrhosis.LD-75S_Discovery	liver cirrhosis	1	female	44	20.13	7.0	6.8	Discovery
+ERR528746	yes	QinG_2014	LD-76	Qin_2014_liver_cirrhosis.LD-76S_Discovery	liver cirrhosis	1	male	37	21.97	7.0	4.7	Discovery
+ERR528748	yes	QinG_2014	LD-78	Qin_2014_liver_cirrhosis.LD-78S_Discovery	liver cirrhosis	1	female	47	19.81	9.0	7.1	Discovery
+ERR532394	yes	QinG_2014	LD-94	Qin_2014_liver_cirrhosis.LD-94S_Discovery	liver cirrhosis	1	male	54	21.16	5.0	1.8	Discovery
+ERR532618	yes	QinG_2014	LD-9	Qin_2014_liver_cirrhosis.LD-9S_Discovery	liver cirrhosis	1	male	56	21.45	8.0	12.1	Discovery
+ERR532619	yes	QinG_2014	LD-95	Qin_2014_liver_cirrhosis.LD-95S_Discovery	liver cirrhosis	1	male	78	22.66	6.0	7.1	Discovery
+ERR527007	yes	QinG_2014	HV10	Qin_2014_liver_cirrhosis.HV10S_Validation	CTR	0	female	45	20.07			Validation
+ERR527018	yes	QinG_2014	HV17	Qin_2014_liver_cirrhosis.HV17S_Validation	CTR	0	female	45	19.05			Validation
+ERR527027	yes	QinG_2014	HV22	Qin_2014_liver_cirrhosis.HV22S_Validation	CTR	0	male	32	23.18			Validation
+ERR527031	yes	QinG_2014	HV26	Qin_2014_liver_cirrhosis.HV26S_Validation	CTR	0	female	32	20.42			Validation
+ERR527044	yes	QinG_2014	HV8	Qin_2014_liver_cirrhosis.HV8S_Validation	CTR	0	female	34	19.68			Validation
+ERR527051	yes	QinG_2014	HD-14	Qin_2014_liver_cirrhosis.HD-14S_Discovery	CTR	0	male	51	22.58			Discovery
+ERR527061	yes	QinG_2014	HD-19	Qin_2014_liver_cirrhosis.HD-19S_Discovery	CTR	0	male	57	21.88			Discovery
+ERR527066	yes	QinG_2014	HD-23	Qin_2014_liver_cirrhosis.HD-23S_Discovery	CTR	0	female	35	19.22			Discovery
+ERR527071	yes	QinG_2014	HD-27	Qin_2014_liver_cirrhosis.HD-27S_Discovery	CTR	0	male	45	19.94			Discovery
+ERR527073	yes	QinG_2014	HD-29	Qin_2014_liver_cirrhosis.HD-29S_Discovery	CTR	0	female	33	20.31			Discovery
+ERR527076	yes	QinG_2014	HD-30	Qin_2014_liver_cirrhosis.HD-30S_Discovery	CTR	0	female	54	23.44			Discovery
+ERR527077	yes	QinG_2014	HD-31	Qin_2014_liver_cirrhosis.HD-31S_Discovery	CTR	0	male	43	22.49			Discovery
+ERR527101	yes	QinG_2014	HD-48	Qin_2014_liver_cirrhosis.HD-48S_Discovery	CTR	0	male	31	22.76			Discovery
+ERR527105	yes	QinG_2014	HD-50	Qin_2014_liver_cirrhosis.HD-50S_Discovery	CTR	0	female	50	25.2			Discovery
+ERR527108	yes	QinG_2014	HD-53	Qin_2014_liver_cirrhosis.HD-53S_Discovery	CTR	0	female	50	20.55			Discovery
+ERR527127	yes	QinG_2014	HD-66	Qin_2014_liver_cirrhosis.HD-66S_Discovery	CTR	0	male	42	21.75			Discovery
+ERR527129	yes	QinG_2014	HD-68	Qin_2014_liver_cirrhosis.HD-68S_Discovery	CTR	0	male	33	19.59			Discovery
+ERR527130	yes	QinG_2014	HD-69	Qin_2014_liver_cirrhosis.HD-69S_Discovery	CTR	0	male	26	22.73			Discovery
+ERR527131	yes	QinG_2014	HD-70	Qin_2014_liver_cirrhosis.HD-70S_Discovery	CTR	0	male	52	25.35			Discovery
+ERR527134	yes	QinG_2014	HD-73	Qin_2014_liver_cirrhosis.HD-73S_Discovery	CTR	0	female	45	22.63			Discovery
+ERR527138	yes	QinG_2014	HD-77	Qin_2014_liver_cirrhosis.HD-77S_Discovery	CTR	0	male	35	24.04			Discovery
+ERR527144	yes	QinG_2014	LD-12	Qin_2014_liver_cirrhosis.LD-12S_Discovery	liver cirrhosis	1	male	72	20.93	7.0	4.5	Discovery
+ERR527148	yes	QinG_2014	LD-15	Qin_2014_liver_cirrhosis.LD-15S_Discovery	liver cirrhosis	1	male	49	24.98	5.0	5.1	Discovery
+ERR527156	yes	QinG_2014	LD-20	Qin_2014_liver_cirrhosis.LD-20S_Discovery	liver cirrhosis	1	male	45	28.65	10.0	17.7	Discovery
+ERR527160	yes	QinG_2014	LD-23	Qin_2014_liver_cirrhosis.LD-23S_Discovery	liver cirrhosis	1	male	36	21.26	9.0	23.4	Discovery
+ERR527198	yes	QinG_2014	LD-45	Qin_2014_liver_cirrhosis.LD-45S_Discovery	liver cirrhosis	1	female	51	22.43	10.0	12.6	Discovery
+ERR527203	yes	QinG_2014	LD-48	Qin_2014_liver_cirrhosis.LD-48S_Discovery	liver cirrhosis	1	male	41	19.03	5.0	5.1	Discovery
+ERR527217	yes	QinG_2014	LD-58	Qin_2014_liver_cirrhosis.LD-58S_Discovery	liver cirrhosis	1	male	32	25.1	5.0	5.9	Discovery
+ERR528311	yes	QinG_2014	LV21	Qin_2014_liver_cirrhosis.LV21S_Validation	liver cirrhosis	1	female	49	22.89	8.0	-0.8	Validation
+ERR528328	yes	QinG_2014	LV9	Qin_2014_liver_cirrhosis.LV9S_Validation	liver cirrhosis	1	male	61	24.82	9.0	10.8	Validation
+ERR528330	yes	QinG_2014	HD-7	Qin_2014_liver_cirrhosis.HD-7S_Discovery	CTR	0	female	37	21.99			Discovery
+ERR528744	yes	QinG_2014	LD-74	Qin_2014_liver_cirrhosis.LD-74S_Discovery	liver cirrhosis	1	female	43	19.54	10.0	12.0	Discovery
+ERR528749	yes	QinG_2014	LD-79	Qin_2014_liver_cirrhosis.LD-79S_Discovery	liver cirrhosis	1	male	46	17.93	5.0	10.0	Discovery
+ERR532383	yes	QinG_2014	LD-84	Qin_2014_liver_cirrhosis.LD-84S_Discovery	liver cirrhosis	1	male	69	20.2	7.0	9.7	Discovery
+ERR532387	yes	QinG_2014	LD-87	Qin_2014_liver_cirrhosis.LD-87S_Discovery	liver cirrhosis	1	male	36	21.61	8.0	-4.1	Discovery
+ERR532392	yes	QinG_2014	LD-92	Qin_2014_liver_cirrhosis.LD-92S_Discovery	liver cirrhosis	1	male	39	24.06	8.0	9.7	Discovery
+ERR532393	yes	QinG_2014	LD-93	Qin_2014_liver_cirrhosis.LD-93S_Discovery	liver cirrhosis	1	male	57	21.72	6.0	3.2	Discovery
+ERR532620	yes	QinG_2014	LD-96	Qin_2014_liver_cirrhosis.LD-96S_Discovery	liver cirrhosis	1	male	36	20.72	9.0	23.4	Discovery

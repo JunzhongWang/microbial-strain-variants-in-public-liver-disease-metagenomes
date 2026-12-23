@@ -1,0 +1,32 @@
+{
+ "n_species_tested_both": 5,
+ "dir_concordance_discovery_validation": 1.0,
+ "spearman_T_discovery_validation": 0.49999999999999994,
+ "n_discovery_p05": 1,
+ "n_validation_p05": 1,
+ "n_p05_both": 0,
+ "top8_in_both": [
+  "102545"
+ ],
+ "top8_dir_concordant": 1,
+ "top8_discovery_p05": 1,
+ "top8_validation_p05": 0,
+ "split_half_R": 20,
+ "split_half_mean_spearman_T": 0.5840963903622219,
+ "split_half_spearman_T_range": [
+  0.3412698412698412,
+  0.7753357753357752
+ ],
+ "split_half_mean_sign_concordance": 0.6555555555555554,
+ "split_half_p05_counts_mean_AB_both": [
+  4.95,
+  4.1,
+  0.95
+ ],
+ "split_half_top8_mean_n_A_p05_B_p05_A&B_p05_dirconc": [
+  8.0,
+  3.4,
+  3.1,
+  5.5
+ ]
+}

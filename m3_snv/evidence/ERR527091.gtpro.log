@@ -1,0 +1,54 @@
+gt_pro	/opt/m3/db/20190723_881species_optimized_db	8	force_overwrite
+1794837015635:  [Info] Starting to load DB: /opt/m3/db/20190723_881species_optimized_db
+1794837015635:  [ERROR] Failed to MMAP /opt/m3/db/20190723_881species_optimized_db_optimized_db_snps.bin and lack the source to regenerate it.
+gt_pro: ./src/gt_pro.cpp:1544: bool DBIndex<ElementType>::mmap(bool) [with ElementType = long unsigned int]: Assertion `false' failed.
+/opt/m3/gtpro-src/GT_Pro: line 63: 21963 Aborted                 (core dumped) gt_pro $*
+gt_pro	/opt/m3/db/20190723_881species	8	force_overwrite
+1794837634445:  [Info] Starting to load DB: /opt/m3/db/20190723_881species
+1794837634445:  [Info] MMAPPING /opt/m3/db/20190723_881species_optimized_db_snps.bin
+1794837653131:  [Info] MMAPPING /opt/m3/db/20190723_881species_optimized_db_kmer_index.bin
+1794837740454:  [Info] Using -l 30 -m 35 as optimal for system RAM
+1794837740454:  [Info] MMAPPING /opt/m3/db/20190723_881species_optimized_db_mmer_bloom_35.bin
+1794837773205:  [Info] MMAPPING /opt/m3/db/20190723_881species_optimized_db_lmer_index_30.bin
+1794837838709:  [Info] Done with init for optimized DB with 2856121626 kmers.  That took 204 seconds.
+1794837838764:  [Info] Waiting for all readers to quiesce
+1794837841789:  [Progress] 1.01 million reads scanned after 3 seconds, and 0 files output.
+1794837844105:  [Progress] 2.02 million reads scanned after 5 seconds, and 0 files output.
+1794837847040:  [Progress] 3.03 million reads scanned after 8 seconds, and 0 files output.
+1794837849636:  [Progress] 4.04 million reads scanned after 10 seconds, and 0 files output.
+1794837852341:  [Progress] 5.04 million reads scanned after 13 seconds, and 0 files output.
+1794837854617:  [Progress] 6.05 million reads scanned after 15 seconds, and 0 files output.
+1794837857267:  [Progress] 7.06 million reads scanned after 18 seconds, and 0 files output.
+1794837859870:  [Progress] 8.07 million reads scanned after 21 seconds, and 0 files output.
+1794837862468:  [Progress] 9.07 million reads scanned after 23 seconds, and 0 files output.
+1794837864859:  [Progress] 10.08 million reads scanned after 26 seconds, and 0 files output.
+1794837867405:  [Progress] 11.09 million reads scanned after 28 seconds, and 0 files output.
+1794837869811:  [Progress] 12.1 million reads scanned after 31 seconds, and 0 files output.
+1794837872374:  [Progress] 13.11 million reads scanned after 33 seconds, and 0 files output.
+1794837874809:  [Progress] 14.11 million reads scanned after 36 seconds, and 0 files output.
+1794837877352:  [Progress] 15.12 million reads scanned after 38 seconds, and 0 files output.
+1794837879810:  [Progress] 16.12 million reads scanned after 41 seconds, and 0 files output.
+1794837882262:  [Progress] 17.13 million reads scanned after 43 seconds, and 0 files output.
+1794837884830:  [Progress] 18.13 million reads scanned after 46 seconds, and 0 files output.
+1794837887446:  [Progress] 19.13 million reads scanned after 48 seconds, and 0 files output.
+1794837889988:  [Progress] 20.13 million reads scanned after 51 seconds, and 0 files output.
+1794837892404:  [Progress] 21.13 million reads scanned after 53 seconds, and 0 files output.
+1794837894884:  [Progress] 22.14 million reads scanned after 56 seconds, and 0 files output.
+1794837897586:  [Progress] 23.14 million reads scanned after 58 seconds, and 0 files output.
+1794837900380:  [Progress] 24.14 million reads scanned after 61 seconds, and 0 files output.
+1794837902879:  [Progress] 25.14 million reads scanned after 64 seconds, and 0 files output.
+1794837905312:  [Progress] 26.14 million reads scanned after 66 seconds, and 0 files output.
+1794837908122:  [Progress] 27.15 million reads scanned after 69 seconds, and 0 files output.
+1794837910916:  [Progress] 28.15 million reads scanned after 72 seconds, and 0 files output.
+1794837913703:  [Progress] 29.15 million reads scanned after 74 seconds, and 0 files output.
+1794837916090:  [Progress] 30.15 million reads scanned after 77 seconds, and 0 files output.
+1794837918892:  [Progress] 31.15 million reads scanned after 80 seconds, and 0 files output.
+1794837920543:  [Done] searching is completed for the 15943030 reads input from /opt/m3/clean/ERR527091_hf_1.fq.gz
+1794837920543:  [Done] searching is completed for the 15943030 reads input from /opt/m3/clean/ERR527091_hf_2.fq.gz
+1794837921404:  [Stats] 1368833 snps, 15943030 reads, 7.97 hits/snp, for /opt/m3/clean/ERR527091_hf_2.fq.gz
+1794837921410:  [ERROR] Error writing output opt_m3_clean_ERR527091_hf_2__gtpro__20190723_881species.tsv.gz cl 1067
+1794837921422:  [Stats] 1378653 snps, 15943030 reads, 8.07 hits/snp, for /opt/m3/clean/ERR527091_hf_1.fq.gz
+1794837921433:  31.88 million reads were scanned after 82 seconds
+1794837921433:  Successfully processed 1 input files containing 15943030 reads.
+*** Failed for 1 input files. ***
+1794837921439:  Totally done: 82 seconds elapsed processing reads, after DB was loaded.

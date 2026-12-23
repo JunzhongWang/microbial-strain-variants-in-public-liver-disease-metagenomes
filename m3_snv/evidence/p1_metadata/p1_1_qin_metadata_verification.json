@@ -1,0 +1,112 @@
+{
+ "ena_runs": 314,
+ "ena_unique_biosamples": 312,
+ "ena_study": [
+  "PRJEB6337"
+ ],
+ "instrument_models": {
+  "Illumina HiSeq 2000": 314
+ },
+ "prefix_counts_all_runs": {
+  "LD": 131,
+  "HD": 105,
+  "HV": 40,
+  "LV": 38
+ },
+ "prefix_x_outcome": {
+  "0": {
+   "HD": 105,
+   "HV": 40,
+   "LD": 0,
+   "LV": 0
+  },
+  "1": {
+   "HD": 0,
+   "HV": 0,
+   "LD": 131,
+   "LV": 38
+  }
+ },
+ "runs_per_sample_code_all": {
+  "1": 167,
+  "2": 63,
+  "3": 7
+ },
+ "n_unique_sample_codes_all": 237,
+ "genotyped_runs": 308,
+ "genotyped_unique_codes": 237,
+ "genotyped_primary_flag": {
+  "yes": 237,
+  "no": 71
+ },
+ "genotyped_runs_per_sample_code": {
+  "1": 173,
+  "2": 57,
+  "3": 7
+ },
+ "genotyped_prefix_x_outcome": {
+  "0": {
+   "HD": 105,
+   "HV": 38,
+   "LD": 0,
+   "LV": 0
+  },
+  "1": {
+   "HD": 0,
+   "HV": 0,
+   "LD": 127,
+   "LV": 38
+  }
+ },
+ "genotyped_unique_outcome": {
+  "1": 123,
+  "0": 114
+ },
+ "subset_primary_codes": {
+  "Discovery": {
+   "HD": 83,
+   "HV": 0,
+   "LD": 98,
+   "LV": 0
+  },
+  "Validation": {
+   "HD": 0,
+   "HV": 31,
+   "LD": 0,
+   "LV": 25
+  }
+ },
+ "alias_run_suffix_by_outcome_mean": {
+  "0": 3.759,
+  "1": 3.438
+ },
+ "deposited_strategy": {
+  "unspecified": 314
+ },
+ "run_order_auc": 0.9510712099571516,
+ "run_blocks": {
+  "0": {
+   "0": 40,
+   "1": 40,
+   "2": 40,
+   "3": 15,
+   "4": 0,
+   "5": 0,
+   "6": 9,
+   "7": 1
+  },
+  "1": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 25,
+   "4": 40,
+   "5": 40,
+   "6": 31,
+   "7": 33
+  }
+ },
+ "run_block_chi2": 244.31051958183804,
+ "run_block_chi2_p": 4.5004378676592855e-49,
+ "primary_run_order_auc": 0.9527884752531736
+}

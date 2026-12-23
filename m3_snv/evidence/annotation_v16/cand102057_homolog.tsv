@@ -1,0 +1,8 @@
+q	s	pident	qlen	slen	evalue	COG	desc	name	KO	pfam
+NODE_9_length_393007_cov_53.9953_118942-121893_+_	MGYG000196087_01289	96.6	983	996	0.0	CE	Dihydroprymidine dehydrogenase domain II, 4Fe-4S cluster	-	ko:K12527	Fer4_20,Pyr_redox_2,Pyr_redox_3
+NODE_199_length_106084_cov_59.2292_85166-87214_+_	MGYG000244465_01087	90.0	682	682	0.0	L	Critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has a DNA unwind	recG	ko:K03655	DEAD,Helicase_C,RecG_wedge
+NODE_6_length_432899_cov_59.425_203820-205736_+_	MGYG000036813_00686	97.3	638	638	0.0	J	Elongation factor SelB, winged helix	selB	ko:K03833	GTP_EFTU,GTP_EFTU_D2,SelB-wing_1,SelB-wing_2,SelB-wing_3
+NODE_9_length_393007_cov_53.9953_54403-56151_-_	MGYG000121303_00704	100.0	582	677	0.0	K	Fibronectin-binding protein A N-terminus (FbpA)	FbpA	-	DUF814,FbpA
+NODE_78_length_164220_cov_52.8574_50131-50979_+_	MGYG000033273_00829	98.9	282	282	1.5300000000000001e-202	C	dehydrogenase complex catalyzes the overall conversion of	-	-	2-oxoacid_dh
+NODE_9_length_393007_cov_53.9953_122698-123300_-_	MGYG000018661_00943	97.5	200	200	1.59e-136	K	DNA-binding helix-turn-helix protein	-	-	HTH_3,HTH_31
+NODE_78_length_164220_cov_52.8574_155482-156111_+_	MGYG000065956_01062	88.8	209	209	6.85e-131	D	Participates in chromosomal partition during cell division. May act via the formation of a condensin-like complex containing Smc and ScpA that pull DNA away fro	scpB	ko:K06024	SMC_ScpB

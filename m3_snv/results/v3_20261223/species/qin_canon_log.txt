@@ -1,0 +1,22 @@
+[12:32:12] qin: meta=237
+[12:32:13] qin: species_with_cov=862
+[12:32:13] qin: samples=237 cases=123 ctrls=114
+[12:32:13] read done: 195393 sites buffered=32 (1s)
+[12:32:17] 10/32 species done; last 100271 pairs=78 elig=1543 T=0.0031 p=0.0204 (4s)
+[12:32:20] 20/32 species done; last 102272 pairs=70 elig=1121 T=0.0034 p=0.2463 (7s)
+[12:32:20] qin titration frac=0.00025 sites=1 Tmed=0.00375 det05=0.05 det001=0.0
+[12:32:20] qin titration frac=0.0005 sites=2 Tmed=0.00396 det05=0.95 det001=0.0
+[12:32:20] qin titration frac=0.001 sites=4 Tmed=0.00424 det05=1.0 det001=0.0
+[12:32:20] qin titration frac=0.002 sites=8 Tmed=0.00501 det05=1.0 det001=0.0
+[12:32:20] qin titration frac=0.005 sites=20 Tmed=0.00721 det05=1.0 det001=0.25
+[12:32:20] qin titration frac=0.01 sites=40 Tmed=0.01070 det05=1.0 det001=1.0
+[12:32:20] qin titration frac=0.02 sites=80 Tmed=0.01836 det05=1.0 det001=1.0
+[12:32:20] qin titration frac=0.05 sites=200 Tmed=0.03995 det05=1.0 det001=1.0
+[12:32:20] qin titration frac=0.1 sites=400 Tmed=0.07616 det05=1.0 det001=1.0
+[12:32:20] qin titration frac=0.2 sites=800 Tmed=0.14945 det05=1.0 det001=1.0
+[12:32:20] qin titration frac=0.4 sites=1600 Tmed=0.29539 det05=1.0 det001=1.0
+[12:32:20] qin maf bin low_0.05_0.15: n=1786 qbon=0.00419 d80=0.05187
+[12:32:21] qin maf bin mid_0.15_0.30: n=1758 qbon=0.01048 d80=0.09224
+[12:32:21] qin maf bin high_0.30_0.50: n=128 qbon=0.01103 d80=0.09406
+[12:32:24] 30/32 species done; last 103681 pairs=91 elig=6728 T=0.0028 p=0.2435 (11s)
+[12:32:24] DONE qin: species_rows=31 titration_rows=11 null_saved=True (12s)

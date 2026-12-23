@@ -1,0 +1,46 @@
+[08:20:56] epos: meta=173
+[08:20:56] epos: species_with_cov=871
+[08:20:58] epos: samples=170 cases=84 ctrls=86
+[08:21:37] read 2000000 sites buffered=800 (41s)
+[08:22:16] read 4000000 sites buffered=815 (80s)
+[08:22:56] read 6000000 sites buffered=824 (120s)
+[08:23:36] read 8000000 sites buffered=829 (160s)
+[08:24:06] read done: 9553559 sites buffered=832 (190s)
+[08:26:26] 50/832 species done; last 100141 pairs=70 elig=4275 T=0.0092 p=0.207 (330s)
+[08:27:41] 70/832 species done; last 100193 pairs=64 elig=12069 T=0.0086 p=0.2686 (405s)
+[08:28:38] 90/832 species done; last 100231 pairs=23 elig=5185 T=0.0118 p=0.6744 (461s)
+[08:29:13] 110/832 species done; last 100265 pairs=75 elig=2627 T=0.0198 p=0.2839 (497s)
+[08:29:25] 120/832 species done; last 100344 pairs=48 elig=237 T=0.0170 p=0.5173 (508s)
+[08:31:44] 230/832 species done; last 101157 pairs=63 elig=10661 T=0.0118 p=0.6138 (648s)
+[08:32:04] 250/832 species done; last 101300 pairs=56 elig=3072 T=0.0037 p=0.5019 (668s)
+[08:32:48] 270/832 species done; last 101349 pairs=47 elig=443 T=0.0117 p=0.5762 (711s)
+[08:33:09] 280/832 species done; last 101374 pairs=59 elig=816 T=0.0042 p=0.2887 (732s)
+[08:33:53] 300/832 species done; last 101420 pairs=63 elig=20523 T=0.0116 p=0.1585 (777s)
+[08:34:29] 310/832 species done; last 101489 pairs=64 elig=3047 T=0.0125 p=0.7524 (813s)
+[08:37:09] 390/832 species done; last 102281 pairs=65 elig=8617 T=0.0157 p=0.153 (972s)
+[08:38:34] epos titration frac=0.00025 sites=1 Tmed=0.00173 det05=0.0 det001=0.0
+[08:38:34] epos titration frac=0.0005 sites=2 Tmed=0.00190 det05=0.0 det001=0.0
+[08:38:34] epos titration frac=0.001 sites=4 Tmed=0.00229 det05=0.0 det001=0.0
+[08:38:34] epos titration frac=0.002 sites=8 Tmed=0.00305 det05=1.0 det001=0.0
+[08:38:34] epos titration frac=0.005 sites=20 Tmed=0.00520 det05=1.0 det001=0.05
+[08:38:34] epos titration frac=0.01 sites=40 Tmed=0.00886 det05=1.0 det001=1.0
+[08:38:34] epos titration frac=0.02 sites=80 Tmed=0.01621 det05=1.0 det001=1.0
+[08:38:34] epos titration frac=0.05 sites=200 Tmed=0.03773 det05=1.0 det001=1.0
+[08:38:34] epos titration frac=0.1 sites=400 Tmed=0.07393 det05=1.0 det001=1.0
+[08:38:34] epos titration frac=0.2 sites=800 Tmed=0.14639 det05=1.0 det001=1.0
+[08:38:35] epos titration frac=0.4 sites=1600 Tmed=0.29071 det05=1.0 det001=1.0
+[08:38:39] epos maf bin low_0.05_0.15: n=1923 qbon=0.00373 d80=0.05313
+[08:38:44] epos maf bin mid_0.15_0.30: n=1811 qbon=0.00959 d80=0.09201
+[08:38:44] epos maf bin high_0.30_0.50: n=61 qbon=0.00713 d80=0.07582
+[08:39:11] 430/832 species done; last 102455 pairs=69 elig=14401 T=0.0071 p=0.1378 (1095s)
+[08:39:24] 440/832 species done; last 102492 pairs=65 elig=1946 T=0.0042 p=0.00085 (1108s)
+[08:40:54] 480/832 species done; last 102711 pairs=69 elig=296 T=0.0117 p=0.2758 (1197s)
+[08:41:54] 500/832 species done; last 102993 pairs=61 elig=14310 T=0.0117 p=0.0008 (1258s)
+[08:42:20] 530/832 species done; last 103439 pairs=52 elig=6729 T=0.0047 p=0.6079 (1284s)
+[08:42:30] 540/832 species done; last 103656 pairs=73 elig=11396 T=0.0109 p=0.1629 (1294s)
+[08:43:26] 560/832 species done; last 103891 pairs=75 elig=48716 T=0.0104 p=0.00465 (1350s)
+[08:43:45] 590/832 species done; last 104088 pairs=66 elig=260 T=0.0106 p=0.5586 (1368s)
+[08:44:02] 600/832 species done; last 104158 pairs=55 elig=25594 T=0.0066 p=0.7293 (1386s)
+[08:44:30] 610/832 species done; last 104236 pairs=64 elig=11210 T=0.0146 p=0.0969 (1414s)
+[08:45:11] 640/832 species done; last 104463 pairs=71 elig=6871 T=0.0147 p=0.4166 (1455s)
+[08:45:25] DONE epos: species_rows=203 titration_rows=11 null_saved=True (1468s)

@@ -1,0 +1,27 @@
+[08:04:11] loomba: meta=86
+[08:04:11] loomba: species_with_cov=868
+[08:04:11] loomba: samples=86 cases=50 ctrls=36
+[08:04:30] read 2000000 sites buffered=732 (19s)
+[08:04:49] read 4000000 sites buffered=777 (39s)
+[08:04:56] read done: 4661543 sites buffered=784 (45s)
+[08:05:14] 30/784 species done; last 100084 pairs=23 elig=788 T=0.0114 p=0.38 (63s)
+[08:05:25] 40/784 species done; last 100113 pairs=34 elig=16427 T=0.0070 p=0.5901 (74s)
+[08:05:35] 70/784 species done; last 100185 pairs=32 elig=303 T=0.0104 p=0.6747 (84s)
+[08:06:01] 90/784 species done; last 100217 pairs=29 elig=2394 T=0.0111 p=0.1149 (110s)
+[08:06:51] loomba titration frac=0.00025 sites=1 Tmed=0.01285 det05=0.0 det001=0.0
+[08:06:51] loomba titration frac=0.0005 sites=2 Tmed=0.01302 det05=0.0 det001=0.0
+[08:06:51] loomba titration frac=0.001 sites=4 Tmed=0.01338 det05=0.0 det001=0.0
+[08:06:51] loomba titration frac=0.002 sites=8 Tmed=0.01400 det05=0.0 det001=0.0
+[08:06:51] loomba titration frac=0.005 sites=20 Tmed=0.01614 det05=0.0 det001=0.0
+[08:06:51] loomba titration frac=0.01 sites=40 Tmed=0.01945 det05=1.0 det001=0.0
+[08:06:51] loomba titration frac=0.02 sites=80 Tmed=0.02660 det05=1.0 det001=0.0
+[08:06:51] loomba titration frac=0.05 sites=200 Tmed=0.04737 det05=1.0 det001=1.0
+[08:06:51] loomba titration frac=0.1 sites=400 Tmed=0.08269 det05=1.0 det001=1.0
+[08:06:51] loomba titration frac=0.2 sites=800 Tmed=0.15137 det05=1.0 det001=1.0
+[08:06:51] loomba titration frac=0.4 sites=1600 Tmed=0.29104 det05=1.0 det001=1.0
+[08:06:53] loomba maf bin low_0.05_0.15: n=1724 qbon=0.01701 d80=0.10325
+[08:06:55] loomba maf bin mid_0.15_0.30: n=1859 qbon=0.04418 d80=0.18942
+[08:06:55] loomba maf bin high_0.30_0.50: n=138 qbon=0.04208 d80=0.18082
+[08:07:15] 390/784 species done; last 102517 pairs=33 elig=10805 T=0.0134 p=0.091 (185s)
+[08:07:41] 460/784 species done; last 103694 pairs=28 elig=878 T=0.0099 p=0.518 (210s)
+[08:07:56] DONE loomba: species_rows=74 titration_rows=11 null_saved=True (226s)

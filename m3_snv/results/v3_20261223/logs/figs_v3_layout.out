@@ -1,0 +1,22 @@
+figures written to /Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/docs/figures
+written /Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/docs/figures/fig5_extra.png
+written /Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/docs/figures/fig6_v15.png
+saved figS3_pdist
+written /Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/docs/figures/figS4_threshold.png
+                                  config   n  nominal  expected  bonf_hits    min_p  min_species
+   EPoS baseline (pairs>=20, sites>=200) 203       28     10.15          0 0.000750       102993
+              EPoS pairs>=30, sites>=200 201       28     10.05          0 0.000750       102993
+              EPoS pairs>=10, sites>=200 203       28     10.15          0 0.000750       102993
+              EPoS pairs>=20, sites>=400 188       27      9.40          0 0.000750       102993
+              EPoS pairs>=20, sites>=100 215       31     10.75          0 0.000750       102993
+EPoS carriers>=80 (baseline pairs/sites) 199       28      9.95          0 0.000750       102993
+EPoS carriers>=20 (baseline pairs/sites) 203       28     10.15          0 0.000750       102993
+               Qin baseline (31 species)  31        8      1.55          1 0.000800       102057
+                           Qin pairs>=60  27        7      1.35          1 0.000800       102057
+                           Qin pairs>=80  13        2      0.65          0 0.022849       102545
+                     Qin sites_used>=200  31        8      1.55          1 0.000800       102057
+                    Qin sites_used>=1000  29        7      1.45          1 0.000800       102057
+                       Qin carriers>=150  25        6      1.25          1 0.000800       102057
+                       Qin carriers>=200   9        2      0.45          0 0.022849       102545
+written
+written /Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/docs/figures/figS6_v16.png

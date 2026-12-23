@@ -1,0 +1,123 @@
+{
+ "n": 73,
+ "missing_genus": 2,
+ "phylum": {
+  "Firmicutes_A": 49,
+  "Bacteroidota": 16,
+  "Firmicutes": 3,
+  "Proteobacteria": 2,
+  "Firmicutes_C": 2,
+  "Verrucomicrobiota": 1
+ },
+ "top_genera": {
+  "Bacteroides": 9,
+  "Faecalibacterium": 5,
+  "Blautia_A": 4,
+  "Roseburia": 3,
+  "Streptococcus": 3,
+  "Ruminococcus_B": 3,
+  "CAG-65": 2,
+  "Parabacteroides": 2,
+  "Agathobacter": 2,
+  "Alistipes": 2,
+  "Dorea": 2,
+  "Lachnospira": 2
+ },
+ "oral_genera": [
+  "Streptococcus",
+  "Veillonella",
+  "Klebsiella",
+  "Lactobacillus",
+  "Enterococcus"
+ ],
+ "oral_counts": {
+  "Streptococcus": 3,
+  "Veillonella": 0,
+  "Klebsiella": 0,
+  "Lactobacillus": 0,
+  "Enterococcus": 0
+ },
+ "butyrate_genera": {
+  "Faecalibacterium": 5,
+  "Roseburia": 3,
+  "Agathobacter": 2,
+  "Blautia_A": 4,
+  "Ruminococcus_B": 3,
+  "Subdoligranulum": 2
+ },
+ "butyrate_total": 19,
+ "candidates": [
+  {
+   "species": "102057",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Oscillospirales",
+   "family": "Oscillospiraceae",
+   "genus": "Oscillibacter",
+   "taxon": "GCA_001916835.1"
+  },
+  {
+   "species": "102580",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Lachnospirales",
+   "family": "Lachnospiraceae",
+   "genus": "Lachnospira",
+   "taxon": "Lachnospira sp1"
+  },
+  {
+   "species": "100271",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Lachnospirales",
+   "family": "Lachnospiraceae",
+   "genus": "Roseburia",
+   "taxon": "Roseburia inulinivorans"
+  },
+  {
+   "species": "103694",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Lachnospirales",
+   "family": "Lachnospiraceae",
+   "genus": "Agathobacter",
+   "taxon": "Agathobacter faecis"
+  },
+  {
+   "species": "102545",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Oscillospirales",
+   "family": "Ruminococcaceae",
+   "genus": "Faecalibacterium",
+   "taxon": "Faecalibacterium prausnitzii_B"
+  },
+  {
+   "species": "101378",
+   "phylum": "Bacteroidota",
+   "clade": "Bacteroidia",
+   "order": "Bacteroidales",
+   "family": "Bacteroidaceae",
+   "genus": "Bacteroides",
+   "taxon": "Bacteroides ovatus"
+  },
+  {
+   "species": "100041",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Lachnospirales",
+   "family": "Lachnospiraceae",
+   "genus": "CAG-65",
+   "taxon": "GCA_900066365.1"
+  },
+  {
+   "species": "101300",
+   "phylum": "Firmicutes_A",
+   "clade": "Clostridia",
+   "order": "Oscillospirales",
+   "family": "Ruminococcaceae",
+   "genus": "Faecalibacterium",
+   "taxon": "Faecalibacterium prausnitzii_A"
+  }
+ ]
+}

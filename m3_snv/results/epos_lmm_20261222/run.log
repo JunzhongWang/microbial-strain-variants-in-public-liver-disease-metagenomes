@@ -1,0 +1,26 @@
+[epos] metadata loaded: 173
+[epos] species detected in >=40 samples: 768
+[epos] passA chunks=25 species_seen=792
+[epos] passA chunks=50 species_seen=810
+[epos] passA chunks=75 species_seen=817
+[epos] passA chunks=100 species_seen=824
+[epos] passA chunks=125 species_seen=828
+[epos] passA chunks=150 species_seen=832
+[epos] passA done species_seen=832
+[epos] analysable species (balanced breadth subset) = 519; excluded=249
+[epos] passB chunks=25 sites_written=26528
+[epos] passB chunks=50 sites_written=52768
+[epos] passB chunks=75 sites_written=79237
+[epos] passB chunks=100 sites_written=105825
+[epos] passB chunks=125 sites_written=132089
+[epos] passB chunks=150 sites_written=158428
+[epos] genotype files: species=66 sites=168245
+[epos] blocks to test = 50
+[epos] blocks 10/50 tested=125415
+[epos] blocks 20/50 tested=148208
+[epos] blocks 30/50 tested=161085
+[epos] blocks 40/50 tested=166383
+[epos] blocks 50/50 tested=167501
+[epos] GEMMA done: tested=167501 failed_blocks=0
+[epos] Bonferroni: tested=167501 alpha=2.985e-07 sig_sites=0
+[epos] ALL DONE

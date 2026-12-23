@@ -1,0 +1,14 @@
+{
+ "cohort": "epos",
+ "species": "102438",
+ "nperm": 20000,
+ "draws": 20,
+ "sites_used": 4000,
+ "samples": 170,
+ "cases": 84,
+ "ctrls": 86,
+ "T_before": 0.001171663636341691,
+ "null_p95_T": 0.0025505479774437846,
+ "null_p95_delta_f": 0.05050295018554644,
+ "seed": 20261222
+}

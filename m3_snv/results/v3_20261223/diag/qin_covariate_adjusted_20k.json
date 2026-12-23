@@ -1,0 +1,8 @@
+{
+ "nperm": 20000,
+ "n_species": 31,
+ "n_p_unstrat_lt05": 8,
+ "n_p_strat_lt05": 8,
+ "n_p_ref_lt05": 8,
+ "spearman_p": 0.987
+}

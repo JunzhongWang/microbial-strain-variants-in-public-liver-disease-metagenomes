@@ -1,0 +1,11 @@
+[
+ {
+  "species": "102580",
+  "site": "102580|995031|A>G",
+  "contig": "NODE_31_length_165487_cov_49.1171",
+  "contig_pos": 139747,
+  "ref": "A",
+  "alt": "G",
+  "gene_found": false
+ }
+]

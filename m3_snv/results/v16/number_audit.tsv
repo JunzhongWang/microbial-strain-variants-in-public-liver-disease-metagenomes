@@ -1,0 +1,83 @@
+check	status	expected	found
+no unresolved placeholders	PASS	0	0
+abstract word count <= 250	PASS	<=250	211
+Importance word count <= 150	PASS	<=150	142
+reference count (25-35, all verified)	PASS	25-35	28
+no TODO placeholders in manuscript	PASS	0	0
+ethics statement present	PASS	present	present
+US spelling: no UK -isation/-ised leftovers	PASS	0	0
+Table S1 species per cohort	PASS	27/69/203	{'EPoS': 203, 'Loomba': 69, 'Qin': 27}
+Table 1 row: testable species	PASS	27 | 69 | 203	
+baseline nominal counts	PASS	8/6/28	{'EPoS': 28, 'Loomba': 6, 'Qin': 8}
+Table 1 row: nominal counts	PASS	| Species-level p<0.05 (expected) | 8/27 (1.4) | 6/69 (3.5) | 28/203 (10.2) |	
+Bonferroni hits per cohort	PASS	3/0/0	{'EPoS': 0, 'Loomba': 0, 'Qin': 3}
+Table 1 row: Bonferroni hits	PASS	Bonferroni row	
+Table 1 row: sensitivity layers	PASS	8/8/7/8 | 6/6/8/5 | 28/28/24/26	8 / 8 / 7 / 8 | 6 / 6 / 8 / 5 | 28 / 28 / 24 / 26
+Table S9a row count	PASS	15	15
+Table S9a has rho CI	PASS	rho CI cols	
+rho CI reported in text	PASS	0.63–0.96	
+Table S9b rows	PASS	7	7
+equivalence 298/299	PASS	298/299	298/299
+equivalence Qin 27/27	PASS	27/27	27
+equivalence Loomba 68/69	PASS	68/69	68
+equivalence EPoS 203/203	PASS	203/203	203
+planning pairs needed (dense)	PASS	184/197/160	{'qin': 184, 'loomba': 197, 'epos': 160}
+planning c (dense)	PASS	0.68/0.63	{'qin': 0.6787, 'epos': 0.6327}
+planning dense text	PASS	dense planning sentence	
+planning pairs observed	PASS	132/26/77	{'qin': 132, 'loomba': 26, 'epos': 77}
+Table 1 planning row	PASS	184 | 197–241 | 160	
+meta 71 species	PASS	71	71
+meta nominal 5 / BH 0 / same sign 28 / I2 0	PASS	5/0/28/0	{'n': 71, 'nominal': 5, 'bh': 0, 'same': 28, 'med_i2': 0.0}
+meta text present	PASS	meta sentence	
+LD 101378 pairs 21	PASS	21	21
+LD 101378 median |r| 0.995	PASS	0.995	0.995
+LD text present (21 of 28 pairs)	PASS	21 of 28 pairs	
+Table S10 rows	PASS	10	10
+102057 text 12,879 sites	PASS	12,879	
+102057 text 27 sites p<1e-3	PASS	27 p<10^-3	
+Table S11 rows	PASS	27	27
+severity text 169 cases	PASS	169	
+severity text MELD 7.4	PASS	7.4	
+severity text 59 A / 110 B+C	PASS	59 A / 110 B+C	
+Table S12 rows	PASS	75	75
+taxonomy shared n=71	PASS	71	71
+taxonomy phylum Firmicutes_A 49	PASS	49	49
+taxonomy butyrate 19	PASS	19	19
+Table S13 rows	PASS	299	299
+shrinkage Qin max |shrunk| 0.0076	PASS	0.0076	0.00763
+shrinkage EPos tau 0.0007	PASS	0.00067	0.00067
+shrinkage n CI excl 0 (1/0/0)	PASS	[1, 0, 0]	[1, 0, 0]
+Table S14 rows	PASS	present	15
+Table S15 checklist rows	PASS	12	12
+Table S15 legend present	PASS	Table S15 legend	
+Table S15 cited in Results	PASS	Results cites Table S15	
+Table S15 cited in Discussion	PASS	Discussion cites Table S15	
+no main-text Table 2 left	PASS	0	0
+Importance <= 150 words	PASS	<=150	142
+shrinkage text Qin 102580	PASS	102580 shrunken	
+shrinkage text tau 0.0047	PASS	0.0047	
+Table S13 legend present	PASS	Table S13 legend	
+Table S14 rows	PASS	15	15
+Table S14 legend present	PASS	Table S14 legend	
+matching sensitivity paragraph	PASS	matching paragraph	
+matching text: Qin range	PASS	Qin 7–12	
+matching text: EPoS range	PASS	EPoS 21–33	
+matching text: 101378 lost	PASS	101378 loss	
+Limitations matching dependence	PASS	Limitations matching	
+main text word count <= 5000 (Intro+Results+Discussion)	PASS	<=5000	4900
+no nan/None/placeholder in Table_S10_102057_exploratory.tsv	PASS	0	0
+no nan/None/placeholder in Table_S11_severity_gradient.tsv	PASS	0	0
+no nan/None/placeholder in Table_S12_taxonomy.tsv	PASS	0	0
+no nan/None/placeholder in Table_S13_shrinkage.tsv	PASS	0	0
+no nan/None/placeholder in Table_S13_shrinkage_summary.tsv	PASS	0	0
+no nan/None/placeholder in Table_S14_matching_sensitivity.tsv	PASS	0	0
+no nan/None/placeholder in Table_S15_minimum_reporting.tsv	PASS	0	0
+no nan/None/placeholder in Table_S1_per_species_three_cohorts.tsv	PASS	0	0
+no nan/None/placeholder in Table_S2_site_level_summary.tsv	PASS	0	0
+no nan/None/placeholder in Table_S4_extra_analyses.tsv	PASS	0	0
+no nan/None/placeholder in Table_S5_meta_three_cohort.tsv	PASS	0	0
+no nan/None/placeholder in Table_S6_threshold_sensitivity.tsv	PASS	0	0
+no nan/None/placeholder in Table_S7_candidate_annotation.tsv	PASS	0	0
+no nan/None/placeholder in Table_S8_reproducibility.tsv	PASS	0	0
+no nan/None/placeholder in Table_S9a_robustness_summary.tsv	PASS	0	0
+no nan/None/placeholder in Table_S9b_robustness_candidates.tsv	PASS	0	0

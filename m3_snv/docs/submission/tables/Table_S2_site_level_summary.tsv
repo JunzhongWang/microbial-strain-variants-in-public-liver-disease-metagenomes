@@ -1,0 +1,5 @@
+cohort	design	blocks	sites_tested	bonferroni_threshold	min_p	n_bonferroni_hits	n_p_lt_1e-3	expected_p_lt_1e-3	n_p_lt_0.05	expected_p_lt_0.05	lambda_median_chi2	note
+Qin	breadth-stratified LMM (237 unique subjects, v3.0)	32	44298	1.129e-06	1.618e-04	0	40	44.3	2459	2214.9	1.15	GEMMA 0.98.5; kinship per block; covariate mean_cov + age + sex + BMI; 32 blocks.
+EPoS	breadth-stratified LMM (same design as Qin v4)	50	167501	2.985e-07	2.267e-06	0	192	167.5	9582	8375.1	0.99	GEMMA covariate = mean_cov only (deposited metadata has no age/sex/BMI); lambda 0.99.
+Loomba	breadth-stratified LMM	15	133740	3.739e-07	2.082e-06	0	36	133.7	4002	6687.0	1.25	tail depleted vs null (mean-imputation attenuation); bulk lambda 1.25.
+Qin	mean_cov>=10x gate (incident, v1; superseded)	49	496469	1.007e-07	2.188e-22	15	992	496.5	22141	24823.5	0.82	spurious: carrier-composition bias (Fig. S5). Excluded from all conclusions.

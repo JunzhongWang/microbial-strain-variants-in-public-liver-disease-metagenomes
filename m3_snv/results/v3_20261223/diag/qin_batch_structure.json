@@ -1,0 +1,87 @@
+{
+ "n": 237,
+ "cases": 123,
+ "ctrls": 114,
+ "prefix_table": {
+  "0": {
+   "HD": 83,
+   "HV": 31,
+   "LD": 0,
+   "LV": 0
+  },
+  "1": {
+   "HD": 0,
+   "HV": 0,
+   "LD": 98,
+   "LV": 25
+  }
+ },
+ "subset_table": {
+  "0": {
+   "Discovery": 83,
+   "Validation": 31
+  },
+  "1": {
+   "Discovery": 98,
+   "Validation": 25
+  }
+ },
+ "prefix_by_subset": {
+  "Discovery": {
+   "HD": 83,
+   "HV": 0,
+   "LD": 98,
+   "LV": 0
+  },
+  "Validation": {
+   "HD": 0,
+   "HV": 31,
+   "LD": 0,
+   "LV": 25
+  }
+ },
+ "run_median_case": 528302,
+ "run_median_ctrl": 527078,
+ "block_table": {
+  "0": [
+   40,
+   0
+  ],
+  "1": [
+   40,
+   0
+  ],
+  "2": [
+   26,
+   14
+  ],
+  "3": [
+   0,
+   40
+  ],
+  "4": [
+   7,
+   33
+  ],
+  "5": [
+   1,
+   36
+  ]
+ },
+ "block_chi2_p": 1.296208101195891e-35,
+ "run_auc": 0.9527884752531736,
+ "subset_run_stats": {
+  "Discovery": {
+   "case_median": 527210,
+   "ctrl_median": 527100,
+   "case_min": 527140,
+   "ctrl_max": 532377
+  },
+  "Validation": {
+   "case_median": 528310,
+   "ctrl_median": 527028,
+   "case_min": 528292,
+   "ctrl_max": 527045
+  }
+ }
+}

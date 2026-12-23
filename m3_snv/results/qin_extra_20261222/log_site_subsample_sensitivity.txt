@@ -1,0 +1,7 @@
+[14:44:17] 102580: eligible=12204 p across 10 draws: median=0.00097495 range=(0.00035,0.00185) [5s]
+[14:44:17] 101378: eligible=336 p across 10 draws: median=0.0013749 range=(0.00095,0.00165) [6s]
+[14:44:19] 103694: eligible=1030 p across 10 draws: median=0.0020249 range=(0.0016,0.0022) [7s]
+[14:44:21] 101300: eligible=2632 p across 10 draws: median=0.0020999 range=(0.00155,0.0028) [10s]
+[14:44:26] 100562: eligible=17905 p across 10 draws: median=0.054272 range=(0.0319,0.06875) [14s]
+[14:44:28] 102545: eligible=1586 p across 10 draws: median=0.030973 range=(0.0289,0.03285) [16s]
+[14:44:28] DONE

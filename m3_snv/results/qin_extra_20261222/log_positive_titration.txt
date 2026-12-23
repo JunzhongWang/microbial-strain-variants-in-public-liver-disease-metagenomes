@@ -1,0 +1,15 @@
+[14:32:35] dosage loaded: 117671 sites, 308 samples, 1s
+[14:32:35] species 102438: raw sites=13997, eligible selected=4000
+[14:32:36] null done: T_before=0.00257 null_p95=0.00272 (1s)
+[14:32:36] frac=0.00025 sites_inj=1 T_med=0.00274 delta_f=0.0524 det@0.05=0.65 min_p=0.0418
+[14:32:36] frac=0.0005 sites_inj=2 T_med=0.00293 delta_f=0.0541 det@0.05=1.00 min_p=0.0292
+[14:32:36] frac=0.001 sites_inj=4 T_med=0.00330 delta_f=0.0575 det@0.05=1.00 min_p=0.0135
+[14:32:36] frac=0.002 sites_inj=8 T_med=0.00406 delta_f=0.0637 det@0.05=1.00 min_p=0.00505
+[14:32:36] frac=0.005 sites_inj=20 T_med=0.00614 delta_f=0.0784 det@0.05=1.00 min_p=0.00015
+[14:32:36] frac=0.01 sites_inj=40 T_med=0.00974 delta_f=0.0987 det@0.05=1.00 min_p=5e-05
+[14:32:36] frac=0.02 sites_inj=80 T_med=0.01698 delta_f=0.1303 det@0.05=1.00 min_p=5e-05
+[14:32:36] frac=0.05 sites_inj=200 T_med=0.03884 delta_f=0.1971 det@0.05=1.00 min_p=5e-05
+[14:32:36] frac=0.1 sites_inj=400 T_med=0.07508 delta_f=0.2740 det@0.05=1.00 min_p=5e-05
+[14:32:36] frac=0.2 sites_inj=800 T_med=0.14803 delta_f=0.3847 det@0.05=1.00 min_p=5e-05
+[14:32:36] frac=0.4 sites_inj=1600 T_med=0.29292 delta_f=0.5412 det@0.05=1.00 min_p=5e-05
+[14:32:36] DONE (2s)

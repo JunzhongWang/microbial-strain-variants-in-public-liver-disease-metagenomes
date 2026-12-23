@@ -1,0 +1,246 @@
+{
+ "summary": {
+  "101378": {
+   "n_top": 8,
+   "n_contigs": 2,
+   "max_abs_r_samecontig": 1.0,
+   "median_abs_r_samecontig": 0.995,
+   "n_pairs_samecontig": 21,
+   "clusters_1kb": [
+    {
+     "contig": "AF24-28LB.Scaf16",
+     "n": 1,
+     "clusters": [
+      1
+     ],
+     "positions": [
+      81036
+     ]
+    },
+    {
+     "contig": "AF24-28LB.Scaf6",
+     "n": 7,
+     "clusters": [
+      5,
+      2
+     ],
+     "positions": [
+      136492,
+      136495,
+      136498,
+      136510,
+      136519,
+      139989,
+      139995
+     ]
+    }
+   ],
+   "n_sites_in_strong_ld": 8
+  },
+  "102580": {
+   "n_top": 8,
+   "n_contigs": 5,
+   "max_abs_r_samecontig": 0.205,
+   "median_abs_r_samecontig": 0.066,
+   "n_pairs_samecontig": 4,
+   "clusters_1kb": [
+    {
+     "contig": "NODE_15_length_228405_cov_47.7032",
+     "n": 3,
+     "clusters": [
+      1,
+      1,
+      1
+     ],
+     "positions": [
+      46794,
+      99411,
+      101705
+     ]
+    },
+    {
+     "contig": "NODE_161_length_41485_cov_42.9992",
+     "n": 1,
+     "clusters": [
+      1
+     ],
+     "positions": [
+      24392
+     ]
+    },
+    {
+     "contig": "NODE_31_length_165487_cov_49.1171",
+     "n": 2,
+     "clusters": [
+      1,
+      1
+     ],
+     "positions": [
+      139748,
+      148662
+     ]
+    },
+    {
+     "contig": "NODE_81_length_88099_cov_41.7794",
+     "n": 1,
+     "clusters": [
+      1
+     ],
+     "positions": [
+      68203
+     ]
+    },
+    {
+     "contig": "NODE_88_length_84445_cov_37.2528",
+     "n": 1,
+     "clusters": [
+      1
+     ],
+     "positions": [
+      75250
+     ]
+    }
+   ],
+   "n_sites_in_strong_ld": 0
+  },
+  "103694": {
+   "n_top": 8,
+   "n_contigs": 2,
+   "max_abs_r_samecontig": 1.0,
+   "median_abs_r_samecontig": 0.302,
+   "n_pairs_samecontig": 12,
+   "clusters_1kb": [
+    {
+     "contig": "NODE_21_length_157906_cov_27.8786",
+     "n": 4,
+     "clusters": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "positions": [
+      23368,
+      51152,
+      145027,
+      149076
+     ]
+    },
+    {
+     "contig": "NODE_60_length_98213_cov_28.0965",
+     "n": 4,
+     "clusters": [
+      2,
+      1,
+      1
+     ],
+     "positions": [
+      54023,
+      54029,
+      68990,
+      70434
+     ]
+    }
+   ],
+   "n_sites_in_strong_ld": 2
+  }
+ },
+ "matrices": {
+  "101378": {
+   "sites": [
+    "101378|3939327|T>C",
+    "101378|2055689|C>T",
+    "101378|2055692|T>C",
+    "101378|2055695|C>T",
+    "101378|2055707|A>G",
+    "101378|2055716|T>C",
+    "101378|2059186|C>T",
+    "101378|2059192|T>A"
+   ],
+   "contig": [
+    "AF24-28LB.Scaf16",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6",
+    "AF24-28LB.Scaf6"
+   ],
+   "pos": [
+    81036,
+    136492,
+    136495,
+    136498,
+    136510,
+    136519,
+    139989,
+    139995
+   ]
+  },
+  "102580": {
+   "sites": [
+    "102580|2864187|T>C",
+    "102580|324119|T>C",
+    "102580|2458462|G>A",
+    "102580|2553608|G>A",
+    "102580|376736|G>A",
+    "102580|379030|T>G",
+    "102580|995031|A>G",
+    "102580|1003945|A>G"
+   ],
+   "contig": [
+    "NODE_161_length_41485_cov_42.9992",
+    "NODE_15_length_228405_cov_47.7032",
+    "NODE_81_length_88099_cov_41.7794",
+    "NODE_88_length_84445_cov_37.2528",
+    "NODE_15_length_228405_cov_47.7032",
+    "NODE_15_length_228405_cov_47.7032",
+    "NODE_31_length_165487_cov_49.1171",
+    "NODE_31_length_165487_cov_49.1171"
+   ],
+   "pos": [
+    24392,
+    46794,
+    68203,
+    75250,
+    99411,
+    101705,
+    139748,
+    148662
+   ]
+  },
+  "103694": {
+   "sites": [
+    "103694|1168903|A>G",
+    "103694|1196687|A>C",
+    "103694|1977720|G>T",
+    "103694|1977726|G>A",
+    "103694|1992687|G>A",
+    "103694|1994131|C>T",
+    "103694|1290562|C>A",
+    "103694|1294611|A>G"
+   ],
+   "contig": [
+    "NODE_21_length_157906_cov_27.8786",
+    "NODE_21_length_157906_cov_27.8786",
+    "NODE_60_length_98213_cov_28.0965",
+    "NODE_60_length_98213_cov_28.0965",
+    "NODE_60_length_98213_cov_28.0965",
+    "NODE_60_length_98213_cov_28.0965",
+    "NODE_21_length_157906_cov_27.8786",
+    "NODE_21_length_157906_cov_27.8786"
+   ],
+   "pos": [
+    23368,
+    51152,
+    54023,
+    54029,
+    68990,
+    70434,
+    145027,
+    149076
+   ]
+  }
+ }
+}

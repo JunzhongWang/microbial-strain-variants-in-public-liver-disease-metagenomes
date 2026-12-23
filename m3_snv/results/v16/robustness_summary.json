@@ -1,0 +1,930 @@
+{
+ "cohorts": {
+  "qin": {
+   "n_nominal": {
+    "baseline": 8,
+    "restricted": 9,
+    "thin5kb": 4,
+    "thin1kb": 6,
+    "coverage_adj": 9
+   },
+   "rho": {
+    "baseline": 1.0,
+    "restricted": 0.982,
+    "thin5kb": 0.901,
+    "thin1kb": 0.95,
+    "coverage_adj": 0.993
+   },
+   "max_dp": {
+    "baseline": 0.0,
+    "restricted": 0.1222,
+    "thin5kb": 0.4648,
+    "thin1kb": 0.3098,
+    "coverage_adj": 0.1643
+   }
+  },
+  "loomba": {
+   "n_nominal": {
+    "baseline": 6,
+    "restricted": 6,
+    "thin5kb": 7,
+    "thin1kb": 8,
+    "coverage_adj": 5
+   },
+   "rho": {
+    "baseline": 1.0,
+    "restricted": 0.962,
+    "thin5kb": 0.791,
+    "thin1kb": 0.908,
+    "coverage_adj": 0.89
+   },
+   "max_dp": {
+    "baseline": 0.0,
+    "restricted": 0.2926,
+    "thin5kb": 0.6479,
+    "thin1kb": 0.568,
+    "coverage_adj": 0.924
+   }
+  },
+  "epos": {
+   "n_nominal": {
+    "baseline": 28,
+    "restricted": 28,
+    "thin5kb": 23,
+    "thin1kb": 24,
+    "coverage_adj": 26
+   },
+   "rho": {
+    "baseline": 1.0,
+    "restricted": 0.961,
+    "thin5kb": 0.815,
+    "thin1kb": 0.908,
+    "coverage_adj": 0.888
+   },
+   "max_dp": {
+    "baseline": 0.0,
+    "restricted": 0.4301,
+    "thin5kb": 0.6031,
+    "thin1kb": 0.4709,
+    "coverage_adj": 0.7523
+   }
+  }
+ },
+ "candidates": [
+  {
+   "cohort": "qin",
+   "species": "102057",
+   "layer": "baseline",
+   "pairs": 75,
+   "sites": 4000,
+   "p": 0.0008,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102580",
+   "layer": "baseline",
+   "pairs": 76,
+   "sites": 4000,
+   "p": 0.01085,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100271",
+   "layer": "baseline",
+   "pairs": 78,
+   "sites": 1543,
+   "p": 0.0204,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "103694",
+   "layer": "baseline",
+   "pairs": 55,
+   "sites": 1026,
+   "p": 0.02255,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102545",
+   "layer": "baseline",
+   "pairs": 90,
+   "sites": 1587,
+   "p": 0.02285,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101378",
+   "layer": "baseline",
+   "pairs": 81,
+   "sites": 336,
+   "p": 0.02385,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100041",
+   "layer": "baseline",
+   "pairs": 63,
+   "sites": 2079,
+   "p": 0.02515,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101300",
+   "layer": "baseline",
+   "pairs": 70,
+   "sites": 2627,
+   "p": 0.04355,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102057",
+   "layer": "restricted",
+   "pairs": 75,
+   "sites": 4000,
+   "p": 0.0002,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102580",
+   "layer": "restricted",
+   "pairs": 76,
+   "sites": 4000,
+   "p": 0.0079,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100271",
+   "layer": "restricted",
+   "pairs": 78,
+   "sites": 1543,
+   "p": 0.036398,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "103694",
+   "layer": "restricted",
+   "pairs": 55,
+   "sites": 1026,
+   "p": 0.020699,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102545",
+   "layer": "restricted",
+   "pairs": 90,
+   "sites": 1587,
+   "p": 0.017449,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101378",
+   "layer": "restricted",
+   "pairs": 81,
+   "sites": 336,
+   "p": 0.017199,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100041",
+   "layer": "restricted",
+   "pairs": 63,
+   "sites": 2079,
+   "p": 0.033698,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101300",
+   "layer": "restricted",
+   "pairs": 70,
+   "sites": 2627,
+   "p": 0.017699,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102057",
+   "layer": "thin5kb",
+   "pairs": 75,
+   "sites": 283,
+   "p": 0.00095,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102580",
+   "layer": "thin5kb",
+   "pairs": 76,
+   "sites": 360,
+   "p": 0.036448,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100271",
+   "layer": "thin5kb",
+   "pairs": 78,
+   "sites": 141,
+   "p": 0.108595,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "103694",
+   "layer": "thin5kb",
+   "pairs": 55,
+   "sites": 111,
+   "p": 0.132743,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "102545",
+   "layer": "thin5kb",
+   "pairs": 90,
+   "sites": 179,
+   "p": 0.014049,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101378",
+   "layer": "thin5kb",
+   "pairs": 81,
+   "sites": 49,
+   "p": 0.022299,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100041",
+   "layer": "thin5kb",
+   "pairs": 63,
+   "sites": 172,
+   "p": 0.067297,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "101300",
+   "layer": "thin5kb",
+   "pairs": 70,
+   "sites": 181,
+   "p": 0.19854,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "102057",
+   "layer": "thin1kb",
+   "pairs": 75,
+   "sites": 849,
+   "p": 0.00055,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102580",
+   "layer": "thin1kb",
+   "pairs": 76,
+   "sites": 1087,
+   "p": 0.0037,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100271",
+   "layer": "thin1kb",
+   "pairs": 78,
+   "sites": 256,
+   "p": 0.042598,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "103694",
+   "layer": "thin1kb",
+   "pairs": 55,
+   "sites": 227,
+   "p": 0.099395,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "102545",
+   "layer": "thin1kb",
+   "pairs": 90,
+   "sites": 362,
+   "p": 0.033598,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101378",
+   "layer": "thin1kb",
+   "pairs": 81,
+   "sites": 85,
+   "p": 0.022649,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100041",
+   "layer": "thin1kb",
+   "pairs": 63,
+   "sites": 367,
+   "p": 0.025799,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101300",
+   "layer": "thin1kb",
+   "pairs": 70,
+   "sites": 397,
+   "p": 0.087196,
+   "nominal": false
+  },
+  {
+   "cohort": "qin",
+   "species": "102057",
+   "layer": "coverage_adj",
+   "pairs": 75,
+   "sites": 4000,
+   "p": 0.0002,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102580",
+   "layer": "coverage_adj",
+   "pairs": 76,
+   "sites": 4000,
+   "p": 0.00395,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100271",
+   "layer": "coverage_adj",
+   "pairs": 78,
+   "sites": 1543,
+   "p": 0.018999,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "103694",
+   "layer": "coverage_adj",
+   "pairs": 55,
+   "sites": 1026,
+   "p": 0.014949,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "102545",
+   "layer": "coverage_adj",
+   "pairs": 90,
+   "sites": 1587,
+   "p": 0.022749,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101378",
+   "layer": "coverage_adj",
+   "pairs": 81,
+   "sites": 336,
+   "p": 0.024449,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "100041",
+   "layer": "coverage_adj",
+   "pairs": 63,
+   "sites": 2079,
+   "p": 0.020149,
+   "nominal": true
+  },
+  {
+   "cohort": "qin",
+   "species": "101300",
+   "layer": "coverage_adj",
+   "pairs": 70,
+   "sites": 2627,
+   "p": 0.048698,
+   "nominal": true
+  },
+  {
+   "cohort": "loomba",
+   "species": "100271",
+   "layer": "baseline",
+   "pairs": 23,
+   "sites": 501,
+   "p": 0.83481,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "103694",
+   "layer": "baseline",
+   "pairs": 28,
+   "sites": 878,
+   "p": 0.51262,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "102545",
+   "layer": "baseline",
+   "pairs": 27,
+   "sites": 561,
+   "p": 0.51362,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "101378",
+   "layer": "baseline",
+   "pairs": 29,
+   "sites": 309,
+   "p": 0.73346,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "100271",
+   "layer": "restricted",
+   "pairs": 23,
+   "sites": 501,
+   "p": 0.849258,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "103694",
+   "layer": "restricted",
+   "pairs": 28,
+   "sites": 878,
+   "p": 0.520324,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "102545",
+   "layer": "restricted",
+   "pairs": 27,
+   "sites": 561,
+   "p": 0.571921,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "101378",
+   "layer": "restricted",
+   "pairs": 29,
+   "sites": 309,
+   "p": 0.60622,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "100271",
+   "layer": "thin5kb",
+   "pairs": 23,
+   "sites": 65,
+   "p": 0.510924,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "103694",
+   "layer": "thin5kb",
+   "pairs": 28,
+   "sites": 96,
+   "p": 0.891255,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "102545",
+   "layer": "thin5kb",
+   "pairs": 27,
+   "sites": 106,
+   "p": 0.457427,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "101378",
+   "layer": "thin5kb",
+   "pairs": 29,
+   "sites": 46,
+   "p": 0.533323,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "100271",
+   "layer": "thin1kb",
+   "pairs": 23,
+   "sites": 107,
+   "p": 0.660467,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "103694",
+   "layer": "thin1kb",
+   "pairs": 28,
+   "sites": 193,
+   "p": 0.734963,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "102545",
+   "layer": "thin1kb",
+   "pairs": 27,
+   "sites": 178,
+   "p": 0.450927,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "101378",
+   "layer": "thin1kb",
+   "pairs": 29,
+   "sites": 79,
+   "p": 0.720264,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "100271",
+   "layer": "coverage_adj",
+   "pairs": 23,
+   "sites": 501,
+   "p": 0.696815,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "103694",
+   "layer": "coverage_adj",
+   "pairs": 28,
+   "sites": 878,
+   "p": 0.414229,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "102545",
+   "layer": "coverage_adj",
+   "pairs": 27,
+   "sites": 561,
+   "p": 0.352132,
+   "nominal": false
+  },
+  {
+   "cohort": "loomba",
+   "species": "101378",
+   "layer": "coverage_adj",
+   "pairs": 29,
+   "sites": 309,
+   "p": 0.685066,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102057",
+   "layer": "baseline",
+   "pairs": 72,
+   "sites": 4000,
+   "p": 0.31298,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100271",
+   "layer": "baseline",
+   "pairs": 57,
+   "sites": 1212,
+   "p": 0.07615,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "103694",
+   "layer": "baseline",
+   "pairs": 46,
+   "sites": 1084,
+   "p": 0.28234,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102545",
+   "layer": "baseline",
+   "pairs": 56,
+   "sites": 1350,
+   "p": 0.24954,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101378",
+   "layer": "baseline",
+   "pairs": 70,
+   "sites": 312,
+   "p": 0.04875,
+   "nominal": true
+  },
+  {
+   "cohort": "epos",
+   "species": "100041",
+   "layer": "baseline",
+   "pairs": 39,
+   "sites": 1230,
+   "p": 0.34603,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101300",
+   "layer": "baseline",
+   "pairs": 56,
+   "sites": 3072,
+   "p": 0.50187,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102057",
+   "layer": "restricted",
+   "pairs": 72,
+   "sites": 4000,
+   "p": 0.268237,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100271",
+   "layer": "restricted",
+   "pairs": 57,
+   "sites": 1212,
+   "p": 0.050897,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "103694",
+   "layer": "restricted",
+   "pairs": 46,
+   "sites": 1084,
+   "p": 0.232288,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102545",
+   "layer": "restricted",
+   "pairs": 56,
+   "sites": 1350,
+   "p": 0.273736,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101378",
+   "layer": "restricted",
+   "pairs": 70,
+   "sites": 312,
+   "p": 0.049998,
+   "nominal": true
+  },
+  {
+   "cohort": "epos",
+   "species": "100041",
+   "layer": "restricted",
+   "pairs": 39,
+   "sites": 1230,
+   "p": 0.39038,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101300",
+   "layer": "restricted",
+   "pairs": 56,
+   "sites": 3072,
+   "p": 0.535873,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102057",
+   "layer": "thin5kb",
+   "pairs": 72,
+   "sites": 291,
+   "p": 0.260487,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100271",
+   "layer": "thin5kb",
+   "pairs": 57,
+   "sites": 129,
+   "p": 0.473526,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "103694",
+   "layer": "thin5kb",
+   "pairs": 46,
+   "sites": 113,
+   "p": 0.484526,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102545",
+   "layer": "thin5kb",
+   "pairs": 56,
+   "sites": 179,
+   "p": 0.577071,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101378",
+   "layer": "thin5kb",
+   "pairs": 70,
+   "sites": 44,
+   "p": 0.184541,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100041",
+   "layer": "thin5kb",
+   "pairs": 39,
+   "sites": 146,
+   "p": 0.024499,
+   "nominal": true
+  },
+  {
+   "cohort": "epos",
+   "species": "101300",
+   "layer": "thin5kb",
+   "pairs": 56,
+   "sites": 184,
+   "p": 0.530573,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102057",
+   "layer": "thin1kb",
+   "pairs": 72,
+   "sites": 887,
+   "p": 0.331283,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100271",
+   "layer": "thin1kb",
+   "pairs": 57,
+   "sites": 235,
+   "p": 0.173641,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "103694",
+   "layer": "thin1kb",
+   "pairs": 46,
+   "sites": 229,
+   "p": 0.59127,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102545",
+   "layer": "thin1kb",
+   "pairs": 56,
+   "sites": 349,
+   "p": 0.288536,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101378",
+   "layer": "thin1kb",
+   "pairs": 70,
+   "sites": 75,
+   "p": 0.181841,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100041",
+   "layer": "thin1kb",
+   "pairs": 39,
+   "sites": 293,
+   "p": 0.272636,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101300",
+   "layer": "thin1kb",
+   "pairs": 56,
+   "sites": 416,
+   "p": 0.555072,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102057",
+   "layer": "coverage_adj",
+   "pairs": 72,
+   "sites": 4000,
+   "p": 0.272036,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "100271",
+   "layer": "coverage_adj",
+   "pairs": 57,
+   "sites": 1212,
+   "p": 0.045398,
+   "nominal": true
+  },
+  {
+   "cohort": "epos",
+   "species": "103694",
+   "layer": "coverage_adj",
+   "pairs": 46,
+   "sites": 1084,
+   "p": 0.19344,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "102545",
+   "layer": "coverage_adj",
+   "pairs": 56,
+   "sites": 1350,
+   "p": 0.220939,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101378",
+   "layer": "coverage_adj",
+   "pairs": 70,
+   "sites": 312,
+   "p": 0.039048,
+   "nominal": true
+  },
+  {
+   "cohort": "epos",
+   "species": "100041",
+   "layer": "coverage_adj",
+   "pairs": 39,
+   "sites": 1230,
+   "p": 0.157892,
+   "nominal": false
+  },
+  {
+   "cohort": "epos",
+   "species": "101300",
+   "layer": "coverage_adj",
+   "pairs": 56,
+   "sites": 3072,
+   "p": 0.559222,
+   "nominal": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[08:04:11] qin: meta=314
+[08:04:11] qin: species_with_cov=862
+[08:04:13] qin: samples=308 cases=165 ctrls=143
+[08:05:15] read 2000000 sites buffered=739 (65s)
+[08:06:16] read 4000000 sites buffered=780 (126s)
+[08:07:16] read 6000000 sites buffered=797 (186s)
+[08:07:30] read done: 6481475 sites buffered=799 (199s)
+[08:10:48] 60/799 species done; last 100183 pairs=63 elig=1643 T=0.0104 p=0.7333 (398s)
+[08:12:41] 80/799 species done; last 100215 pairs=71 elig=24490 T=0.0137 p=0.4955 (510s)
+[08:13:54] 100/799 species done; last 100251 pairs=86 elig=835 T=0.0051 p=0.2031 (584s)
+[08:14:40] 110/799 species done; last 100271 pairs=96 elig=1543 T=0.0029 p=0.0116 (629s)
+[08:16:56] 230/799 species done; last 101349 pairs=73 elig=2216 T=0.0112 p=0.1812 (766s)
+[08:17:27] 260/799 species done; last 101410 pairs=35 elig=7869 T=0.0136 p=0.1351 (797s)
+[08:19:38] qin titration frac=0.00025 sites=1 Tmed=0.00282 det05=0.0 det001=0.0
+[08:19:38] qin titration frac=0.0005 sites=2 Tmed=0.00299 det05=0.0 det001=0.0
+[08:19:38] qin titration frac=0.001 sites=4 Tmed=0.00334 det05=0.95 det001=0.0
+[08:19:38] qin titration frac=0.002 sites=8 Tmed=0.00414 det05=1.0 det001=0.0
+[08:19:38] qin titration frac=0.005 sites=20 Tmed=0.00627 det05=1.0 det001=0.25
+[08:19:38] qin titration frac=0.01 sites=40 Tmed=0.00972 det05=1.0 det001=1.0
+[08:19:38] qin titration frac=0.02 sites=80 Tmed=0.01721 det05=1.0 det001=1.0
+[08:19:38] qin titration frac=0.05 sites=200 Tmed=0.03900 det05=1.0 det001=1.0
+[08:19:38] qin titration frac=0.1 sites=400 Tmed=0.07545 det05=1.0 det001=1.0
+[08:19:38] qin titration frac=0.2 sites=800 Tmed=0.14762 det05=1.0 det001=1.0
+[08:19:38] qin titration frac=0.4 sites=1600 Tmed=0.29250 det05=1.0 det001=1.0
+[08:19:46] qin maf bin low_0.05_0.15: n=1870 qbon=0.00356 d80=0.04762
+[08:19:53] qin maf bin mid_0.15_0.30: n=1719 qbon=0.00870 d80=0.08346
+[08:19:53] qin maf bin high_0.30_0.50: n=156 qbon=0.00961 d80=0.08938
+[08:20:27] 380/799 species done; last 102455 pairs=87 elig=19258 T=0.0110 p=0.06085 (976s)
+[08:21:56] 410/799 species done; last 102545 pairs=122 elig=1586 T=0.0019 p=0.029 (1065s)
+[08:22:43] 420/799 species done; last 102602 pairs=36 elig=593 T=0.0230 p=0.1915 (1113s)
+[08:24:03] 480/799 species done; last 103694 pairs=65 elig=1030 T=0.0068 p=0.0019 (1192s)
+[08:25:12] DONE qin: species_rows=155 titration_rows=11 null_saved=True (1262s)

@@ -1,0 +1,40 @@
+                                          check status           expected                                     found
+0                    abstract word count <= 250   PASS              <=250                                       245
+1                  Importance word count <= 150   PASS              <=150                                       127
+2                               no placeholders   PASS                  0                                         0
+3                                   US spelling   PASS                  0                                         0
+4                   Table S1 species per cohort   PASS          31/69/203    {'EPoS': 203, 'Loomba': 69, 'Qin': 31}
+5                                nominal counts   PASS             8/6/28       {'EPoS': 28, 'Loomba': 6, 'Qin': 8}
+6                               Bonferroni hits   PASS              1/0/0        {'EPoS': 0, 'Loomba': 0, 'Qin': 1}
+7                                    102057 p/q   PASS             0.0008                                          
+8                                     Qin min q   PASS             0.0248                                    0.0248
+9             LMM 32 blocks/44,298 sites/0 Bonf   PASS     (32, 44298, 0)                            (32, 44298, 0)
+10                              LMM lambda 1.15   PASS               1.15                        1.1471621030315828
+11                                     LMM text   PASS       LMM sentence                                          
+12                       Table S2 has Qin 44298   PASS              44298                                          
+13                         callability median 7   PASS                  7                                       7.0
+14                  callability 6,416,133 sites   PASS            6416133                                   6416133
+15                            Table S9a rows 15   PASS                 15                                        15
+16                  Qin sensitivity layers text   PASS          8,9,4,6,9                                          
+17                               102057 layer p   PASS            layer p                                          
+18                          equivalence 302/303   PASS            302/303                                (302, 303)
+19               shrinkage n CI excl 0 all zero   PASS              0/0/0                                          
+20                     shrinkage Qin max 0.0064   PASS             0.0064                                   0.00641
+21            planning pairs needed 175/197/160   PASS        175/197/160  {'qin': 175, 'loomba': 197, 'epos': 160}
+22                         planning c 0.66/0.63   PASS          0.66/0.63                                          
+23                                planning text   PASS  planning sentence                                          
+24                         Table 1 planning row   PASS                row                                          
+25  meta 73 species/4 nominal/0 BH/30 same sign   PASS     (73, 4, 0, 30)  {'n': 73, 'nom': 4, 'bh': 0, 'same': 30}
+26                                    meta text   PASS     meta sentences                                          
+27                            Table S10 rows 10   PASS                 10                                        10
+28                     102057 text 12,831 sites   PASS             12,831                                          
+29                     102057 text 17 of 12,831   PASS           17 sites                                          
+30                            Table S11 rows 32   PASS                 32                                        32
+31                           taxonomy shared 73   PASS                 73                                        73
+32                            Table S14 rows 15   PASS                 15                                        15
+33                            Table S16 rows 27   PASS                 27                                        27
+34                           Table S17 rows 546   PASS                546                                       546
+35                   abundance text 210 species   PASS                210                                          
+36                            Table S15 rows 12   PASS                 12                                          
+37                      main text <= 5000 words   PASS             <=5000                                      5000
+PASS 38 FAIL 0

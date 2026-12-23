@@ -1,0 +1,71 @@
+{
+ "101378": {
+  "species": "101378",
+  "n_sites": 336,
+  "n_agg_sites": 311,
+  "n_sites_tested": 335,
+  "n_site_p05": 33,
+  "expected_p05": 16.75,
+  "min_site_p": 0.0005904544001295412,
+  "top_meld_site": "101378|3986901|C>T",
+  "agg_rho_meld": -0.06886634405360882,
+  "agg_p_meld": 0.5095528846810122,
+  "agg_rho_cp": 0.005050536153432818,
+  "agg_p_cp": 0.9598199089429036,
+  "cp_bc_minus_a": 0.00029773324992593553,
+  "cp_p": 0.9932997909112001,
+  "top8_in_tested": 8,
+  "n_top8_sites_with_data": 8,
+  "top8_min_p": 0.6373697110065031,
+  "site_p05_among_tested": [
+   8,
+   0.0
+  ]
+ },
+ "102580": {
+  "species": "102580",
+  "n_sites": 12432,
+  "n_agg_sites": 10200,
+  "n_sites_tested": 11189,
+  "n_site_p05": 982,
+  "expected_p05": 559.45,
+  "min_site_p": 1.955781647680566e-05,
+  "top_meld_site": "102580|304689|G>A",
+  "agg_rho_meld": -0.08228047319399687,
+  "agg_p_meld": 0.4798051665685244,
+  "agg_rho_cp": -0.22426080012881836,
+  "agg_p_cp": 0.049908760311907656,
+  "cp_bc_minus_a": -0.03737774362153756,
+  "cp_p": 0.3083582967600208,
+  "top8_in_tested": 8,
+  "n_top8_sites_with_data": 8,
+  "top8_min_p": 0.08452195998380699,
+  "site_p05_among_tested": [
+   8,
+   0.0
+  ]
+ },
+ "103694": {
+  "species": "103694",
+  "n_sites": 1112,
+  "n_agg_sites": 670,
+  "n_sites_tested": 721,
+  "n_site_p05": 53,
+  "expected_p05": 36.05,
+  "min_site_p": 0.00010185757792517241,
+  "top_meld_site": "103694|1197470|A>G",
+  "agg_rho_meld": -0.1178441321368031,
+  "agg_p_meld": 0.4101741797321108,
+  "agg_rho_cp": -0.07487626957590002,
+  "agg_p_cp": 0.5978071388665386,
+  "cp_bc_minus_a": -0.024561574569309685,
+  "cp_p": 0.4567763951615468,
+  "top8_in_tested": 8,
+  "n_top8_sites_with_data": 8,
+  "top8_min_p": 0.17330734879655035,
+  "site_p05_among_tested": [
+   8,
+   0.0
+  ]
+ }
+}

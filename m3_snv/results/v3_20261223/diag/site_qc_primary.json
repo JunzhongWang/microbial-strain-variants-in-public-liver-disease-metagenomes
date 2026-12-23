@@ -1,0 +1,6 @@
+{
+  "sites_in_matrix": 6481475,
+  "pass_qc_308": 6481284,
+  "pass_qc_237": 6416133,
+  "qc_rule": "prevalence(dosage>0 among called)>=0.10 and MAF>=0.05 computed on 237 primary runs"
+}

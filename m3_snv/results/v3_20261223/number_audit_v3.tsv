@@ -1,0 +1,102 @@
+check	status	expected	found
+abstract word count <= 250	PASS	<=250	197
+Importance word count <= 150	PASS	<=150	124
+no placeholders	PASS	0	0
+US spelling	PASS	0	0
+Table S1 species per cohort	PASS	31/69/203	{'EPoS': 203, 'Loomba': 69, 'Qin': 31}
+nominal counts	PASS	8/6/28	{'EPoS': 28, 'Loomba': 6, 'Qin': 8}
+Bonferroni hits	PASS	1/0/0	{'EPoS': 0, 'Loomba': 0, 'Qin': 1}
+102057 p/q	PASS	0.0008	
+Qin min q	PASS	0.0248	0.0248
+LMM 32 blocks/44,298 sites/0 Bonf	PASS	(32, 44298, 0)	(32, 44298, 0)
+LMM lambda 1.15	PASS	1.15	1.1471621030315828
+LMM text	PASS	LMM sentence	
+Table S2 has Qin 44298	PASS	44298	
+callability median 7	PASS	7	7.0
+callability 6,416,133 sites	PASS	6416133	6416133
+Table S9a rows 15	PASS	15	15
+Qin sensitivity layer counts from Table S9	PASS	[8,9,4,6,9]	{'baseline': 8, 'restricted': 9, 'thin5kb': 4, 'thin1kb': 6, 'coverage_adj': 9}
+sensitivity nominal ranges text	PASS	ranges	{'epos': (23, 28), 'loomba': (5, 8), 'qin': (4, 9)}
+sensitivity rho range text	PASS	0.79-0.99	(0.791, 1.0)
+102057 layer Bonferroni retained	PASS	p<=0.00095	
+equivalence 302/303	PASS	302/303	(302, 303)
+shrinkage n CI excl 0 all zero	PASS	0/0/0	
+shrinkage Qin max 0.0064	PASS	0.0064	0.00641
+planning pairs needed 175/197/160	PASS	175/197/160	{'qin': 175, 'loomba': 197, 'epos': 160}
+planning c 0.66/0.63	PASS	0.66/0.63	
+planning text	PASS	planning sentence	
+Table 1 planning row	PASS	row	
+planning four-target values in Supplementary Note	PASS	sup note	
+meta 73 species/4 nominal/0 BH/30 same sign	PASS	(73, 4, 0, 30)	{'n': 73, 'nom': 4, 'bh': 0, 'same': 30}
+meta text	PASS	meta sentences	
+Table S10 rows 10	PASS	10	10
+102057 text 12,831 sites	PASS	12,831	
+102057 text 17 of 12,831	PASS	17 sites	
+Table S11 rows 32	PASS	32	32
+taxonomy shared 73	PASS	73	73
+Table S14 rows 15	PASS	15	15
+Table S16 rows 27	PASS	27	27
+Table S17 rows 546	PASS	546	546
+abundance text 210 species	PASS	210	
+Table S15 rows 12	PASS	12	
+main text <= 5000 words	PASS	<=5000	4672
+delta80 range from Table S1	PASS	0.032–0.416 (median 0.10)	0.032–0.416
+delta80 102438 range	PASS	0.0725–0.1536	
+no stale delta80 range	PASS	absent	
+matched titration detection_frac_p05	PASS	see code	[4, 8, 40]
+all-sample titration detection_frac_p05	PASS	see code	[8, 20, 40]
+matched titration detection_frac_p01	PASS	see code	[20, 20, 80]
+all-sample titration detection_frac_p01	PASS	see code	[20, 20, 80]
+matched titration detection_frac_p001	PASS	see code	[40, 40, 200]
+all-sample titration detection_frac_p001	PASS	see code	[40, 40, 200]
+matched titration text	PASS	sentence	
+Table 1 note titration	PASS	note	
+all-sample titration text	PASS	sentence	
+titration delta_f text	PASS	0.062/0.098/0.065	
+no stale titration text	PASS	ok	
+null p95 matched/all-sample	PASS	0.062/0.054	(0.0619, 0.0544)
+null p95 text	PASS	0.062/0.054	
+cover letter counts match computed	PASS	4672/197/124	
+cover letter md no draft notes	PASS	absent	
+cover letter docx no draft notes & counts current	PASS	ok	
+Fig S5 in-figure text current	PASS	ok	
+abstract calibration species named	PASS	yes	
+Table 1 delta80 row labeled	PASS	yes	
+depth range unified	PASS	4-8 Gb	
+Fig 6B species labeled	PASS	yes	
+Fig S5 in-figure version tag removed	PASS	absent	
+Fig S5 caption wording unified	PASS	calibration	
+supplementary figures cited in ascending order and complete	PASS	1..6	[1, 2, 3, 4, 5, 6]
+supplementary tables cited in ascending order and complete	PASS	1..17	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+no malformed pointer to Supplementary S	PASS	absent	0
+legend section lists S numbers in ascending order	PASS	figs 1..6, tables 1..17	[1, 2, 3, 4, 5, 6]/[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+Table 1 note sensitivity rho/layers	PASS	0.79-0.99 incl 1-kb	
+matching 1:2/1:3 limited to Loomba	PASS	In Loomba	
+matching EPoS binomial upper bound	PASS	2.3e-4	
+threshold sensitivity six gates / 1.3e-6	PASS	six / 1.3e-6	
+Fig S3 caption baseline plus six	PASS	baseline+6	
+Methods threshold config matches Table S10	PASS	6 gates	
+no under-each-gate / strictest-gate claim	PASS	four gates	
+three reporting numbers stated explicitly	PASS	three numbers	
+BH reference cited as (19) after renumbering	PASS	(19)	
+Supplementary Note S1 EPoS matching p bound	PASS	2.3e-4	
+Table S17 Qin denominator 31	PASS	31 (Qin)	
+Table S17 meta 73 species (57+16)	PASS	73 (57+16)	
+Table S17 robustness canonical 31/69/203	PASS	31/69/203	
+Table S17 Qin threshold no pairs>=100	PASS	no /100	
+EPoS testable Qin species 7 of 8	PASS	seven/one	
+Bacteroidota count 16	PASS	16	
+meta largest pooled p is 100271	PASS	100271 (0.66)	
+matching excess not in Loomba	PASS	Qin+EPoS only	
+Loomba nominal binomial p stated	PASS	p=0.13	
+cover letter Loomba p corrected	PASS	0.13	
+references numbered by first appearance	PASS	1..28	[1, 2, 3, 4, 5, 6]
+reference list reordered 15-28	PASS	19-28 mapped	
+Note S1 Bacteroidota count 16	PASS	Note S1 (16)	
+Note S1 matching excess excludes Loomba	PASS	Note S1 Qin+EPoS	
+threshold gate sentence labels species p	PASS	smallest species p	
+main text uses assess, no audit	PASS	assess x2	
+cover letter uses assess, no audit	PASS	CL assess	
+Methods states upper-tail binomial test for nominal excess	PASS	upper tail	
+Methods states HiSeq/same-block binomial tests were two-sided	PASS	two-sided	
+Qin sites>=200 gate equals baseline and is named	PASS	31/8 same p	('31', '8')

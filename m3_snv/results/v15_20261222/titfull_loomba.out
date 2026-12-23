@@ -1,0 +1,17 @@
+[08:29:05] loomba: meta=86
+[08:29:06] loomba: samples=86 cases=50 ctrls=36
+[08:29:39] read species 102438: 12837 sites (33s)
+[08:29:39] sites eligible selected=4000
+[08:29:45] null done: T_before=0.00484 null_p95=0.01103 (39s)
+[08:29:45] loomba frac=0.00025 sites=1 Tmed=0.00500 det05=0.0 det001=0.0
+[08:29:45] loomba frac=0.0005 sites=2 Tmed=0.00523 det05=0.0 det001=0.0
+[08:29:45] loomba frac=0.001 sites=4 Tmed=0.00557 det05=0.0 det001=0.0
+[08:29:45] loomba frac=0.002 sites=8 Tmed=0.00628 det05=0.0 det001=0.0
+[08:29:45] loomba frac=0.005 sites=20 Tmed=0.00833 det05=0.0 det001=0.0
+[08:29:45] loomba frac=0.01 sites=40 Tmed=0.01191 det05=1.0 det001=0.0
+[08:29:45] loomba frac=0.02 sites=80 Tmed=0.01885 det05=1.0 det001=0.0
+[08:29:45] loomba frac=0.05 sites=200 Tmed=0.04045 det05=1.0 det001=1.0
+[08:29:45] loomba frac=0.1 sites=400 Tmed=0.07583 det05=1.0 det001=1.0
+[08:29:45] loomba frac=0.2 sites=800 Tmed=0.14615 det05=1.0 det001=1.0
+[08:29:45] loomba frac=0.4 sites=1600 Tmed=0.28666 det05=1.0 det001=1.0
+[08:29:45] DONE loomba (40s)
