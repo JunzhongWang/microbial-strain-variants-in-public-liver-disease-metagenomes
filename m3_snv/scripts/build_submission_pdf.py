@@ -429,7 +429,7 @@ def main():
     doc = BaseDocTemplate(dst, pagesize=letter, leftMargin=LEFT, rightMargin=RIGHT,
                           topMargin=TOP, bottomMargin=BOTTOM,
                           title=("Cover Letter" if plain else
-                                 "A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes"),
+                                 "A detectability boundary for microbial strain variants in public liver disease metagenomes"),
                           author="Jing Zhang, Xiaoya Huang, Man Liang, Xiangyu Chen, Zhaozhao Zhao, "
                                  "Chuan Cheng, Tiantian Pan, Junzhong Wang")
     frame = Frame(LEFT, BOTTOM, TEXT_W, PAGE_H - TOP - BOTTOM, id="main",

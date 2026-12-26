@@ -34,4 +34,4 @@ S28	Table_S28_species_102057_annotation.tsv	tables	docs/submission/tables/Table_
 S29	Table_S29_candidate_102057_annotation.tsv	tables	docs/submission/tables/Table_S7_candidate_annotation.tsv		tsv	1	b655e8af1adf5ac9f0eb38c69de7a6ff	printed (first-submission no. S7)
 S30	Table_S30_ld_top_sites.tsv	tables	docs/revision_v11/tables/Table_S21_ld_top_sites_v4.tsv		tsv	129	deb4bc4a40d29b0c1ff97184212a4dd6	printed
 S31	Table_S31_minimum_reporting_items.tsv	tables	docs/revision_v11/tables/Table_S15_minimum_reporting.tsv		tsv	12	8cd49697e5033d189c6314b3c0c4b53a	printed (first-submission no. S15)
-S32	Table_S32_reproducibility_manifest.tsv	tables	docs/revision_v11/tables/Table_S17_reproducibility_v4.tsv		tsv	73	d449464f60700eef3c1265c348f4b2be	printed (C01-C33 analysis commands; draft change log archived)
+S32	Table_S32_reproducibility_manifest.tsv	tables	docs/revision_v11/tables/Table_S17_reproducibility_v4.tsv		tsv	73	bcf93d0b5cc08db275e0a2562ffbc056	printed (C01-C33 analysis commands; draft change log archived)

@@ -304,7 +304,7 @@ def main():
     story.append(RLParagraph("Supplementary Materials", ST["h1"]))
     story.append(Spacer(1, 10))
     story.append(RLParagraph(
-        "<b>A detectability boundary for 3×-called microbial strain variants "
+        "<b>A detectability boundary for microbial strain variants "
         "in public liver disease metagenomes</b>", ST["body"]))
     story.append(Spacer(1, 6))
     story.append(RLParagraph(
@@ -709,7 +709,7 @@ def main():
         pass
 
     doc = BaseDocTemplate(out, pagesize=letter,
-                          title=f"Supplementary Materials ({VER_TAG}) — A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes",
+                          title=f"Supplementary Materials ({VER_TAG}) — A detectability boundary for microbial strain variants in public liver disease metagenomes",
                           author="Jing Zhang et al.")
     f_port = Frame(PORT[0], PORT[3], PW, PAGE_H - PORT[2] - PORT[3], id="port", leftPadding=0,
                    rightPadding=0, topPadding=0, bottomPadding=0)

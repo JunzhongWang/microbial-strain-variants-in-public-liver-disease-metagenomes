@@ -1,6 +1,6 @@
 ## Title
 
-**A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes**
+**A detectability boundary for microbial strain variants in public liver disease metagenomes**
 
 **Running title:** Strain variant detection limits in liver disease
 
@@ -300,7 +300,7 @@ GT-Pro (genotyping; 17); fastp (trimming; 26); bowtie2 (host-read depletion); GE
 
 ## Data availability
 
-All sequencing data are public: Qin 2014 (NCBI Sequence Read Archive [SRA]/ENA BioProject PRJEB6337 as deposited by the original authors; 10), Loomba 2017 (NCBI SRA as deposited; 14), and the EPoS metagenomes (ENA PRJEB55534; 16). Processed dosage matrices, per-species callability tables, permutation outputs, the sensitivity layers, equivalence bounds, dense planning subsamples, matching-sensitivity and shrinkage outputs, and all analysis scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v11.0) and archived at Zenodo (DOI 10.5281/zenodo.25568363); the revision analyses, extended tables and figure scripts accompany this submission.
+All sequencing data are public: Qin 2014 (NCBI Sequence Read Archive [SRA]/ENA BioProject PRJEB6337 as deposited by the original authors; 10), Loomba 2017 (NCBI SRA as deposited; 14), and the EPoS metagenomes (ENA PRJEB55534; 16). Processed dosage matrices, per-species callability tables, permutation outputs, the sensitivity layers, equivalence bounds, dense planning subsamples, matching-sensitivity and shrinkage outputs, and all analysis scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v11.0.1) and archived at Zenodo (DOI 10.5281/zenodo.25568363); the revision analyses, extended tables and figure scripts accompany this submission.
 
 ---
 

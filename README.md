@@ -1,15 +1,22 @@
-# m3_snv — analysis code and derived data (release v11.0)
+# m3_snv — analysis code and derived data (release v11.0.1)
 
 Companion repository for the manuscript **“A detectability boundary for microbial strain
 variants in public liver disease metagenomes”** (submitted to *mSystems*, 2026).
 
-Release: `v11.0` (2026-12-26). This release updates the archive from `v3.0.1` to the final
+Release: `v11.0.1` (2026-12-26; patch of `v11.0`). This release updates the archive from `v3.0.1` to the final
 revised manuscript (v11): supplementary tables and figures are numbered in first-citation
 order (Table S1–S32, Fig. S1–S7), the source scripts and derived outputs of the revision
 analyses are included, and the manuscript, cover letter and Supplementary Materials PDF
 are those submitted. Numbers reported in the manuscript are unchanged from v3.0.1; only
 the supplementary numbering (and the revision edits/reanalyses recorded in the manuscript
 and its Supplementary Note) differ.
+
+Patch `v11.0.1` restores the manuscript title to its wording before the v8 title edit
+("A detectability boundary for microbial strain variants in public liver disease
+metagenomes"), aligns the GitHub tag cited in the manuscript, cover letter and Table S32
+with this release, and adds the MIT `LICENSE` file. The 3× GT-Pro scope qualifiers in
+the Abstract, Importance and Limitations are retained; no numerical value, result,
+figure or table changed relative to `v11.0`.
 
 ## What the study does
 
@@ -114,7 +121,9 @@ GT-Pro (genotyping), `fastp` (trimming), `GEMMA 0.98.5` (site-level LMM), `GTDB-
 ## Archiving and citation
 
 Archived releases: https://doi.org/10.5281/zenodo.25568363 (concept DOI, resolves to the
-latest version on Zenodo; previous versions: v3.0.1 = 10.5281/zenodo.25571177,
-v3.0.0 = 10.5281/zenodo.25568364). Code repository:
+latest version on Zenodo; previous versions: v11.0 = 10.5281/zenodo.25653538,
+v3.0.1 = 10.5281/zenodo.25571177, v3.0.0 = 10.5281/zenodo.25568364). Code repository:
 https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes
-(tag `v11.0`). Please cite the manuscript and the archived release.
+(tag `v11.0.1`). Please cite the manuscript and the archived release.
+
+The release is distributed under the MIT License (see `LICENSE`).

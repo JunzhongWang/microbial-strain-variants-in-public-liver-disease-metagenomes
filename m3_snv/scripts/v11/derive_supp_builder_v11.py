@@ -169,6 +169,12 @@ def main():
     new_span = "\n".join(out).rstrip("\n") + "\n\n"
     s = s[:a] + new_span + s[b:]
 
+    # ---- 3b. v11.0.1 (2026-12-26): revert the manuscript title to the pre-v8 wording
+    # (drop the "3×-called" qualifier from the printed/meta title only; the abstract,
+    #  Importance and limitation sentences keep their 3× GT-Pro qualifiers).
+    assert s.count("for 3×-called microbial strain variants") == 2, s.count("for 3×-called microbial strain variants")
+    s = s.replace("for 3×-called microbial strain variants", "for microbial strain variants")
+
     # ---- 4. cover sentence reference -----------------------------------
     assert "Table S17 lists" in s
     s = s.replace("Table S17 lists", "Table S32 lists")

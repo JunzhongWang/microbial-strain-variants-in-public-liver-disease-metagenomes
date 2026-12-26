@@ -26,7 +26,7 @@ MAP = os.path.join(M3, "scripts", "v11", "renumber_map_20261226.tsv")
 MAIN = "M3A_manuscript_v11_mSystems_20261226.md"
 COVER = "Cover_Letter_v11_mSystems_20261226.md"
 NOTE = "Supplementary_Note_S1_v11.md"
-TITLE = "A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes"
+TITLE = "A detectability boundary for microbial strain variants in public liver disease metagenomes"
 SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ"
 SUB = "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₔₕₖₗₘₙₚₛₜ"
 ALL = SUP + SUB
@@ -65,7 +65,7 @@ COVER_CLOSE_V112 = ("no results, numerical values, figures or tables were altere
                     "renumbering described in item 10).")
 COVER_CLOSE_NEW = "these editorial changes altered no results, numerical values, figures or tables."
 TAG_OLD = "(tag v3.0.1)"
-TAG_NEW = "(tag v11.0)"   # v11.4 (2026-12-26): GitHub release tag aligned with the v11.0 archive
+TAG_NEW = "(tag v11.0.1)"  # v11.0.1 (2026-12-26): title-revert patch release; tag cited in text/10 S32 rows
 
 BODY = (r"S\d+[A-C]?(?:(?:\s*,\s*|\s+and\s+|\s*[–—-]\s*)"
         r"(?:S\d+[A-C]?|[A-C](?![A-Za-z0-9])))*")
@@ -90,8 +90,10 @@ def skeleton(t):
     t = t.replace("The revised Abstract is 248 words", "The revised Abstract is 250 words")
     t = t.replace(COVER_ITEM9_NEW, COVER_ITEM9_OLD)
     t = t.replace(COVER_CLOSE_NEW, COVER_CLOSE_OLD)
-    # v11.4 (2026-12-26) authorized release-tag backfill: fold tag back to v10 phrasing
-    t = t.replace("tag v11.0", "tag v3.0.1")
+    # v11.0.1 (2026-12-26) title revert: fold the dropped qualifier back to v10 phrasing
+    t = t.replace("for 3×-called microbial strain variants", "for microbial strain variants")
+    # v11.4 / v11.0.1 release-tag backfill: fold tag back to v10 phrasing
+    t = t.replace("tag v11.0.1", "tag v3.0.1").replace("tag v11.0", "tag v3.0.1")
     return RE_REF.sub(r"\1\2<REF>", t)
 
 
@@ -185,6 +187,13 @@ def main():
     ]
     for t, s in checks:
         assert s in t, s
+    # v11.0.1 (2026-12-26): manuscript title reverts to the pre-v8 wording (no "3×-called");
+    # the 3× GT-Pro scope sentences in Abstract / Importance / Limitations are retained.
+    assert ("## Title\n\n**%s**" % TITLE) in bm
+    assert ('**"%s,"**' % TITLE) in bc
+    assert "3×-called" not in bm and "3×-called" not in bc
+    assert "(GT-Pro, 3× calls)" in bm and "under 3× GT-Pro calls" in bm
+    assert "anchored to the 3× GT-Pro calling pipeline" in bm
     for t, s in [(bn, "Tables S26–S32"), (bn, "Tables S26 and S27"), (bn, "Tables S1, S3, S4, S16"),
                  (bm, "the 80%-power boundary \u03b480"), (bc, "The revised Abstract is 250 words"),
                  (bm, "Tables S22–S24"), (bm, "Tables S23 and S24"),
@@ -264,10 +273,10 @@ def main():
     s32 = open(os.path.join(V11, "tables_canonical", "Table_S32_reproducibility_manifest.tsv")).read()
     assert "Tables S1 and S2" in s32 and "Tables S3 and S16" in s32 and "Tables S17 and S20" in s32
     src32 = open(os.path.join(V11, "tables", "Table_S17_reproducibility_v4.tsv"), encoding="utf-8").read()
-    assert s32.count("GitHub tag v11.0") == 10 and "tag v3.0.1" not in s32, s32.count("GitHub tag v11.0")
-    assert src32.count("GitHub tag v11.0") == 10 and "tag v3.0.1" not in src32
+    assert s32.count("GitHub tag v11.0.1") == 10 and "tag v3.0.1" not in s32 and "tag v11.0;" not in s32, s32.count("GitHub tag v11.0.1")
+    assert src32.count("GitHub tag v11.0.1") == 10 and "tag v3.0.1" not in src32 and "tag v11.0;" not in src32
     print("[4b] canonical content identical to v10 except the 3 cross-referenced tables; "
-          "release tag v11.0 backfilled in main/Cover and 10 S32 rows")
+          "release tag v11.0.1 backfilled in main/Cover and 10 S32 rows; title without 3×-called")
 
     # ---------- 5. figures ------------------------------------------------
     figs = sorted(os.listdir(os.path.join(V11, "figures")))
@@ -298,6 +307,7 @@ def main():
         got_sub = collections.Counter("".join(r.xpath(".//w:t/text()", namespaces=NS)) for r in runs_sub)
         assert got_sup == exp_sup and got_sub == exp_sub
         full = "".join(root.xpath("//w:t/text()", namespaces=NS))
+        assert TITLE in full and "3×-called" not in full
         assert sum(ch in ALL for ch in full) == 0
         x = z.read("word/document.xml").decode("utf-8")
         assert x.count("<w:ins ") == 0 and x.count("<w:del ") == 0 and "commentReference" not in x
@@ -332,7 +342,7 @@ def main():
     assert ds.page_count == 124, ds.page_count
     ts = "".join(p.get_text() for p in ds)
     tn = nonws(ts)
-    assert "v11, 2026-12-26" in ds.metadata.get("title", "") and "3×-called" in ds.metadata.get("title", "")
+    assert ds.metadata.get("title") == "Supplementary Materials (v11, 2026-12-26) — " + TITLE
     assert sum(ch in ALL for ch in ts) == 0 and "\ufffd" not in ts and "□" not in ts
     # printed order of table and figure headings (skip TOC pages 1-2)
     seq, seen = [], set()
