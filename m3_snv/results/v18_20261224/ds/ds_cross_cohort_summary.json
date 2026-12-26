@@ -1,0 +1,98 @@
+{
+ "pair|loomba-epos": {
+  "n_species": 61,
+  "n_sites_median": 941.0,
+  "n_sites_range": [
+   47,
+   51078
+  ],
+  "spearman_median": 0.0,
+  "spearman_q25": -0.068,
+  "spearman_q75": 0.057,
+  "spearman_min": -0.277,
+  "spearman_max": 0.401,
+  "pearson_median": 0.018,
+  "frac_positive_spearman": 0.4918032786885246,
+  "frac_positive_pearson": 0.5409836065573771
+ },
+ "pair|qin-epos": {
+  "n_species": 29,
+  "n_sites_median": 1452.0,
+  "n_sites_range": [
+   298,
+   40014
+  ],
+  "spearman_median": -0.033,
+  "spearman_q25": -0.107,
+  "spearman_q75": 0.029,
+  "spearman_min": -0.413,
+  "spearman_max": 0.183,
+  "pearson_median": -0.04,
+  "frac_positive_spearman": 0.3793103448275862,
+  "frac_positive_pearson": 0.3793103448275862
+ },
+ "pair|qin-loomba": {
+  "n_species": 18,
+  "n_sites_median": 1004.0,
+  "n_sites_range": [
+   48,
+   38740
+  ],
+  "spearman_median": -0.08349999999999999,
+  "spearman_q25": -0.17425,
+  "spearman_q75": 0.051250000000000004,
+  "spearman_min": -0.496,
+  "spearman_max": 0.273,
+  "pearson_median": -0.079,
+  "frac_positive_spearman": 0.3888888888888889,
+  "frac_positive_pearson": 0.3888888888888889
+ },
+ "triple|loomba-epos": {
+  "n_species": 18,
+  "n_sites_median": 840.5,
+  "n_sites_range": [
+   46,
+   37421
+  ],
+  "spearman_median": -0.015,
+  "spearman_q25": -0.10099999999999999,
+  "spearman_q75": 0.13475,
+  "spearman_min": -0.29,
+  "spearman_max": 0.412,
+  "pearson_median": -0.002999999999999999,
+  "frac_positive_spearman": 0.5,
+  "frac_positive_pearson": 0.5
+ },
+ "triple|qin-epos": {
+  "n_species": 18,
+  "n_sites_median": 840.5,
+  "n_sites_range": [
+   46,
+   37421
+  ],
+  "spearman_median": -0.024,
+  "spearman_q25": -0.105,
+  "spearman_q75": 0.08675000000000001,
+  "spearman_min": -0.427,
+  "spearman_max": 0.176,
+  "pearson_median": -0.0245,
+  "frac_positive_spearman": 0.4444444444444444,
+  "frac_positive_pearson": 0.4444444444444444
+ },
+ "triple|qin-loomba": {
+  "n_species": 18,
+  "n_sites_median": 840.5,
+  "n_sites_range": [
+   46,
+   37421
+  ],
+  "spearman_median": -0.1135,
+  "spearman_q25": -0.1735,
+  "spearman_q75": 0.04675,
+  "spearman_min": -0.47,
+  "spearman_max": 0.312,
+  "pearson_median": -0.111,
+  "frac_positive_spearman": 0.3888888888888889,
+  "frac_positive_pearson": 0.3333333333333333
+ }
+}

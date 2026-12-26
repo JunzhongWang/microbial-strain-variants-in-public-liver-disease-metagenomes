@@ -1,0 +1,1859 @@
+{
+ "generated": "2026-12-26",
+ "src": "docs/revision_v6",
+ "dst": "docs/revision_v7",
+ "files": {
+  "main": {
+   "src": "docs/revision_v6/M3A_manuscript_v6_mSystems_20261226.md",
+   "dst": "docs/revision_v7/M3A_manuscript_v7_mSystems_20261226.md",
+   "md5_src": "4d6d9c48f318783634968dac1b346fa1",
+   "md5_dst": "9068ce2ef30fed6f0b6d93dbac93428a",
+   "mark_chars": 242,
+   "tags": 152,
+   "tags_sup": 113,
+   "tags_sub": 39,
+   "absorbed_greek": [
+    {
+     "line": 129,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "undary. The boundary δ80 = √(q₁₋α(T) − q₂₀(T)) is the coherent "
+    },
+    {
+     "line": 233,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "9 Loomba, 203 EPoS), δ80 = √(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) a"
+    },
+    {
+     "line": 233,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "δ80 = √(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅"
+    },
+    {
+     "line": 233,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": " = √(q₁₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅). The same quantities w"
+    }
+   ],
+   "equality_after_strip": true,
+   "records": [
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "sease  **Authors**: Jing Zhang¹, Xiaoya Huang¹, Man Liang², X"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "s**: Jing Zhang¹, Xiaoya Huang¹, Man Liang², Xiangyu Chen¹, Z"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ang¹, Xiaoya Huang¹, Man Liang², Xiangyu Chen¹, Zhaozhao Zhao"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "ang¹, Man Liang², Xiangyu Chen¹, Zhaozhao Zhao¹, Chuan Cheng³"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": ", Xiangyu Chen¹, Zhaozhao Zhao¹, Chuan Cheng³, Tiantian Pan²,"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "³",
+     "replacement": "<sup>3</sup>",
+     "inner": "3",
+     "absorbed_greek": "",
+     "context": "¹, Zhaozhao Zhao¹, Chuan Cheng³, Tiantian Pan², Junzhong Wang"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "o¹, Chuan Cheng³, Tiantian Pan², Junzhong Wang¹,\\*  ¹ Departm"
+    },
+    {
+     "line": 7,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": ", Tiantian Pan², Junzhong Wang¹,\\*  ¹ Department of Infectiou"
+    },
+    {
+     "line": 9,
+     "kind": "sup",
+     "original": "¹",
+     "replacement": "<sup>1</sup>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "tian Pan², Junzhong Wang¹,\\*  ¹ Department of Infectious Dise"
+    },
+    {
+     "line": 10,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "n, People's Republic of China ² Department of Forensic Medici"
+    },
+    {
+     "line": 11,
+     "kind": "sup",
+     "original": "³",
+     "replacement": "<sup>3</sup>",
+     "inner": "3",
+     "absorbed_greek": "",
+     "context": "n, People's Republic of China ³ Information and Data Center, "
+    },
+    {
+     "line": 71,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "* < 0.05, 0 after BH; median I² = 0; same direction in 30/73."
+    },
+    {
+     "line": 71,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "6 (Qin) and 0.63 (EPoS) with R² 0.96 and 0.99, whereas the Lo"
+    },
+    {
+     "line": 71,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " fit was unstable (c = 0.70, R² 0.09; 0.78 for pairs ≥20), so"
+    },
+    {
+     "line": 77,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " coverage 1 − e^{−λ}(1 + λ + λ²/2). Under this model Qin (D_e"
+    },
+    {
+     "line": 77,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "t half the variance (Pearson R² = 0.52; RMSE = 0.082, fractio"
+    },
+    {
+     "line": 77,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "median prediction was 2.5 × 10⁻⁴ (median ratio 35.5) and the q"
+    },
+    {
+     "line": 79,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "binomial with case status, log₁₀ read share and log₁₀ total GT"
+    },
+    {
+     "line": 79,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "atus, log₁₀ read share and log₁₀ total GT-Pro-assigned reads a"
+    },
+    {
+     "line": 79,
+     "kind": "sup",
+     "original": "¹³",
+     "replacement": "<sup>13</sup>",
+     "inner": "13",
+     "absorbed_greek": "",
+     "context": " with a spline OR of 1.07 × 10¹³ for 100441), each carrying <0"
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "R 0.973 (95% CI 0.950–0.996; I² = 76%); a cubic spline for re"
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁴",
+     "replacement": "<sup>4</sup>",
+     "inner": "4",
+     "absorbed_greek": "",
+     "context": "376); seven species had φ > 10⁴, and excluding them left the "
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁴",
+     "replacement": "<sup>4</sup>",
+     "inner": "4",
+     "absorbed_greek": "",
+     "context": "0.996). Among the seven φ > 10⁴ species, 103990 had the only "
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁻⁵³",
+     "replacement": "<sup>−53</sup>",
+     "inner": "−53",
+     "absorbed_greek": "",
+     "context": " ratio (OR 6.9, *P* = 9.7 × 10⁻⁵³); the other six had *P* ≥ 0.0"
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁻⁴⁶",
+     "replacement": "<sup>−46</sup>",
+     "inner": "−46",
+     "absorbed_greek": "",
+     "context": "decile: OR 7.2, *P* = 2.1 × 10⁻⁴⁶) but driven by three read-sha"
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁻¹⁴",
+     "replacement": "<sup>−14</sup>",
+     "inner": "−14",
+     "absorbed_greek": "",
+     "context": "erate fit (100162: OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numer"
+    },
+    {
+     "line": 81,
+     "kind": "sup",
+     "original": "⁸",
+     "replacement": "<sup>8</sup>",
+     "inner": "8",
+     "absorbed_greek": "",
+     "context": "62: OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numerically zero),"
+    },
+    {
+     "line": 85,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "0.96 for the blocks; Pearson R² = 0.52, RMSE = 0.082 across t"
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "orrection (threshold 1.13 × 10⁻⁶; minimum *P* = 1.62 × 10⁻⁴ at"
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": " 10⁻⁶; minimum *P* = 1.62 × 10⁻⁴ at 100078|691942|A>T). The st"
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "ibrated: 40 sites had *P* < 10⁻³ against 44.3 expected, 2,459 "
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "locks, minimum *P* = 6.09 × 10⁻⁵ (101337|472306|T>C), 42 sites"
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "306|T>C), 42 sites at *P* < 10⁻³ and 2,709 at *P* < 0.05, λ = "
+    },
+    {
+     "line": 89,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "e main model (r = 0.86 on −log₁₀ *P*; 16 sites at *P* < 10⁻³ i"
+    },
+    {
+     "line": 89,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "og₁₀ *P*; 16 sites at *P* < 10⁻³ in common; Table S1).  Loomba"
+    },
+    {
+     "line": 91,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "o hit (minimum *P* = 1.26 × 10⁻³ at 100033|3044874|T>C against"
+    },
+    {
+     "line": 91,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "ainst a threshold of 5.90 × 10⁻⁶), λ = 0.82 and 231 sites at *"
+    },
+    {
+     "line": 91,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "o hit (minimum *P* = 2.08 × 10⁻⁶ against 3.74 × 10⁻⁷), but its"
+    },
+    {
+     "line": 91,
+     "kind": "sup",
+     "original": "⁻⁷",
+     "replacement": "<sup>−7</sup>",
+     "inner": "−7",
+     "absorbed_greek": "",
+     "context": " 2.08 × 10⁻⁶ against 3.74 × 10⁻⁷), but its site-level *P*-valu"
+    },
+    {
+     "line": 93,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "ith a minimum *P* of 2.27 × 10⁻⁶ (103694|1972446|T>C) against "
+    },
+    {
+     "line": 93,
+     "kind": "sup",
+     "original": "⁻⁷",
+     "replacement": "<sup>−7</sup>",
+     "inner": "−7",
+     "absorbed_greek": "",
+     "context": "ferroni threshold of 2.99 × 10⁻⁷, λ = 0.99, no BH hit (minimum"
+    },
+    {
+     "line": 97,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "utations; minimum *P* = 5 × 10⁻⁵, the exact floor of Phipson a"
+    },
+    {
+     "line": 97,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "ntrols were matched 1:1 on log₁₀ species coverage (caliper 0.2"
+    },
+    {
+     "line": 99,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "-fold; binomial *P* = 1.1 × 10⁻⁴; Fig. 2A), and one passed Bon"
+    },
+    {
+     "line": 99,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "orrection (0.05/31 = 1.61 × 10⁻³) and BH-FDR: species 102057 ("
+    },
+    {
+     "line": 101,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "nferroni threshold of 7.2 × 10⁻⁴ and a minimum q of 0.22. None"
+    },
+    {
+     "line": 103,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "ected (binomial *P* = 1.3 × 10⁻⁶), with a minimum *P* of 0.000"
+    },
+    {
+     "line": 103,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "0008 (102993) against 2.5 × 10⁻⁴ and a minimum q of 0.086. Of "
+    },
+    {
+     "line": 105,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "n Qin (binomial *P* = 1.1 × 10⁻⁴) and EPoS (*P* = 1.3 × 10⁻⁶) "
+    },
+    {
+     "line": 105,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "10⁻⁴) and EPoS (*P* = 1.3 × 10⁻⁶) but not Loomba (*P* = 0.13; "
+    },
+    {
+     "line": 107,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "ce-matched carriers). (A) −log₁₀ permutation *P*, ranked; dash"
+    },
+    {
+     "line": 107,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "threshold (0.05/31 = 1.61 × 10⁻³); dotted line: 0.05; four hig"
+    },
+    {
+     "line": 107,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "74, q_bon = 0.00731). (C) −log₁₀ permutation *P* against the s"
+    },
+    {
+     "line": 113,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "ermutation floor (*P* = 5 × 10⁻⁵; Fig. 4A), and the all-sample"
+    },
+    {
+     "line": 115,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "23 cases and 114 controls. Log₁₀ mean coverage and carrier fra"
+    },
+    {
+     "line": 115,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "reptococcus* vestibularis; log₁₀ coverage differences +1.3 to "
+    },
+    {
+     "line": 115,
+     "kind": "sup",
+     "original": "⁻¹¹",
+     "replacement": "<sup>−11</sup>",
+     "inner": "−11",
+     "absorbed_greek": "",
+     "context": "fferences +1.3 to +1.8, q < 10⁻¹¹) and butyrate producers were "
+    },
+    {
+     "line": 115,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "ed at the abundance level (log₁₀ difference −0.53, *P* = 0.000"
+    },
+    {
+     "line": 117,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " six run-ordered blocks give χ² *P* = 1.3 × 10⁻³⁵ (Fig. 4C). "
+    },
+    {
+     "line": 117,
+     "kind": "sup",
+     "original": "⁻³⁵",
+     "replacement": "<sup>−35</sup>",
+     "inner": "−35",
+     "absorbed_greek": "",
+     "context": " blocks give χ² *P* = 1.3 × 10⁻³⁵ (Fig. 4C). The deposited Vali"
+    },
+    {
+     "line": 123,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ered blocks of ~40 subjects: χ² *P* = 1.3 × 10⁻³⁵). (D) Split"
+    },
+    {
+     "line": 123,
+     "kind": "sup",
+     "original": "⁻³⁵",
+     "replacement": "<sup>−35</sup>",
+     "inner": "−35",
+     "absorbed_greek": "",
+     "context": "40 subjects: χ² *P* = 1.3 × 10⁻³⁵). (D) Split-half reproducibil"
+    },
+    {
+     "line": 129,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "undary. The boundary δ80 = √(q₁₋α(T) − q₂₀(T)) is the coherent "
+    },
+    {
+     "line": 129,
+     "kind": "sub",
+     "original": "₂₀",
+     "replacement": "<sub>20</sub>",
+     "inner": "20",
+     "absorbed_greek": "",
+     "context": "e boundary δ80 = √(q₁₋α(T) − q₂₀(T)) is the coherent shift of "
+    },
+    {
+     "line": 129,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ifference (T_alt = T + 2δM + δ², where M is the weighted sign"
+    },
+    {
+     "line": 133,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "in three × 0.25). The median I² was 0, and 12 species had I² "
+    },
+    {
+     "line": 133,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "I² was 0, and 12 species had I² > 50%. The only Bonferroni-le"
+    },
+    {
+     "line": 133,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": ".0030 to 0.0027; *P* = 0.93; I² = 0). Among the remaining Qin"
+    },
+    {
+     "line": 137,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "* < 0.05, 0 after BH, median I² = 0, same sign in 30/73.](doc"
+    },
+    {
+     "line": 143,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "minal (binomial *P* ≤ 1.3 × 10⁻⁶), with zero Bonferroni hits a"
+    },
+    {
+     "line": 149,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "–33 of 139–203 (*P* ≤ 2.3 × 10⁻⁴) and Loomba 3–6 of 63–69 (*P*"
+    },
+    {
+     "line": 151,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "mal–normal model (δ̂ ~ N(δ, SE²), δ ~ N(0, τ²), half-normal p"
+    },
+    {
+     "line": 151,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "el (δ̂ ~ N(δ, SE²), δ ~ N(0, τ²), half-normal prior on τ with"
+    },
+    {
+     "line": 151,
+     "kind": "sup",
+     "original": "⁻⁸",
+     "replacement": "<sup>−8</sup>",
+     "inner": "−8",
+     "absorbed_greek": "",
+     "context": "δ| > 0.05) stayed below 3 × 10⁻⁸ in every species. No test's 9"
+    },
+    {
+     "line": 159,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "0 ≈ c/√P (c = 0.66 and 0.63; R² 0.96 and 0.99; Fig. S4D); Loo"
+    },
+    {
+     "line": 159,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "a, with 26 pairs, was noisy (R² 0.09). Inverting the relation"
+    },
+    {
+     "line": 165,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": " ≥5 matched pairs) at *P* < 10⁻³ (12.8 expected; Table S9). It"
+    },
+    {
+     "line": 171,
+     "kind": "sup",
+     "original": "³",
+     "replacement": "<sup>3</sup>",
+     "inner": "3",
+     "absorbed_greek": "",
+     "context": "y of ≥3× coverage roughly as λ³/6 at low coverage. This shift"
+    },
+    {
+     "line": 177,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "lf the variance unexplained (R² = 0.52) and is overdispersed "
+    },
+    {
+     "line": 177,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "tests, 16.5%), meta-analytic I² rests on k = 2 for most speci"
+    },
+    {
+     "line": 197,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "genomic inflation λ = median χ²₁ / 0.4549.  ### Diagnostics f"
+    },
+    {
+     "line": 197,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "enomic inflation λ = median χ²₁ / 0.4549.  ### Diagnostics fo"
+    },
+    {
+     "line": 201,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "d the median-based λ (median χ²₁/0.4549) and a trimmed λ (med"
+    },
+    {
+     "line": 201,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": " the median-based λ (median χ²₁/0.4549) and a trimmed λ (medi"
+    },
+    {
+     "line": 201,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "549) and a trimmed λ (median χ²₁ among sites with *P* ≤ 0.5 d"
+    },
+    {
+     "line": 201,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "49) and a trimmed λ (median χ²₁ among sites with *P* ≤ 0.5 di"
+    },
+    {
+     "line": 201,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ded by 1.3233, the median of χ²₁ truncated at *P* = 0.5), wit"
+    },
+    {
+     "line": 201,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "ed by 1.3233, the median of χ²₁ truncated at *P* = 0.5), with"
+    },
+    {
+     "line": 201,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " x_S β + ε with covariance σ_e²(λK_SS + I), λ fixed at the bl"
+    },
+    {
+     "line": 205,
+     "kind": "sup",
+     "original": "⁻⁸",
+     "replacement": "<sup>−8</sup>",
+     "inner": "−8",
+     "absorbed_greek": "",
+     "context": "and 15 sites at *P* = 9.6 × 10⁻⁸ to 2.2 × 10⁻²² (Fig. S5C), al"
+    },
+    {
+     "line": 205,
+     "kind": "sup",
+     "original": "⁻²²",
+     "replacement": "<sup>−22</sup>",
+     "inner": "−22",
+     "absorbed_greek": "",
+     "context": "t *P* = 9.6 × 10⁻⁸ to 2.2 × 10⁻²² (Fig. S5C), all spurious and "
+    },
+    {
+     "line": 209,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ed); T = Σ w·(p_case − p_ctrl)²/Σ w with w = 2·n_case·n_ctrl/"
+    },
+    {
+     "line": 209,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "inimum attainable *P* = 5 × 10⁻⁵); where more than 4,000 sites"
+    },
+    {
+     "line": 209,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "nd controls matched 1:1 on log₁₀ species mean coverage (neares"
+    },
+    {
+     "line": 221,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "oups, carrier fraction and log₁₀ mean coverage were compared b"
+    },
+    {
+     "line": 229,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ered blocks of ~40 subjects (χ² test of block × outcome). Dis"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "9 Loomba, 203 EPoS), δ80 = √(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) a"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₂₀",
+     "replacement": "<sub>20</sub>",
+     "inner": "20",
+     "absorbed_greek": "",
+     "context": "a, 203 EPoS), δ80 = √(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) and δ95"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "δ80 = √(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₅₀",
+     "replacement": "<sub>50</sub>",
+     "inner": "50",
+     "absorbed_greek": "",
+     "context": "(q₁₋α − q₂₀), δ50 = √(q₁₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅). The"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": " = √(q₁₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅). The same quantities w"
+    },
+    {
+     "line": 233,
+     "kind": "sub",
+     "original": "₀₅",
+     "replacement": "<sub>05</sub>",
+     "inner": "05",
+     "absorbed_greek": "",
+     "context": "₋α − q₅₀) and δ95 = √(q₁₋α − q₀₅). The same quantities were co"
+    },
+    {
+     "line": 233,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "s (T and *P* differ by ≤5 × 10⁻⁵).  ### Monte Carlo check of δ"
+    },
+    {
+     "line": 237,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "k, M_k) pairs where T_k = Σw d²/Σw and M_k = Σw d/Σw for the "
+    },
+    {
+     "line": 237,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " to T_alt(k) = T_k + 2δM_k + δ². For a grid δ = m·δ80 (m = 0,"
+    },
+    {
+     "line": 237,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "-draw roots r_k = −M_k + √(M_k² + q_bon − T_k) (r_k = 0 when "
+    },
+    {
+     "line": 241,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "d together with Cochran's Q, I² = max(0, (Q − df)/Q), τ² = ma"
+    },
+    {
+     "line": 241,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " Q, I² = max(0, (Q − df)/Q), τ² = max(0, (Q − df)/C), a z-tes"
+    },
+    {
+     "line": 253,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " was regressed on centered log₁₀ mean species coverage over ge"
+    },
+    {
+     "line": 257,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " modeled as δ̂_i ~ N(δ_i, SE_i²) with δ_i ~ N(0, τ²) and a ha"
+    },
+    {
+     "line": 257,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "(δ_i, SE_i²) with δ_i ~ N(0, τ²) and a half-normal prior on τ"
+    },
+    {
+     "line": 261,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " target boundary δ* was (c/δ*)² with c and its 95% CI from th"
+    },
+    {
+     "line": 277,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "table sites; sites at *P* < 10⁻³ were enumerated against expec"
+    },
+    {
+     "line": 281,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "(X ≥ 3) = 1 − e^{−λ}(1 + λ + λ²/2). Setting P = 0.8 gives λ ≈"
+    },
+    {
+     "line": 285,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " 1 − e^{−λ_is}(1 + λ_is + λ_is²/2) with λ_is = D_eff·p_is/L, "
+    },
+    {
+     "line": 285,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "squared Pearson correlation (R²; with Spearman ρ also reporte"
+    },
+    {
+     "line": 285,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ersion index D_s = (y_s − p_s)²/[p_s(1 − p_s)/237], the squar"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₀",
+     "replacement": "<sub>0</sub>",
+     "inner": "0",
+     "absorbed_greek": "",
+     "context": "binomial model logit(y_is) = β₀ + β₁·case_i + β₂·log₁₀ s_is +"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "ial model logit(y_is) = β₀ + β₁·case_i + β₂·log₁₀ s_is + β₃·l"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₂",
+     "replacement": "<sub>2</sub>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "git(y_is) = β₀ + β₁·case_i + β₂·log₁₀ s_is + β₃·log₁₀ T_i, wi"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "_is) = β₀ + β₁·case_i + β₂·log₁₀ s_is + β₃·log₁₀ T_i, with s_i"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₃",
+     "replacement": "<sub>3</sub>",
+     "inner": "3",
+     "absorbed_greek": "",
+     "context": " β₁·case_i + β₂·log₁₀ s_is + β₃·log₁₀ T_i, with s_is the spec"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "ase_i + β₂·log₁₀ s_is + β₃·log₁₀ T_i, with s_is the species re"
+    },
+    {
+     "line": 289,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " n_s, and overdispersion φ = X²/(n_obs − 4) is estimated at t"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " A spline variant replaced log₁₀ s_is with a 3-df cubic spline"
+    },
+    {
+     "line": 289,
+     "kind": "sub",
+     "original": "₁",
+     "replacement": "<sub>1</sub>",
+     "inner": "1",
+     "absorbed_greek": "",
+     "context": "species case odds ratios exp β₁ were summarized and combined "
+    },
+    {
+     "line": 328,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " level means: c = 0.66 (Qin; R² 0.96), 0.63 (EPoS; R² 0.99) a"
+    },
+    {
+     "line": 328,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " (Qin; R² 0.96), 0.63 (EPoS; R² 0.99) and 0.70 (Loomba; R² 0."
+    },
+    {
+     "line": 328,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "; R² 0.99) and 0.70 (Loomba; R² 0.09; the Loomba curve is noi"
+    },
+    {
+     "line": 329,
+     "kind": "sup",
+     "original": "⁻⁸",
+     "replacement": "<sup>−8</sup>",
+     "inner": "−8",
+     "absorbed_greek": "",
+     "context": "ass Bonferroni (*P* = 9.6 × 10⁻⁸ to 2.2 × 10⁻²²), all attribut"
+    },
+    {
+     "line": 329,
+     "kind": "sup",
+     "original": "⁻²²",
+     "replacement": "<sup>−22</sup>",
+     "inner": "−22",
+     "absorbed_greek": "",
+     "context": " (*P* = 9.6 × 10⁻⁸ to 2.2 × 10⁻²²), all attributable to the car"
+    },
+    {
+     "line": 332,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "0× carrier gate; observed −log₁₀ *P* against expected under th"
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "4,298 sites; min *P* 1.62 × 10⁻⁴; λ = 1.15), the Qin covariate"
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻⁵",
+     "replacement": "<sup>−5</sup>",
+     "inner": "−5",
+     "absorbed_greek": "",
+     "context": "verage only; min *P* 6.09 × 10⁻⁵; 42 sites at *P* < 10⁻³; λ = "
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "9 × 10⁻⁵; 42 sites at *P* < 10⁻³; λ = 1.20; no Bonferroni hit)"
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "8,482 sites; min *P* 1.26 × 10⁻³; λ = 0.82), the initial Loomb"
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "3,740 sites; min *P* 2.08 × 10⁻⁶; λ = 1.25; tail depleted; ret"
+    },
+    {
+     "line": 333,
+     "kind": "sup",
+     "original": "⁻⁶",
+     "replacement": "<sup>−6</sup>",
+     "inner": "−6",
+     "absorbed_greek": "",
+     "context": "7,501 sites; min *P* 2.27 × 10⁻⁶; λ = 0.99; no BH hit), and th"
+    },
+    {
+     "line": 337,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "nd controls, difference in log₁₀ mean coverage, Wilcoxon *P* a"
+    },
+    {
+     "line": 339,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "pooled estimates, 95% CI, Q, I², τ², BH q, same-sign flag). -"
+    },
+    {
+     "line": 339,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ed estimates, 95% CI, Q, I², τ², BH q, same-sign flag). - **T"
+    },
+    {
+     "line": 357,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "ons in nine bins from *P* < 10⁻⁴ to *P* > 0.8. - **Table S25.*"
+    },
+    {
+     "line": 363,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " quasi-binomial model with log₁₀ read share and log₁₀ total as"
+    },
+    {
+     "line": 363,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " with log₁₀ read share and log₁₀ total assigned reads as covar"
+    },
+    {
+     "line": 363,
+     "kind": "sub",
+     "original": "₂",
+     "replacement": "<sub>2</sub>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " per 10-fold read share (exp β₂), and the case odds ratio and"
+    },
+    {
+     "line": 363,
+     "kind": "sup",
+     "original": "¹³",
+     "replacement": "<sup>13</sup>",
+     "inner": "13",
+     "absorbed_greek": "",
+     "context": " with a spline OR of 1.07 × 10¹³ for 100441) arise from sparse"
+    },
+    {
+     "line": 364,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " quasi-binomial model with log₁₀ read share and log₁₀ total as"
+    },
+    {
+     "line": 364,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " with log₁₀ read share and log₁₀ total assigned reads (sample-"
+    },
+    {
+     "line": 364,
+     "kind": "sup",
+     "original": "⁻¹⁴",
+     "replacement": "<sup>−14</sup>",
+     "inner": "−14",
+     "absorbed_greek": "",
+     "context": "ly degenerate fit (OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numer"
+    },
+    {
+     "line": 364,
+     "kind": "sup",
+     "original": "⁸",
+     "replacement": "<sup>8</sup>",
+     "inner": "8",
+     "absorbed_greek": "",
+     "context": "it (OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numerically zero; "
+    },
+    {
+     "line": 364,
+     "kind": "sup",
+     "original": "⁴",
+     "replacement": "<sup>4</sup>",
+     "inner": "4",
+     "absorbed_greek": "",
+     "context": "OR 0.993). Of the seven φ > 10⁴ species, 103990 had the only "
+    },
+    {
+     "line": 364,
+     "kind": "sup",
+     "original": "⁻⁵³",
+     "replacement": "<sup>−53</sup>",
+     "inner": "−53",
+     "absorbed_greek": "",
+     "context": " φ 5.6, OR 6.9, *P* = 9.7 × 10⁻⁵³; the other six *P* ≥ 0.009, 1"
+    }
+   ]
+  },
+  "note": {
+   "src": "docs/revision_v6/Supplementary_Note_S1_v6.md",
+   "dst": "docs/revision_v7/Supplementary_Note_S1_v7.md",
+   "md5_src": "c3f7388195ca9835368811954b1af258",
+   "md5_dst": "bf810f3321c15cb467b42a43d5c4c643",
+   "mark_chars": 51,
+   "tags": 30,
+   "tags_sup": 19,
+   "tags_sub": 11,
+   "absorbed_greek": [
+    {
+     "line": 11,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "S), the boundary is  δ80 = √(q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),"
+    },
+    {
+     "line": 11,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "80 = √(q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅)."
+    },
+    {
+     "line": 11,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "50 = √(q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅).  δ80 is the coherent,"
+    },
+    {
+     "line": 19,
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "context": "≈ c/√P  Because both q₂₀ and q₁₋α of the null are fixed by the "
+    }
+   ],
+   "equality_after_strip": true,
+   "records": [
+    {
+     "line": 9,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "c is T = Σ w (p_case − p_ctrl)² / Σ w and the signed effect i"
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "S), the boundary is  δ80 = √(q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),"
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₂₀",
+     "replacement": "<sub>20</sub>",
+     "inner": "20",
+     "absorbed_greek": "",
+     "context": " boundary is  δ80 = √(q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),  δ95 "
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "80 = √(q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅)."
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₅₀",
+     "replacement": "<sub>50</sub>",
+     "inner": "50",
+     "absorbed_greek": "",
+     "context": "q₁₋α − q₂₀),  δ50 = √(q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅).  δ80 "
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "50 = √(q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅).  δ80 is the coherent,"
+    },
+    {
+     "line": 11,
+     "kind": "sub",
+     "original": "₀₅",
+     "replacement": "<sub>05</sub>",
+     "inner": "05",
+     "absorbed_greek": "",
+     "context": "q₁₋α − q₅₀),  δ95 = √(q₁₋α − q₀₅).  δ80 is the coherent, sign-"
+    },
+    {
+     "line": 19,
+     "kind": "sub",
+     "original": "₂₀",
+     "replacement": "<sub>20</sub>",
+     "inner": "20",
+     "absorbed_greek": "",
+     "context": "ng: δ80 ≈ c/√P  Because both q₂₀ and q₁₋α of the null are fixe"
+    },
+    {
+     "line": 19,
+     "kind": "sub",
+     "original": "₁₋α",
+     "replacement": "<sub>1−α</sub>",
+     "inner": "1−α",
+     "absorbed_greek": "α",
+     "context": "≈ c/√P  Because both q₂₀ and q₁₋α of the null are fixed by the "
+    },
+    {
+     "line": 19,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " c = 0.66 (95% CI 0.63–0.69; R² 0.96; slope −0.44) and 0.63 ("
+    },
+    {
+     "line": 19,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " −0.44) and 0.63 (0.62–0.64; R² 0.99; slope −0.49). In Loomba"
+    },
+    {
+     "line": 19,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "isy and shallower (c = 0.70, R² 0.09, slope −0.26; c = 0.78 f"
+    },
+    {
+     "line": 19,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "removed. Inverting, P = (c/δ*)², gives 175 (158–193), 197–241"
+    },
+    {
+     "line": 23,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": " site's dosage on centered log₁₀ mean species coverage and sub"
+    },
+    {
+     "line": 25,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": " 139–203 (EPoS; *P* ≤ 2.3 × 10⁻⁴), with Spearman ρ against bas"
+    },
+    {
+     "line": 27,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "̂_i was modeled as N(δ_i, SE_i²) with δ_i ~ N(0, τ²) and a ha"
+    },
+    {
+     "line": 27,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "(δ_i, SE_i²) with δ_i ~ N(0, τ²) and a half-normal prior on τ"
+    },
+    {
+     "line": 27,
+     "kind": "sup",
+     "original": "⁻⁸",
+     "replacement": "<sup>−8</sup>",
+     "inner": "−8",
+     "absorbed_greek": "",
+     "context": "δ| > 0.05) stayed below 3 × 10⁻⁸ throughout. No species' 95% c"
+    },
+    {
+     "line": 35,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "ble sites, 17 reached *P* < 10⁻³ against 12.8 expected; its te"
+    },
+    {
+     "line": 41,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "st read share gave a Pearson R² = 0.52 (r = 0.723), RMSE 0.08"
+    },
+    {
+     "line": 41,
+     "kind": "sup",
+     "original": "⁻⁴",
+     "replacement": "<sup>−4</sup>",
+     "inner": "−4",
+     "absorbed_greek": "",
+     "context": "are: median predicted 2.5 × 10⁻⁴, observed 0.0084, ratio 35.5,"
+    },
+    {
+     "line": 43,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "inomial GLM: case status + log₁₀ read share + log₁₀ total GT-P"
+    },
+    {
+     "line": 43,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "tatus + log₁₀ read share + log₁₀ total GT-Pro-assigned reads, "
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "R 0.973 (95% CI 0.950–0.996; I² = 76%). Dispersion was compar"
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁴",
+     "replacement": "<sup>4</sup>",
+     "inner": "4",
+     "absorbed_greek": "",
+     "context": "376); seven species had φ > 10⁴, and excluding them left the "
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁻¹⁴",
+     "replacement": "<sup>−14</sup>",
+     "inner": "−14",
+     "absorbed_greek": "",
+     "context": "erate fit (100162: OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numer"
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁸",
+     "replacement": "<sup>8</sup>",
+     "inner": "8",
+     "absorbed_greek": "",
+     "context": "62: OR 9.4 × 10⁻¹⁴, φ 6.1 × 10⁸, *P* and q numerically zero; "
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁴",
+     "replacement": "<sup>4</sup>",
+     "inner": "4",
+     "absorbed_greek": "",
+     "context": "effect. Among the seven φ > 10⁴ species, 103990 had the only "
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁻⁵³",
+     "replacement": "<sup>−53</sup>",
+     "inner": "−53",
+     "absorbed_greek": "",
+     "context": " ratio (OR 6.9, *P* = 9.7 × 10⁻⁵³); the other six had *P* ≥ 0.0"
+    },
+    {
+     "line": 43,
+     "kind": "sup",
+     "original": "⁻⁴⁶",
+     "replacement": "<sup>−46</sup>",
+     "inner": "−46",
+     "absorbed_greek": "",
+     "context": "decile: OR 7.2, *P* = 2.1 × 10⁻⁴⁶) but driven by three read-sha"
+    }
+   ]
+  },
+  "cover": {
+   "src": "docs/revision_v6/Cover_Letter_v6_mSystems_20261226.md",
+   "dst": "docs/revision_v7/Cover_Letter_v7_mSystems_20261226.md",
+   "md5_src": "963948841b3d39398e035ae1fdbe5bf2",
+   "md5_dst": "8a4948ea38ad8fbea024031796e4c31a",
+   "mark_chars": 12,
+   "tags": 9,
+   "tags_sup": 9,
+   "tags_sub": 0,
+   "absorbed_greek": [
+    {
+     "line": 10,
+     "original": "⁻λ",
+     "replacement": "<sup>−λ</sup>",
+     "context": "olving the Poisson model 1 − e⁻λ(1 + λ + λ²/2) = 0.80 gives λ "
+    }
+   ],
+   "equality_after_strip": true,
+   "records": [
+    {
+     "line": 10,
+     "kind": "sup",
+     "original": "⁻λ",
+     "replacement": "<sup>−λ</sup>",
+     "inner": "−λ",
+     "absorbed_greek": "λ",
+     "context": "olving the Poisson model 1 − e⁻λ(1 + λ + λ²/2) = 0.80 gives λ "
+    },
+    {
+     "line": 10,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "oisson model 1 − e⁻λ(1 + λ + λ²/2) = 0.80 gives λ ≈ 4.28, so "
+    },
+    {
+     "line": 12,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "ross the 799 species Pearson R² = 0.52, RMSE = 0.082 and OLS "
+    },
+    {
+     "line": 12,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "sidual model miscalibration (R² = 0.52; RMSE = 0.082; 67-fold"
+    },
+    {
+     "line": 16,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "50), none after BH, median *I*² = 0, 12 species with *I*² > 5"
+    },
+    {
+     "line": 16,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": " *I*² = 0, 12 species with *I*² > 50%, and 30/73 with the sam"
+    },
+    {
+     "line": 16,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "age only: 42 sites at *P* < 10⁻³, 2,709 at *P* < 0.05 against "
+    },
+    {
+     "line": 20,
+     "kind": "sup",
+     "original": "⁻³",
+     "replacement": "<sup>−3</sup>",
+     "inner": "−3",
+     "absorbed_greek": "",
+     "context": "ected; minimum *P* = 1.26 × 10⁻³; no Bonferroni hit; Table S1;"
+    },
+    {
+     "line": 26,
+     "kind": "sup",
+     "original": "¹³",
+     "replacement": "<sup>13</sup>",
+     "inner": "13",
+     "absorbed_greek": "",
+     "context": "09 or a spline OR of 1.07 × 10¹³) each carry <0.001% of the ra"
+    }
+   ]
+  },
+  "table_s16": {
+   "src": "docs/revision_v6/tables/Table_S15_minimum_reporting.tsv",
+   "dst": "docs/revision_v7/tables/Table_S15_minimum_reporting.tsv",
+   "md5_src": "467bb30ece193f715f4aae0856cbb09c",
+   "md5_dst": "10b0580e89c01973300ddd42df0688d8",
+   "mark_chars": 3,
+   "tags": 2,
+   "tags_sup": 1,
+   "tags_sub": 1,
+   "absorbed_greek": [],
+   "equality_after_strip": true,
+   "records": [
+    {
+     "line": 5,
+     "kind": "sub",
+     "original": "₁₀",
+     "replacement": "<sub>10</sub>",
+     "inner": "10",
+     "absorbed_greek": "",
+     "context": "hing\tRatio, caliper (SD of log₁₀ mean coverage) and matched pa"
+    },
+    {
+     "line": 10,
+     "kind": "sup",
+     "original": "²",
+     "replacement": "<sup>2</sup>",
+     "inner": "2",
+     "absorbed_greek": "",
+     "context": "eded to exclude δ*: P = (c/δ*)², with c from subsampling\tResu"
+    }
+   ]
+  }
+ },
+ "total_mark_chars": 308,
+ "total_tags": 193
+}

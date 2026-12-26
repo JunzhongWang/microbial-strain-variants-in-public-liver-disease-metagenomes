@@ -1,0 +1,98 @@
+{
+  "generated_by": "scripts/v4/build_table_s31_v4.py",
+  "inputs": [
+    "results/v18_20261224/epos_case/epos_case_species_epos.tsv",
+    "results/v18_20261224/epos_case/epos_case_species_hiseq.tsv"
+  ],
+  "all_samples": {
+    "n_species": 683,
+    "median_or": 0.9915,
+    "iqr_or": [
+      0.8362,
+      1.1695
+    ],
+    "median_or_per_10x": 33.919836813860556,
+    "n_p_lt_0.05": 137,
+    "n_q_lt_0.05": 89,
+    "phi_median": 110.4,
+    "phi_iqr": [
+      18.64,
+      375.9
+    ],
+    "n_phi_gt_1e4": 7,
+    "meta_all": {
+      "k": 683,
+      "or": 0.972802973465797,
+      "ci_low": 0.9497298249094601,
+      "ci_high": 0.996436671107084,
+      "p": 0.024355399133369246,
+      "tau2": 0.05348617768500248,
+      "I2_pct": 75.67928035151978
+    },
+    "meta_excl_phi_gt_1e4": {
+      "k": 676,
+      "or": 0.9727512396800492,
+      "ci_low": 0.9496325039346025,
+      "ci_high": 0.9964327994024063,
+      "p": 0.024373167292740777,
+      "tau2": 0.05368674112099364,
+      "I2_pct": 75.92743852397268
+    }
+  },
+  "hiseq2500": {
+    "n_species": 683,
+    "median_or": 0.9933,
+    "iqr_or": [
+      0.8288500000000001,
+      1.188
+    ],
+    "median_or_excl_degenerate": 0.9934000000000001,
+    "iqr_or_excl_degenerate": [
+      0.8295250000000001,
+      1.189
+    ],
+    "n_p_lt_0.05": 144,
+    "n_q_lt_0.05": 100,
+    "n_p_lt_0.05_excl_degenerate": 143,
+    "n_q_lt_0.05_excl_degenerate": 99,
+    "phi_median": 102.2,
+    "phi_iqr": [
+      18.1,
+      382.55
+    ],
+    "n_phi_gt_1e4": 9,
+    "degenerate_species": [
+      "100162"
+    ],
+    "degenerate_detail": {
+      "100162": {
+        "or_case": 9.358e-14,
+        "p_case": 0.0,
+        "q_BH": 0.0,
+        "phi": 607600000.0
+      }
+    },
+    "bh_gained_vs_all": 25,
+    "bh_lost_vs_all": 14,
+    "bh_gained_vs_all_excl_degenerate": 24,
+    "bh_lost_vs_all_excl_degenerate": 14,
+    "meta_excl_degenerate": {
+      "k": 682,
+      "or": 0.9629507217708578,
+      "ci_low": 0.9370880198979452,
+      "ci_high": 0.9895272086180359,
+      "p": 0.006568990023447475,
+      "tau2": 0.07349739014071169,
+      "I2_pct": 79.24141540668879
+    },
+    "meta_excl_phi_gt_1e4_and_degenerate": {
+      "k": 674,
+      "or": 0.962811193645489,
+      "ci_low": 0.9368973099033058,
+      "ci_high": 0.9894418361652939,
+      "p": 0.006478832166062712,
+      "tau2": 0.07376314821081972,
+      "I2_pct": 79.48469740381915
+    }
+  }
+}

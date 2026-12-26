@@ -1,0 +1,1366 @@
+primary runs 237 cases 123
+columns kept 237
+chunk 25 species 691 t=5s
+chunk 50 species 738 t=9s
+chunk 75 species 765 t=14s
+chunk 100 species 780 t=18s
+chunk 125 species 790 t=23s
+chunk 150 species 797 t=27s
+species accumulated 799 total sites 6416133
+share species (873, 237) total reads range 1016134.0 135938555.0
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+fitted 100 t=30
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+fitted 200 t=30
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+fitted 300 t=31
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+fitted 400 t=31
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+fitted 500 t=31
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified
+  return self._fit_irls(
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/scripts/v4/case_callability_test.py:227: RuntimeWarning: overflow encountered in exp
+  ci_low=float(np.exp(br - 1.96 * ser)), ci_high=float(np.exp(br + 1.96 * ser)),
+/Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/scripts/v4/case_callability_test.py:226: RuntimeWarning: overflow encountered in exp
+  OR_pooled=float(np.exp(br)),
+/Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv/scripts/v4/case_callability_test.py:227: RuntimeWarning: overflow encountered in exp
+  ci_low=float(np.exp(br - 1.96 * ser)), ci_high=float(np.exp(br + 1.96 * ser)),
+done 31.283483028411865
+{
+  "m1": {
+    "n_species": 60,
+    "median_OR": 5.4478260135884735,
+    "iqr_OR": [
+      1.4699290228578028,
+      36.487946956970866
+    ],
+    "pct_OR_above_1": 83.33333333333334,
+    "n_p05": 11,
+    "n_p05_expected": 3.0,
+    "binomial_p": 0.00017150873475277182,
+    "n_q05": 9,
+    "min_p": 0.0,
+    "species_min_p": "102506",
+    "meta_dl": {
+      "k": 60,
+      "beta_pooled": -16824.818401599685,
+      "se": 33082.24762475362,
+      "OR_pooled": 0.0,
+      "ci_low": 0.0,
+      "ci_high": Infinity,
+      "p": 0.6110498527806423,
+      "I2": 0.9999999995600372,
+      "tau2": 55814437750.09677
+    },
+    "blocks_32": {
+      "n": 19,
+      "n_p05": 2,
+      "median_OR": 2.5304329215540995,
+      "meta_dl": {
+        "k": 19,
+        "beta_pooled": 9545.390542486808,
+        "se": 222467.35858714482,
+        "OR_pooled": Infinity,
+        "ci_low": 0.0,
+        "ci_high": Infinity,
+        "p": 0.9657757275074402,
+        "I2": 0.999999996112935,
+        "tau2": 841358257104.2423
+      }
+    },
+    "candidates": {
+      "102057": {
+        "m1_or": 32.27955710472709,
+        "m1_p": 0.9949026770502573
+      },
+      "102438": {
+        "m1_or": 8.109068536004262,
+        "m1_p": 0.9992105028089452
+      }
+    }
+  },
+  "m2": {
+    "n_species": 553,
+    "median_OR": 0.9641450627353271,
+    "iqr_OR": [
+      0.7803308334158491,
+      1.1660502148919414
+    ],
+    "pct_OR_above_1": 43.21880650994575,
+    "n_p05": 97,
+    "n_p05_expected": 27.650000000000002,
+    "binomial_p": 8.603718573004718e-27,
+    "n_q05": 53,
+    "min_p": 5.121665776583962e-23,
+    "species_min_p": "102453",
+    "meta_dl": {
+      "k": 553,
+      "beta_pooled": -0.033749563262507984,
+      "se": 0.0132884222347094,
+      "OR_pooled": 0.9668135999651976,
+      "ci_low": 0.9419577367646754,
+      "ci_high": 0.9923253460268393,
+      "p": 0.011092474170519496,
+      "I2": 0.6804067239368063,
+      "tau2": 0.041106780386497496
+    },
+    "blocks_32": {
+      "n": 32,
+      "n_p05": 6,
+      "median_OR": 0.9209718399174204,
+      "meta_dl": {
+        "k": 32,
+        "beta_pooled": -0.1130008303936458,
+        "se": 0.021602908470677334,
+        "OR_pooled": 0.8931499184496906,
+        "ci_low": 0.856121878974515,
+        "ci_high": 0.9317794538579188,
+        "p": 1.687637995402075e-07,
+        "I2": 0.46736413104043895,
+        "tau2": 0.006253811031765782
+      }
+    },
+    "candidates": {
+      "102057": {
+        "m2_or": 0.9439563517617577,
+        "m2_p": 0.25820698655041474
+      },
+      "102580": {
+        "m2_or": 0.9272829009848785,
+        "m2_p": 0.500409151905572
+      },
+      "102438": {
+        "m2_or": 0.8795474351257335,
+        "m2_p": 0.0342774459809312
+      },
+      "103694": {
+        "m2_or": 0.9255235079634022,
+        "m2_p": 0.3519804368787859
+      },
+      "101378": {
+        "m2_or": 1.1044751627778984,
+        "m2_p": 0.3019037798525064
+      }
+    }
+  },
+  "m3": {
+    "n_species": 553,
+    "median_OR": 0.9502221446529135,
+    "iqr_OR": [
+      0.729705758929794,
+      1.096330043110448
+    ],
+    "pct_OR_above_1": 40.50632911392405,
+    "n_p05": 147,
+    "n_p05_expected": 27.650000000000002,
+    "binomial_p": 2.665890581833112e-63,
+    "n_q05": 89,
+    "min_p": 0.0,
+    "species_min_p": "101389",
+    "meta_dl": {
+      "k": 553,
+      "beta_pooled": -0.07649438306642238,
+      "se": 5.9654766110302155,
+      "OR_pooled": 0.9263581175662243,
+      "ci_low": 7.74217005585126e-06,
+      "ci_high": 110839.64260540731,
+      "p": 0.9897691301673609,
+      "I2": 0.9999994580020604,
+      "tau2": 19601.219450895536
+    },
+    "blocks_32": {
+      "n": 32,
+      "n_p05": 5,
+      "median_OR": 0.9470437321815607,
+      "meta_dl": {
+        "k": 32,
+        "beta_pooled": -0.0685013854496367,
+        "se": 0.015777777096847648,
+        "OR_pooled": 0.9337921663806089,
+        "ci_low": 0.9053570990184416,
+        "ci_high": 0.9631203101396671,
+        "p": 1.4142486213853963e-05,
+        "I2": 0.3675253821751469,
+        "tau2": 0.002664337077303353
+      }
+    },
+    "candidates": {
+      "102057": {
+        "m3_or": 0.9689860486022054,
+        "m3_p": 0.5104170483007449
+      },
+      "102580": {
+        "m3_or": 0.8234065330746615,
+        "m3_p": 0.0235049961757577
+      },
+      "102438": {
+        "m3_or": 0.9120706945976255,
+        "m3_p": 0.10267514866389478
+      },
+      "103694": {
+        "m3_or": 0.9603349911066204,
+        "m3_p": 0.5926649289073089
+      },
+      "101378": {
+        "m3_or": 1.1195210225424046,
+        "m3_p": 0.172173863035337
+      }
+    }
+  },
+  "n_species_total_accumulated": 799,
+  "n_species_with_share": 873
+}

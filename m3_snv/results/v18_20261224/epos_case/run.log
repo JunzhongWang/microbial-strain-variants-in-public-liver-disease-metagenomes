@@ -1,0 +1,450 @@
+batch samples 173 cases 85
+share rows for species 160
+subset file 7430639
+subset shape (13766, 171)
+columns matched 170
+n_sites 13766 sum K range 0.0 13553.0
+selected samples 160 cases 79 ctrl 81
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+m2 {'beta': 2.435397, 'or_': 11.420355, 'p': 0.704754, 'phi': 12433.175613}
+m3 {'beta': 1.927888, 'or_': 6.874973, 'p': 0.0, 'phi': 5.568743}
+MATCH m2_or=11.42 m2_p=0.7048 m2_phi=1.243e4 m3_or=6.875 m3_p=9.713e-53 m3_phi=5.569 | got 11.4204 0.7048 1.243e+04 6.875 9.713e-53 5.569
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/ubuntu/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+WROTE diag_103990
+{
+ "species": "103990",
+ "n_sites": 13766,
+ "n_samples": 160,
+ "n_case": 79,
+ "n_ctrl": 81,
+ "model": {
+  "m2": {
+   "beta": 2.435397298489854,
+   "se": 6.427349522261241,
+   "or_": 11.420355101992715,
+   "p": 0.7047535090182331,
+   "phi": 12433.175612512772
+  },
+  "m3": {
+   "beta": 1.9278876539207739,
+   "se": 0.12613418985917743,
+   "or_": 6.87497257133567,
+   "p": 9.712712524551736e-53,
+   "phi": 5.5687426878675454
+  }
+ },
+ "loo_m3": {
+  "or_min": 1.1851055150379006,
+  "or_max": 7.955520943703194,
+  "p_min": 1.1754912398445098e-55,
+  "p_max": 0.3245470261931026,
+  "n_p_lt_005": 159,
+  "max_abs_dbeta": 1.7580558410716267,
+  "median_phi": 5.596527765034253,
+  "most_influential_sample": "ERR10114087",
+  "most_influential_cook": 4029.058405574184,
+  "max_leverage": 0.9883798692947933
+ },
+ "loo_m2_phi": {
+  "min": 380.8791465744328,
+  "max": 13813.370787477554,
+  "median": 12513.370001008105
+ },
+ "subsets": [
+  {
+   "label": "all",
+   "n": 160,
+   "n_case": 79,
+   "n_ctrl": 81,
+   "median_total": 44164720.5,
+   "m2": {
+    "or_": 11.420355101992715,
+    "p": 0.7047535090182331,
+    "phi": 12433.175612512772,
+    "beta": 2.435397298489854,
+    "se": 6.427349522261241
+   },
+   "m3": {
+    "or_": 6.87497257133567,
+    "p": 9.712712524551736e-53,
+    "phi": 5.5687426878675454,
+    "beta": 1.9278876539207739,
+    "se": 0.12613418985917743
+   }
+  },
+  {
+   "label": "drop_top10pct_depth",
+   "n": 144,
+   "n_case": 73,
+   "n_ctrl": 71,
+   "median_total": 39482798.5,
+   "m2": {
+    "or_": 14.972121307566463,
+    "p": 0.6329281279782839,
+    "phi": 8936.151832265305,
+    "beta": 2.7061898923047414,
+    "se": 5.666113370120552
+   },
+   "m3": {
+    "or_": 7.171444504138871,
+    "p": 2.1123395295322227e-46,
+    "phi": 5.436067215952278,
+    "beta": 1.9701070993325736,
+    "se": 0.13774610875545695
+   }
+  },
+  {
+   "label": "drop_top5pct_depth",
+   "n": 152,
+   "n_case": 76,
+   "n_ctrl": 76,
+   "median_total": 39992657.5,
+   "m2": {
+    "or_": 12.760043244120526,
+    "p": 0.693169

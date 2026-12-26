@@ -1,0 +1,6 @@
+{
+ "n_blocks": 15,
+ "meta_samples": 86,
+ "carrier_cov": 10.0,
+ "min_call": 0.5
+}

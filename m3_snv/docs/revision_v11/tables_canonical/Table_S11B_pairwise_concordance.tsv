@@ -1,0 +1,4 @@
+pair	n_shared_species	spearman_rho	spearman_p	top10_overlap	n_both_p_lt_0.05
+Qin-EPoS	29	0.263	0.169	0	1
+Qin-Loomba	16	-0.297	0.264	0	0
+Loomba-EPoS	60	-0.221	0.09	0	0

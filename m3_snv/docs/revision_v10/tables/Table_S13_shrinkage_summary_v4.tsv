@@ -1,0 +1,4 @@
+cohort	n_species	tau_posterior_median	tau_prior_0.02	tau_prior_0.10	max_abs_shrunk	median_abs_shrunk	n_post_ci_excl0	max_P_abs_gt_005
+Qin	31	0.00376	0.00373	0.00376	0.00615	0.0013	0	3.016248035164189e-08
+Loomba	69	0.0015	0.0015	0.0015	0.00127	0.00012	0	7.215206961971547e-12
+EPoS	203	0.00079	0.00078	0.00079	0.00072	4e-05	0	6.491013338264834e-25

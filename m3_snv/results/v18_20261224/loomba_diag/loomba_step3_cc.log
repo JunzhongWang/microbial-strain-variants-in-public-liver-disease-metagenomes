@@ -1,0 +1,29 @@
+103681: pve=0.09082 lambda_block=0.0999
+103681: corr(logp gls_imp, gemma)=0.9755 | corr(logp cc, gemma)=0.9673 spearman=0.923 | n_obs median=26
+103681 gls_imp {'n': 6116, 'n05': 533, 'e05': 305.8, 'n001': 0, 'min_p': 0.0024329096796464776, 'med_p': 0.384, 'lambda_': 1.667, 'lambda_trim': 1.242, 'species': '103681', 'variant': 'gls_imp'}
+103681 gls_cc {'n': 6116, 'n05': 526, 'e05': 305.8, 'n001': 0, 'min_p': 0.001805621502102181, 'med_p': 0.387, 'lambda_': 1.645, 'lambda_trim': 1.231, 'species': '103681', 'variant': 'gls_cc'}
+103681 gls_cc_lm {'n': 6116, 'n05': 622, 'e05': 305.8, 'n001': 0, 'min_p': 0.001429660699127757, 'med_p': 0.36, 'lambda_': 1.84, 'lambda_trim': 1.305, 'species': '103681', 'variant': 'gls_cc_lm'}
+wrote cc 103681
+102506: pve=0.00000 lambda_block=0.0000
+102506: corr(logp gls_imp, gemma)=0.9881 | corr(logp cc, gemma)=0.9653 spearman=0.969 | n_obs median=26
+102506 gls_imp {'n': 56733, 'n05': 1235, 'e05': 2836.7, 'n001': 0, 'min_p': 0.002284399026617234, 'med_p': 0.44, 'lambda_': 1.311, 'lambda_trim': 0.954, 'species': '102506', 'variant': 'gls_imp'}
+102506 gls_cc {'n': 56733, 'n05': 1332, 'e05': 2836.7, 'n001': 4, 'min_p': 5.07947134608184e-06, 'med_p': 0.438, 'lambda_': 1.323, 'lambda_trim': 0.975, 'species': '102506', 'variant': 'gls_cc'}
+102506 gls_cc_lm {'n': 56733, 'n05': 1332, 'e05': 2836.7, 'n001': 4, 'min_p': 5.079465497582858e-06, 'med_p': 0.438, 'lambda_': 1.323, 'lambda_trim': 0.975, 'species': '102506', 'variant': 'gls_cc_lm'}
+wrote cc 102506
+102321: pve=0.00000 lambda_block=0.0000
+102321: corr(logp gls_imp, gemma)=0.9891 | corr(logp cc, gemma)=0.9760 spearman=0.973 | n_obs median=18
+102321 gls_imp {'n': 23665, 'n05': 735, 'e05': 1183.2, 'n001': 17, 'min_p': 8.14119260290811e-05, 'med_p': 0.5, 'lambda_': 0.999, 'lambda_trim': 1.006, 'species': '102321', 'variant': 'gls_imp'}
+102321 gls_cc {'n': 23665, 'n05': 733, 'e05': 1183.2, 'n001': 25, 'min_p': 4.83236633257677e-06, 'med_p': 0.499, 'lambda_': 1.006, 'lambda_trim': 0.993, 'species': '102321', 'variant': 'gls_cc'}
+102321 gls_cc_lm {'n': 23665, 'n05': 733, 'e05': 1183.2, 'n001': 25, 'min_p': 4.832364334544142e-06, 'med_p': 0.499, 'lambda_': 1.006, 'lambda_trim': 0.993, 'species': '102321', 'variant': 'gls_cc_lm'}
+wrote cc 102321
+species   variant     n  n05    e05  n001    min_p  med_p  lambda_  lambda_trim
+ 103681   gls_imp  6116  533  305.8     0 0.002433  0.384    1.667        1.242
+ 103681    gls_cc  6116  526  305.8     0 0.001806  0.387    1.645        1.231
+ 103681 gls_cc_lm  6116  622  305.8     0 0.001430  0.360    1.840        1.305
+ 102506   gls_imp 56733 1235 2836.7     0 0.002284  0.440    1.311        0.954
+ 102506    gls_cc 56733 1332 2836.7     4 0.000005  0.438    1.323        0.975
+ 102506 gls_cc_lm 56733 1332 2836.7     4 0.000005  0.438    1.323        0.975
+ 102321   gls_imp 23665  735 1183.2    17 0.000081  0.500    0.999        1.006
+ 102321    gls_cc 23665  733 1183.2    25 0.000005  0.499    1.006        0.993
+ 102321 gls_cc_lm 23665  733 1183.2    25 0.000005  0.499    1.006        0.993
+DONE step3 cc

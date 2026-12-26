@@ -1,0 +1,15 @@
+primary runs 237 cases 123
+columns kept 237
+chunk 25 species 691 t=5s
+chunk 50 species 738 t=9s
+chunk 75 species 765 t=14s
+chunk 100 species 780 t=18s
+chunk 125 species 790 t=23s
+chunk 150 species 797 t=27s
+species accumulated 799 total sites 6416133
+share species (873, 237) total reads range 1016134.0 135938555.0
+fitted 100 t=30
+fitted 200 t=30
+fitted 300 t=31
+fitted 400 t=31
+fitted 500 t=31

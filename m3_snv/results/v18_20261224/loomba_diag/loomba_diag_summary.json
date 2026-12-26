@@ -1,0 +1,41 @@
+{
+ "n_blocks": 15,
+ "lambda_range": [
+  0.508,
+  1.649
+ ],
+ "lambda_trim_range": [
+  0.592,
+  1.423
+ ],
+ "blocks_deficit": 13,
+ "blocks_excess": [
+  {
+   "species": "103681",
+   "n05": 629,
+   "e05": 305.8
+  },
+  {
+   "species": "101374",
+   "n05": 66,
+   "e05": 48.5
+  }
+ ],
+ "total_n05": 4002,
+ "total_e05": 6687.099999999999,
+ "spearman_mean_call_rate_lambda": 0.125,
+ "spearman_mean_call_rate_deficit": -0.011,
+ "spearman_median_call_rate_lambda": 0.208,
+ "spearman_median_call_rate_deficit": -0.12,
+ "spearman_frac_sites_call_lt060_lambda": -0.118,
+ "spearman_frac_sites_call_lt060_deficit": 0.025,
+ "spearman_median_carrier_cov_lambda": -0.296,
+ "spearman_median_carrier_cov_deficit": 0.046,
+ "spearman_median_af_lambda": -0.207,
+ "spearman_median_af_deficit": -0.261,
+ "spearman_n_carriers_lambda": -0.251,
+ "spearman_n_carriers_deficit": 0.023,
+ "spearman_frac_sites_single_carrier_lambda": 0.369,
+ "spearman_frac_sites_single_carrier_deficit": -0.14,
+ "max_callrate_spearman_abs": 0.12
+}

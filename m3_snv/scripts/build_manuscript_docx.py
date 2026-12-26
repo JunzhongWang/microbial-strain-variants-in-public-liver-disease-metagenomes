@@ -15,7 +15,20 @@ from docx.oxml import OxmlElement
 
 
 def add_runs(par, text, size=None, bold_all=False):
-    """Minimal inline markdown: **bold**, *italic*, `code`, \\* \\_ escapes."""
+    """Minimal inline markdown: **bold**, *italic*, `code`, \\* \\_ escapes.
+
+    v7 (2026-12-26): <sup>...</sup> / <sub>...</sub> source markup is emitted as
+    true Word superscript/subscript runs (w:vertAlign), also when nested inside
+    bold/italic spans. Legacy literal token T~H~1 is accepted for compatibility.
+    """
+    text = text.replace("T~H~1", "T<sub>H</sub>1")
+    tags = []
+
+    def _keep_tag(m):
+        tags.append((m.group(1), m.group(2)))
+        return "\x06%d\x06" % (len(tags) - 1)
+
+    text = re.sub(r"<(sup|sub)>(.*?)</\1>", _keep_tag, text)
     text = text.replace("\\*", "\x01").replace("\\_", "\x02")
     tokens = re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)", text)
     for tok in tokens:
@@ -28,14 +41,32 @@ def add_runs(par, text, size=None, bold_all=False):
             tok = tok[1:-1]; ital = True
         elif tok.startswith("`") and tok.endswith("`") and len(tok) > 2:
             tok = tok[1:-1]; mono = True
-        tok = tok.replace("\x01", "*").replace("\x02", "_")
-        r = par.add_run(tok)
-        r.bold = bold or bold_all
-        r.italic = ital
-        if mono:
-            r.font.name = 'Courier New'
-        if size:
-            r.font.size = Pt(size)
+        for part in re.split(r"(\x06\d+\x06)", tok):
+            if not part:
+                continue
+            m = re.fullmatch(r"\x06(\d+)\x06", part)
+            if m:
+                kind, inner = tags[int(m.group(1))]
+                r = par.add_run(inner)
+                r.bold = bold or bold_all
+                r.italic = ital
+                if mono:
+                    r.font.name = 'Courier New'
+                if size:
+                    r.font.size = Pt(size)
+                if kind == "sup":
+                    r.font.superscript = True
+                else:
+                    r.font.subscript = True
+            else:
+                part = part.replace("\x01", "*").replace("\x02", "_")
+                r = par.add_run(part)
+                r.bold = bold or bold_all
+                r.italic = ital
+                if mono:
+                    r.font.name = 'Courier New'
+                if size:
+                    r.font.size = Pt(size)
     return par
 
 

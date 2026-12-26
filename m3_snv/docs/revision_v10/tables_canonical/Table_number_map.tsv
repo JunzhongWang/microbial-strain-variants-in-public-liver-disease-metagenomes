@@ -1,0 +1,37 @@
+supplement_table	canonical_file	location	source_file	source_sheet	file_type	data_rows	md5	status
+S1	Table_S01_site_level_association.tsv	tables	docs/revision_v10/tables/Table_S1_site_level_summary_v4.tsv		tsv	6	f6bf2a319ccd244eb505b61b30b239de	printed
+S2	Table_S02_per_species_callability.tsv	tables	docs/revision_v10/tables/Table_S2_per_species_three_cohorts_v4.tsv		tsv	303	1dc1d8ea916379709c83f759edc59552	printed
+S3A	Table_S03A_qin_top8_replication.tsv	tables	docs/submission/tables/Table_S3_cross_cohort_replication.xlsx	A_Qin_top8_vs_replication	tsv	8	f7308e3c5825ac105aa75952b8388ecb	printed (panel A)
+S3B	Table_S03B_pairwise_concordance.tsv	tables	docs/submission/tables/Table_S3_cross_cohort_replication.xlsx	B_pairwise_concordance	tsv	3	e0bafc5aca9b3139288ed93b6773e186	printed (panel B)
+S3C	Table_S03C_cohort_summary.tsv	tables	docs/submission/tables/Table_S3_cross_cohort_replication.xlsx	C_cohort_summary	tsv	3	6af5c228462506912f91f3b77f8f5210	printed (panel C)
+S4	Table_S04_supplementary_analyses_summary.tsv	tables	docs/submission/tables/Table_S4_extra_analyses.tsv		tsv	9	db6028210557396a3ce2342352c24ab1	printed
+S5	Table_S05_abundance_positive_control_qin.tsv	tables	docs/submission/tables/Table_S17_abundance_positive_control_qin.tsv		tsv	546	99e049303e781deeddf24e74aded9ef6	printed (legacy no. S17)
+S6	Table_S06_qin_run_vs_unique_subject.tsv	tables	docs/submission/tables/Table_S16_qin_unique_sample_sensitivity.tsv		tsv	27	089dcb4517918f18c09cb346d515a212	printed (legacy no. S16)
+S7	Table_S07_meta_three_cohort.tsv	tables	docs/revision_v10/tables/Table_S7_meta_three_cohort_v4.tsv		tsv	73	4e54b5f68dcf6b4357812274bb996da7	printed
+S8	Table_S08_candidate_102057_annotation.tsv	tables	docs/submission/tables/Table_S7_candidate_annotation.tsv		tsv	1	b655e8af1adf5ac9f0eb38c69de7a6ff	printed (legacy no. S7)
+S9	Table_S09_species_102057_annotation.tsv	tables	docs/submission/tables/Table_S10_102057_candidate.tsv		tsv	10	8cf0078d7a5b04e2f865fba6a6fe0ddd	printed (legacy no. S10)
+S10	Table_S10_species_inclusion_threshold.tsv	tables	docs/revision_v10/tables/Table_S10_threshold_sensitivity_v4.tsv		tsv	14	3cf07fbd57e6223ab3cbaa34af0c7223	printed
+S11A	Table_S11A_sensitivity_layers_summary.tsv	tables	docs/revision_v10/tables/Table_S9a_robustness_summary.tsv		tsv	15	16531dcd30d80e02f8955c41ac2052da	printed (part A; legacy no. S9a)
+S11B	Table_S11B_sensitivity_layers_candidates.tsv	tables	docs/submission/tables/Table_S9b_robustness_candidates.tsv		tsv	19	2366a340a83f62caba59e77fb8980c30	printed (part B; legacy no. S9b)
+S12	Table_S12_matching_scheme_sensitivity.tsv	tables	docs/submission/tables/Table_S14_matching_sensitivity.tsv		tsv	15	3fc67f4eb0b5b790845511fc77265c3e	printed (legacy no. S14)
+S13	Table_S13_shrinkage_per_species_archived.tsv	archived_tables	docs/revision_v10/tables/Table_S13_shrinkage_v4.tsv		tsv	303	bbb5ea64c336ed10a423f2d8cf03c150	archived TSV only (cited in main text as archived Table S13 TSV)
+S13	Table_S13_shrinkage_summary.tsv	tables	docs/revision_v10/tables/Table_S13_shrinkage_summary_v4.tsv		tsv	3	272ca4d2d968bf0ea1fb82461c683b71	printed
+S14	Table_S14_severity_gradient_qin.tsv	tables	docs/revision_v10/tables/Table_S14_severity_gradient_v4.tsv		tsv	32	8a7fb6a32d6bf720ad4392dcd586de24	printed
+S15	Table_S15_taxonomy.tsv	tables	docs/revision_v10/tables/Table_S15_taxonomy_v4.tsv		tsv	74	17502a173e90a35a2fda48bef54a7b7d	printed
+S16	Table_S16_minimum_reporting_items.tsv	tables	docs/revision_v10/tables/Table_S15_minimum_reporting.tsv		tsv	12	467bb30ece193f715f4aae0856cbb09c	printed (legacy no. S15)
+S17	Table_S17_reproducibility_manifest.tsv	tables	docs/revision_v10/tables/Table_S17_reproducibility_v4.tsv		tsv	73	e644b03e1443d967a935e5c64ad77bab	printed (C01-C33 analysis commands; draft change log archived)
+S18	Table_S18_shared_site_ds.tsv	tables	docs/revision_v10/tables/Table_S18_shared_site_ds.tsv		tsv	162	6685c575ac4e688b98ace1ff59df9a16	printed
+S19	Table_S19_readshare_callability.tsv	tables	docs/revision_v10/tables/Table_S19_readshare_callability.tsv		tsv	799	7a547a5c980412bfcdf88801ec12e0f6	printed
+S20	Table_S20_delta80_monte_carlo.tsv	tables	docs/revision_v10/tables/Table_S20_d80_mc_v4.tsv		tsv	303	b486ddfe50af874f3e098f899baa2d7c	printed
+S21	Table_S21_ld_top_sites.tsv	tables	docs/revision_v10/tables/Table_S21_ld_top_sites_v4.tsv		tsv	129	deb4bc4a40d29b0c1ff97184212a4dd6	printed
+S22	Table_S22_loomba_block_diagnostics.tsv	tables	docs/revision_v10/tables/Table_S22_loomba_block_diag_v4.tsv		tsv	15	f2538f9f0e717005ccef304b6989ae0c	printed
+S23	Table_S23_loomba_sensitivity.tsv	tables	docs/revision_v10/tables/Table_S23_loomba_sensitivity_v4.tsv		tsv	21	16b7d0b29e9ae9a10c8c105bffcbd792	printed
+S24	Table_S24_loomba_permutation.tsv	tables	docs/revision_v10/tables/Table_S24_loomba_permutation_v4.tsv		tsv	3	e2364286ca710b5c483300601851c390	printed
+S25	Table_S25_loomba_breadth_blocks.tsv	tables	docs/revision_v10/tables/Table_S25_loomba_breadth_blocks_v4.tsv		tsv	3	1d7c46b02ce2c8d752b79ac4102f9bb5	printed
+S26	Table_S26_coverage_gate_sensitivity.tsv	tables	docs/revision_v10/tables/Table_S26_coverage_gate_v4.tsv		tsv	93	463ef71505f51cf9e97fa7a4a7a59a35	printed
+S27	Table_S27_intermediate_dosage.tsv	tables	docs/revision_v10/tables/Table_S27_intermediate_dosage_v4.tsv		tsv	6	07c37d0547afaf1bdca4adbd8e2ec59d	printed
+S28	Table_S28_readshare_poisson_fit.tsv	tables	docs/revision_v10/tables/Table_S28_readshare_fit_v4.tsv		tsv	12	6d8baade66c937ca71283c7c51ee912b	printed
+S29	Table_S29_titration_counts.tsv	tables	docs/revision_v10/tables/Table_S29_titration_counts_v4.tsv		tsv	33	659f661001b76ece0ba75c50136014e2	printed
+S30	Table_S30_case_callability_qin.tsv	tables	docs/revision_v10/tables/Table_S30_case_callability_v4.tsv		tsv	553	78a4570b75d911908e1f7a8b846fd6a8	printed
+S31	Table_S31_case_callability_epos.tsv	tables	docs/revision_v10/tables/Table_S31_epos_case_callability_v4.tsv		tsv	683	8d327d11d43baa6689a17bfd0088760c	printed
+S32	Table_S32_ds_ld_thinned.tsv	tables	docs/revision_v10/tables/Table_S32_ds_ld_thin_v4.tsv		tsv	108	684e99649e2173daef47130d95a98687	printed

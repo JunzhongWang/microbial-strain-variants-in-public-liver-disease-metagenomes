@@ -1,0 +1,22 @@
+species	analysis	n_snps	n05	e05	min_p	lambda	lambda_trim	med_p
+103681	GEMMA LMM, mean-imputed (baseline)	6116	629	305.8	0.001970257	1.336	1.423	0.436
+103681	GEMMA linear model, no kinship	6116	633	305.8	0.001970211	1.879	1.32	0.355
+103681	GEMMA, NA genotypes (internal mean fill), baseline kinship	6116	628	305.8	0.001965696	1.337	1.423	0.435
+103681	GEMMA, NA genotypes, kinship from NA genotypes	6116	628	305.8	0.001965696	1.337	1.423	0.435
+103681	GLS Wald, complete case (per-SNP deletion)	6116	526	305.8	0.001805621502102181	1.645	1.231	0.387
+103681	GLS Wald, mean-imputed (all samples)	6116	533	305.8	0.0024329096796464776	1.667	1.242	0.384
+103681	OLS Wald, complete case, no kinship	6116	622	305.8	0.001429660699127757	1.84	1.305	0.36
+102506	GEMMA LMM, mean-imputed (baseline)	56733	1288	2836.7	0.002284413	1.414	0.95	0.423
+102506	GEMMA linear model, no kinship	56733	1235	2836.7	0.002284397	1.311	0.954	0.44
+102506	GEMMA, NA genotypes (internal mean fill), baseline kinship	56733	1288	2836.7	0.002282604	1.414	0.95	0.423
+102506	GEMMA, NA genotypes, kinship from NA genotypes	56733	1288	2836.7	0.002282604	1.414	0.95	0.423
+102506	GLS Wald, complete case (per-SNP deletion)	56733	1332	2836.7	5.07947134608184e-06	1.323	0.975	0.438
+102506	GLS Wald, mean-imputed (all samples)	56733	1235	2836.7	0.002284399026617234	1.311	0.954	0.44
+102506	OLS Wald, complete case, no kinship	56733	1332	2836.7	5.079465497582858e-06	1.323	0.975	0.438
+102321	GEMMA LMM, mean-imputed (baseline)	23665	799	1183.2	8.14121e-05	1.139	1.029	0.472
+102321	GEMMA linear model, no kinship	23665	735	1183.2	8.14119e-05	0.999	1.006	0.5
+102321	GEMMA, NA genotypes (internal mean fill), baseline kinship	23665	799	1183.2	8.156636e-05	1.139	1.029	0.472
+102321	GEMMA, NA genotypes, kinship from NA genotypes	23665	799	1183.2	8.156636e-05	1.139	1.029	0.472
+102321	GLS Wald, complete case (per-SNP deletion)	23665	733	1183.2	4.83236633257677e-06	1.006	0.993	0.499
+102321	GLS Wald, mean-imputed (all samples)	23665	735	1183.2	8.14119260290811e-05	0.999	1.006	0.5
+102321	OLS Wald, complete case, no kinship	23665	733	1183.2	4.832364334544142e-06	1.006	0.993	0.499

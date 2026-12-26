@@ -1,0 +1,16 @@
+cohort	layer	description	n_species_evaluated	n_nominal_p05	n_Bonferroni	spearman_rho_vs_baseline	max_abs_dp	median_abs_dp	n_baseline_nominal_retained	lost	gained
+qin	baseline	none	31	8	1	1.0	0.0	0.0	8		
+qin	restricted	pair-internal sign-flip	29	9	1	0.982	0.1222	0.016	8		100562
+qin	thin5kb	1 site / 5 kb	29	4	1	0.901	0.4648	0.0626	4	100041,100271,101300,103694	
+qin	thin1kb	1 site / 1 kb	29	6	1	0.95	0.3098	0.0436	6	101300,103694	
+qin	coverage_adj	residualized on log10(mean_cov)	29	9	1	0.993	0.1643	0.022	8		100562
+loomba	baseline	none	69	6	0	1.0	0.0	0.0	6		
+loomba	restricted	pair-internal sign-flip	69	6	0	0.962	0.2926	0.0301	4	100193,101380	100199,102517
+loomba	thin5kb	1 site / 5 kb	69	7	0	0.791	0.6479	0.0562	5	100022	100217,102517
+loomba	thin1kb	1 site / 1 kb	69	8	0	0.908	0.568	0.0588	5	100022	100217,102517,102528
+loomba	coverage_adj	residualized on log10(mean_cov)	69	5	0	0.89	0.924	0.0528	4	100193,103695	102528
+epos	baseline	none	203	28	0	1.0	0.0	0.0	28		
+epos	restricted	pair-internal sign-flip	203	28	0	0.961	0.4301	0.0277	26	100651,104245	100362,101386
+epos	thin5kb	1 site / 5 kb	203	23	0	0.815	0.6031	0.0746	17	100038,100084,100209,100242,101310,101378,102272,102395,103891,103899,104245	100041,100190,101415,102616,103921,104236
+epos	thin1kb	1 site / 1 kb	203	24	0	0.908	0.4709	0.046	21	100038,100146,100651,101378,102272,102395,104245	100076,100362,102710
+epos	coverage_adj	residualized on log10(mean_cov)	203	26	0	0.888	0.7523	0.0512	23	100027,100242,100651,101310,102617	100113,100271,102509

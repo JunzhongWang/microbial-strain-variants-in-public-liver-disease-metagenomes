@@ -1,0 +1,13 @@
+Item	What to report	In this study
+Depth and callability	Per-sample depth (Gb); per-site callable fraction (≥3×), species median and IQR	Table 1; Fig. 1; Table S1; Table S3; Table S4
+Carriers	Genotyped carriers per group (≥1 callable site), not cohort n	Results; Fig. 1C; Table S10
+Testable space	Eligible sites (≥5 carriers per group), sites used, MAF range	Table 1; Table S5; Table S21
+Matching	Ratio, caliper (SD of log₁₀ mean coverage) and matched pairs P	Results; Table S10
+Statistic and null	T, number of label permutations, Bonferroni/BH outcomes	Results; Table S10
+Effect size	Signed δ with pair-bootstrap 95% CI; site-level sign consistency	Results; Table S10; Fig. 6D
+Boundary	δ80, δ50 and δ95 from the same null, overall and by MAF stratum	Results; Fig. 6A–B; Table S15
+Exclusion	95% upper bound of the absolute δ against the species' own δ80	Results; Fig. S5C
+Planning	Pairs needed to exclude δ*: P = (c/δ*)², with c from subsampling	Results; Fig. S5D; Table 1
+Robustness	Nominal counts and rank ρ under thinning (1–5 kb), within-pair permutation and coverage residualization	Results; Table S23; Table S22; Fig. S5A–B
+Independence	Dosage LD among the top sites on shared carriers; 1-kb clustering	Results; Table S30; Table S18; Table S19
+Portability	Replication in independent cohorts and meta-analysis before functional interpretation	Results; Table S17; Fig. 6D

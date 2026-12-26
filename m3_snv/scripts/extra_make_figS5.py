@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""extra_make_figS5.py — Figure S5 (v1.6): analysis workflow / decision chain.
+"""extra_make_figS5.py — analysis workflow / decision chain (file id figS5_workflow; displayed as Figure S6).
 
 Layout is content-driven: every box height is computed from the wrapped
 number of text lines, rows are stacked top-down with a fixed gap, and the
@@ -202,7 +202,7 @@ h_pair(0)
 h_pair(2)
 h_pair(3)
 
-ax.set_title('Figure S5  Analysis workflow and decision chain', fontsize=9.4, fontweight='bold', loc='left', pad=12)
+ax.set_title('Figure S6  Analysis workflow and decision chain', fontsize=9.4, fontweight='bold', loc='left', pad=12)
 for ext in ['png', 'pdf']:
     fig.savefig(os.path.join(OUT, f'figS5_workflow.{ext}'))
 print(f'written  YLIM={YLIM:.1f}  FIG_H_IN={FIG_H_IN:.2f}  PTU_Y={PTU_Y:.3f}')

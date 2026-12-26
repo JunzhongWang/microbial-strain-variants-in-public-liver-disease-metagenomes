@@ -1,0 +1,75 @@
+species	shared_meta_analysis	qin_nominal	qin_bonferroni_bh	cohorts	k	phylum	clade	order	family	genus	taxon
+102057	1	0	1	qin+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Oscillospiraceae	Oscillibacter	GCA_001916835.1
+100041	1	1	0	qin+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	CAG-65	GCA_900066365.1
+100271	1	1	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	Roseburia inulinivorans
+101300	1	1	0	qin+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Faecalibacterium	Faecalibacterium prausnitzii_A
+101378	1	1	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides ovatus
+102545	1	1	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Faecalibacterium	Faecalibacterium prausnitzii_B
+103694	1	1	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	Agathobacter faecis
+100002	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Blautia_A	GCA_900066165.1
+100003	1	0	0	qin+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	Alistipes	Alistipes shahii
+100022	1	0	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Faecalibacterium	Faecalibacterium prausnitzii_C
+100029	1	0	0	loomba+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides finegoldii
+100033	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	CAG-41	UBA1381	CAG-41	CAG-41 sp1
+100038	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Dorea	Dorea longicatena
+100044	1	0	0	qin+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	Parabacteroides	Parabacteroides merdae
+100076	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	Roseburia intestinalis
+100078	1	0	0	qin+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospira	Lachnospira rogosae
+100084	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	Subdoligranulum formicilis
+100099	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Oscillospiraceae	Flavonifractor	Flavonifractor plautii
+100113	1	0	0	loomba+epos	2.0	Firmicutes	Bacilli	Lactobacillales	Streptococcaceae	Streptococcus	Streptococcus salivarius
+100133	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Blautia_A	GCA_000433815.1
+100142	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Blautia_A	Blautia_A massiliensis
+100146	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Dorea	Dorea formicigenerans
+100177	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Anaerotignaceae	Anaerotignum	Anaerotignum sp1
+100185	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Butyricicoccaceae	Agathobaculum	Agathobaculum sp1
+100193	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	KLE1615	KLE1615 sp1
+100196	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides thetaiotaomicron
+100199	1	0	0	loomba+epos	2.0	Firmicutes	Bacilli	Lactobacillales	Streptococcaceae	Streptococcus	GCF_001813525.1
+100208	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Eubacterium_G	Eubacterium_G ventriosum
+100209	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Eubacterium_F	
+100217	1	0	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	CAG-65	CAG-65 sp3
+100243	1	0	0	qin+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides_B	Bacteroides_B massiliensis
+100249	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Ruminococcus_B	Ruminococcus_B faecis
+100251	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Fusicatenibacter	Fusicatenibacter saccharivorans
+100254	1	0	0	qin+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Marinifilaceae	Odoribacter	Odoribacter splanchnicus
+100562	1	0	0	qin+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospira	GCA_000437735.1
+101057	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Negativibacillus	GCA_000435195.1
+101246	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Clostridium_M	
+101302	1	0	0	qin+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	Alistipes	Alistipes putredinis
+101315	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Coprococcus_B	Coprococcus_B comes
+101337	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides fragilis
+101338	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Blautia_A	Blautia_A wexlerae
+101345	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides xylanisolvens
+101346	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides uniformis
+101374	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Ruminococcus_B	Ruminococcus_B torques
+101380	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Ruminococcus_B	Ruminococcus_B gnavus
+101410	1	0	0	qin+epos	2.0	Proteobacteria	Gammaproteobacteria	Betaproteobacteriales	Burkholderiaceae	Sutterella	Sutterella sp3
+101456	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Eubacterium_I	Eubacterium_I ramulus
+101714	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Coprococcus_A	Coprococcus_A catus
+102272	1	0	0	qin+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Faecalibacterium	Faecalibacterium prausnitzii_D
+102292	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	TF01-11	TF01-11 sp1
+102293	1	0	0	loomba+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Prevotella	Prevotella copri
+102321	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus_D	Ruminococcus_D bicirculans
+102327	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Oscillospiraceae	Oscillibacter	Oscillibacter sp6
+102438	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	Parabacteroides	Parabacteroides distasonis
+102454	1	0	0	loomba+epos	2.0	Verrucomicrobiota	Verrucomicrobiae	Verrucomicrobiales	Akkermansiaceae	Akkermansia	Akkermansia muciniphila
+102455	1	0	0	loomba+epos	2.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides cellulosilyticus
+102492	1	0	0	qin+loomba+epos	3.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	Agathobacter rectalis
+102506	1	0	0	qin+loomba+epos	3.0	Proteobacteria	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	
+102517	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	Roseburia hominis
+102528	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Anaerostipes	Anaerostipes hadrus
+102549	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides caccae
+102926	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Oscillospiraceae	CAG-83	GCA_000431575.1
+103439	1	0	0	qin+loomba+epos	3.0	Firmicutes_C	Negativicutes	Acidaminococcales	Acidaminococcaceae	CAG-207	GCA_000436295.1
+103656	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	DTU089		
+103681	1	0	0	qin+loomba+epos	3.0	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	Bacteroides stercoris
+103682	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Ruthenibacterium	Ruthenibacterium lactatiformans
+103702	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	CAG-24	CAG-24 sp1
+103899	1	0	0	qin+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Faecalibacterium	
+103937	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	
+104158	1	0	0	loomba+epos	2.0	Firmicutes_C	Negativicutes	Veillonellales	Dialisteraceae	Dialister	Dialister invisus
+104236	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	DTU089		
+104323	1	0	0	loomba+epos	2.0	Firmicutes_A	Clostridia	Oscillospirales	DTU089	CAG-180	GCA_000432435.1
+104345	1	0	0	loomba+epos	2.0	Firmicutes	Bacilli	Lactobacillales	Streptococcaceae	Streptococcus	Streptococcus thermophilus
+102580	0	1	0			Firmicutes_A	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospira	Lachnospira sp1

@@ -1,0 +1,41 @@
+103681 base rc=0 0.33s
+103681 lm_imp rc=0 0.07s
+103681 kcc rc=0 0.05s
+103681 na_kbase rc=0 0.32s
+103681 na_kcc rc=0 0.31s
+103681 base {'n': 6116, 'n05': 629, 'e05': 305.8, 'n001': 0, 'min_p': 0.001970257, 'med_p': 0.436, 'lambda_': 1.336, 'lambda_trim': 1.423, 'med_l_remle': 0.7146, 'species': '103681', 'variant': 'base'}
+103681 lm_imp {'n': 6116, 'n05': 633, 'e05': 305.8, 'n001': 0, 'min_p': 0.001970211, 'med_p': 0.355, 'lambda_': 1.879, 'lambda_trim': 1.32, 'med_l_remle': nan, 'species': '103681', 'variant': 'lm_imp'}
+103681 na_kbase {'n': 6116, 'n05': 628, 'e05': 305.8, 'n001': 0, 'min_p': 0.001965696, 'med_p': 0.435, 'lambda_': 1.337, 'lambda_trim': 1.423, 'med_l_remle': 0.7146, 'species': '103681', 'variant': 'na_kbase'}
+103681 na_kcc {'n': 6116, 'n05': 628, 'e05': 305.8, 'n001': 0, 'min_p': 0.001965696, 'med_p': 0.435, 'lambda_': 1.337, 'lambda_trim': 1.423, 'med_l_remle': 0.7146, 'species': '103681', 'variant': 'na_kcc'}
+102506 base rc=0 2.37s
+102506 lm_imp rc=0 0.61s
+102506 kcc rc=0 0.37s
+102506 na_kbase rc=0 2.34s
+102506 na_kcc rc=0 2.34s
+102506 base {'n': 56733, 'n05': 1288, 'e05': 2836.7, 'n001': 0, 'min_p': 0.002284413, 'med_p': 0.423, 'lambda_': 1.414, 'lambda_trim': 0.95, 'med_l_remle': 0.0, 'species': '102506', 'variant': 'base'}
+102506 lm_imp {'n': 56733, 'n05': 1235, 'e05': 2836.7, 'n001': 0, 'min_p': 0.002284397, 'med_p': 0.44, 'lambda_': 1.311, 'lambda_trim': 0.954, 'med_l_remle': nan, 'species': '102506', 'variant': 'lm_imp'}
+102506 na_kbase {'n': 56733, 'n05': 1288, 'e05': 2836.7, 'n001': 0, 'min_p': 0.002282604, 'med_p': 0.423, 'lambda_': 1.414, 'lambda_trim': 0.95, 'med_l_remle': 0.0, 'species': '102506', 'variant': 'na_kbase'}
+102506 na_kcc {'n': 56733, 'n05': 1288, 'e05': 2836.7, 'n001': 0, 'min_p': 0.002282604, 'med_p': 0.423, 'lambda_': 1.414, 'lambda_trim': 0.95, 'med_l_remle': 0.0, 'species': '102506', 'variant': 'na_kcc'}
+102321 base rc=0 0.98s
+102321 lm_imp rc=0 0.23s
+102321 kcc rc=0 0.11s
+102321 na_kbase rc=0 0.98s
+102321 na_kcc rc=0 0.98s
+102321 base {'n': 23665, 'n05': 799, 'e05': 1183.2, 'n001': 17, 'min_p': 8.14121e-05, 'med_p': 0.472, 'lambda_': 1.139, 'lambda_trim': 1.029, 'med_l_remle': 0.4143, 'species': '102321', 'variant': 'base'}
+102321 lm_imp {'n': 23665, 'n05': 735, 'e05': 1183.2, 'n001': 17, 'min_p': 8.14119e-05, 'med_p': 0.5, 'lambda_': 0.999, 'lambda_trim': 1.006, 'med_l_remle': nan, 'species': '102321', 'variant': 'lm_imp'}
+102321 na_kbase {'n': 23665, 'n05': 799, 'e05': 1183.2, 'n001': 17, 'min_p': 8.156636e-05, 'med_p': 0.472, 'lambda_': 1.139, 'lambda_trim': 1.029, 'med_l_remle': 0.4143, 'species': '102321', 'variant': 'na_kbase'}
+102321 na_kcc {'n': 23665, 'n05': 799, 'e05': 1183.2, 'n001': 17, 'min_p': 8.156636e-05, 'med_p': 0.472, 'lambda_': 1.139, 'lambda_trim': 1.029, 'med_l_remle': 0.4146, 'species': '102321', 'variant': 'na_kcc'}
+species  variant     n  n05    e05  n001    min_p  med_p  lambda_  lambda_trim  med_l_remle
+ 103681     base  6116  629  305.8     0 0.001970  0.436    1.336        1.423       0.7146
+ 103681   lm_imp  6116  633  305.8     0 0.001970  0.355    1.879        1.320          NaN
+ 103681 na_kbase  6116  628  305.8     0 0.001966  0.435    1.337        1.423       0.7146
+ 103681   na_kcc  6116  628  305.8     0 0.001966  0.435    1.337        1.423       0.7146
+ 102506     base 56733 1288 2836.7     0 0.002284  0.423    1.414        0.950       0.0000
+ 102506   lm_imp 56733 1235 2836.7     0 0.002284  0.440    1.311        0.954          NaN
+ 102506 na_kbase 56733 1288 2836.7     0 0.002283  0.423    1.414        0.950       0.0000
+ 102506   na_kcc 56733 1288 2836.7     0 0.002283  0.423    1.414        0.950       0.0000
+ 102321     base 23665  799 1183.2    17 0.000081  0.472    1.139        1.029       0.4143
+ 102321   lm_imp 23665  735 1183.2    17 0.000081  0.500    0.999        1.006          NaN
+ 102321 na_kbase 23665  799 1183.2    17 0.000082  0.472    1.139        1.029       0.4143
+ 102321   na_kcc 23665  799 1183.2    17 0.000082  0.472    1.139        1.029       0.4146
+DONE step3 sens

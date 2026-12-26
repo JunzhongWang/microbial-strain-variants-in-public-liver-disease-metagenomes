@@ -1,0 +1,15 @@
+[loomba] metadata loaded: 86 cases=50
+[loomba] species detected in >=40 samples: 522
+[loomba] passA chunks=25 species_seen=724
+[loomba] passA chunks=50 species_seen=757
+[loomba] passA chunks=75 species_seen=783
+[loomba] passA done species_seen=784
+[loomba] analysable species (balanced breadth subset) = 33; excluded=489
+[loomba] passB chunks=25 sites_written=2711
+[loomba] passB chunks=50 sites_written=5427
+[loomba] passB chunks=75 sites_written=8205
+[loomba] genotype files: species=4 sites=8489
+[loomba] blocks to test = 3
+[loomba] GEMMA done: tested=8482 failed_blocks=0
+[loomba] Bonferroni: tested=8482 alpha=5.895e-06 sig_sites=0
+[loomba] LOOMBA_BREADTH ALL DONE

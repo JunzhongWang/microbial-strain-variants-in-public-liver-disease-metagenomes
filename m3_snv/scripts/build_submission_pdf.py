@@ -122,9 +122,20 @@ class NumberedCanvas(rl_canvas.Canvas):
 
 # ---------------------------------------------------------------- markdown -> flowables
 def inline(t):
+    # v7 (2026-12-26): <sup>...</sup> / <sub>...</sub> source markup denotes true
+    # typeset superscript/subscript. Stash them before XML escaping and restore as
+    # ReportLab's <super>/<sub> tags at the very end (also when nested in bold/italic).
+    tag_stash = []
+
+    def _keep_tag(m):
+        inner = m.group(2).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        tag_stash.append((m.group(1), inner))
+        return "\x06%d\x06" % (len(tag_stash) - 1)
+
+    t = re.sub(r"<(sup|sub)>(.*?)</\1>", _keep_tag, t)
     t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     t = t.replace("\\*", "\x02").replace("\\_", "\x03")   # escaped literals
-    t = t.replace("T~H~1", "T<sub>H</sub>1")               # the one real subscript in the text
+    t = t.replace("T~H~1", "T<sub>H</sub>1")               # legacy literal subscript token
     # one nested bold+italic occurrence in the cover letter
     t = t.replace("**To the Editors, *mSystems***", "\x05")
     codes = []
@@ -155,6 +166,13 @@ def inline(t):
     t = t.replace("\x02", "*").replace("\x03", "_")
     t = t.replace("\x05", "<b>To the Editors, <i>mSystems</i></b>")
     t = t.replace("\x04", "<br/>")
+
+    def _restore_tag(m):
+        kind, inner = tag_stash[int(m.group(1))]
+        rl = "super" if kind == "sup" else "sub"
+        return "<%s>%s</%s>" % (rl, inner, rl)
+
+    t = re.sub(r"\x06(\d+)\x06", _restore_tag, t)
     return t
 
 
@@ -411,7 +429,7 @@ def main():
     doc = BaseDocTemplate(dst, pagesize=letter, leftMargin=LEFT, rightMargin=RIGHT,
                           topMargin=TOP, bottomMargin=BOTTOM,
                           title=("Cover Letter" if plain else
-                                 "A detectability boundary for microbial strain variants in public liver disease metagenomes"),
+                                 "A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes"),
                           author="Jing Zhang, Xiaoya Huang, Man Liang, Xiangyu Chen, Zhaozhao Zhao, "
                                  "Chuan Cheng, Tiantian Pan, Junzhong Wang")
     frame = Frame(LEFT, BOTTOM, TEXT_W, PAGE_H - TOP - BOTTOM, id="main",

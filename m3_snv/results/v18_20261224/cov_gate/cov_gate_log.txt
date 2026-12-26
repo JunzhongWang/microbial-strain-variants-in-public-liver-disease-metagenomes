@@ -1,0 +1,107 @@
+[18:50:36] meta primary: 237 cases=123
+[18:50:37] samples=237 cases=123 ctrls=114
+[18:50:37] read done: 195393 sites species=32
+[18:50:38] baseline 100003: pairs=52 elig=541 T=0.00401 p=0.7346 (1s)
+[18:50:38] baseline 100022: pairs=66 elig=3028 T=0.00401 p=0.533 (2s)
+[18:50:38] baseline 100041: pairs=63 elig=2079 T=0.00714 p=0.02515 (2s)
+[18:50:39] baseline 100044: pairs=82 elig=2730 T=0.00299 p=0.7751 (2s)
+[18:50:39] baseline 100078: pairs=66 elig=2940 T=0.00259 p=0.9351 (3s)
+[18:50:40] baseline 100196: pairs=86 elig=8822 T=0.00282 p=0.0912 (3s)
+[18:50:40] baseline 100217: pairs=82 elig=3287 T=0.00281 p=0.7719 (4s)
+[18:50:40] baseline 100243: pairs=69 elig=1746 T=0.00258 p=0.5969 (4s)
+[18:50:41] baseline 100254: pairs=68 elig=4844 T=0.00435 p=0.3762 (4s)
+[18:50:41] baseline 100271: pairs=78 elig=1543 T=0.00306 p=0.0204 (5s)
+[18:50:41] baseline 100562: pairs=81 elig=17901 T=0.00437 p=0.06025 (5s)
+[18:50:42] baseline 101300: pairs=70 elig=2627 T=0.00465 p=0.04355 (5s)
+[18:50:42] baseline 101302: pairs=72 elig=1307 T=0.00250 p=0.2065 (6s)
+[18:50:42] baseline 101337: pairs=79 elig=4343 T=0.00555 p=0.1658 (6s)
+[18:50:43] baseline 101345: pairs=92 elig=1780 T=0.00415 p=0.3464 (6s)
+[18:50:43] baseline 101346: pairs=94 elig=1435 T=0.00108 p=0.2676 (6s)
+[18:50:43] baseline 101378: pairs=81 elig=336 T=0.00478 p=0.02385 (7s)
+[18:50:43] baseline 101410: pairs=32 elig=7697 T=0.01346 p=0.1765 (7s)
+[18:50:44] baseline 102057: pairs=75 elig=18026 T=0.00774 p=0.0008 (7s)
+[18:50:44] baseline 102272: pairs=70 elig=1121 T=0.00342 p=0.2463 (8s)
+[18:50:44] baseline 102438: pairs=95 elig=13997 T=0.00356 p=0.06945 (8s)
+[18:50:45] baseline 102492: pairs=60 elig=2481 T=0.00355 p=0.8603 (8s)
+[18:50:45] baseline 102506: pairs=85 elig=44656 T=0.00201 p=0.8933 (9s)
+[18:50:46] baseline 102545: pairs=90 elig=1587 T=0.00230 p=0.02285 (9s)
+[18:50:46] baseline 102549: pairs=66 elig=1782 T=0.00229 p=0.9208 (10s)
+[18:50:46] baseline 102580: pairs=76 elig=12186 T=0.00563 p=0.01085 (10s)
+[18:50:47] baseline 103022: pairs=31 elig=3241 T=0.01104 p=0.31 (10s)
+[18:50:47] baseline 103439: pairs=84 elig=7348 T=0.00247 p=0.1772 (11s)
+[18:50:48] baseline 103681: pairs=91 elig=6728 T=0.00275 p=0.2435 (11s)
+[18:50:48] baseline 103694: pairs=55 elig=1026 T=0.00590 p=0.02255 (12s)
+[18:50:48] baseline 103899: pairs=81 elig=3690 T=0.00297 p=0.6081 (12s)
+[18:50:48] baseline done 31 species (12s)
+[18:50:48] 100003 ge5x: pairs=0 skipped
+[18:50:48] 100003 ge10x: pairs=0 skipped
+[18:50:48] 100022 ge5x: pairs=0 skipped
+[18:50:48] 100022 ge10x: pairs=0 skipped
+[18:50:48] 100041 ge5x: pairs=0 skipped
+[18:50:48] 100041 ge10x: pairs=0 skipped
+[18:50:48] 100044 ge5x: pairs=0 skipped
+[18:50:48] 100044 ge10x: pairs=0 skipped
+[18:50:49] 100078 ge5x: pairs=28 elig=2930 T=0.003359 p=0.816409 ok (12s)
+[18:50:49] 100078 ge10x: pairs=0 skipped
+[18:50:49] 100196 ge5x: pairs=27 elig=8814 T=0.004092 p=0.210989 ok (13s)
+[18:50:49] 100196 ge10x: pairs=0 skipped
+[18:50:49] 100217 ge5x: pairs=27 elig=3245 T=0.003574 p=0.772561 ok (13s)
+[18:50:49] 100217 ge10x: pairs=0 skipped
+[18:50:50] 100243 ge5x: pairs=35 elig=1746 T=0.0032 p=0.530573 ok (13s)
+[18:50:50] 100243 ge10x: pairs=0 skipped
+[18:50:50] 100254 ge5x: pairs=0 skipped
+[18:50:50] 100254 ge10x: pairs=0 skipped
+[18:50:50] 100271 ge5x: pairs=46 elig=1543 T=0.003482 p=0.036948 ok (14s)
+[18:50:50] 100271 ge10x: pairs=0 skipped
+[18:50:50] 100562 ge5x: pairs=28 elig=17866 T=0.005286 p=0.079846 ok (14s)
+[18:50:50] 100562 ge10x: pairs=0 skipped
+[18:50:51] 101300 ge5x: pairs=39 elig=2607 T=0.005137 p=0.069947 ok (14s)
+[18:50:51] 101300 ge10x: pairs=0 skipped
+[18:50:51] 101302 ge5x: pairs=41 elig=1307 T=0.003226 p=0.122794 ok (14s)
+[18:50:51] 101302 ge10x: pairs=21 elig=1301 T=0.006436 p=0.043248 ok (15s)
+[18:50:51] 101337 ge5x: pairs=18 elig=4293 T=0.006562 p=0.572871 ok (15s)
+[18:50:51] 101337 ge10x: pairs=0 skipped
+[18:50:52] 101345 ge5x: pairs=34 elig=1676 T=0.005724 p=0.280436 ok (15s)
+[18:50:52] 101345 ge10x: pairs=0 skipped
+[18:50:52] 101346 ge5x: pairs=69 elig=1435 T=0.001108 p=0.40888 ok (15s)
+[18:50:52] 101346 ge10x: pairs=49 elig=1435 T=0.001716 p=0.278536 ok (16s)
+[18:50:52] 101378 ge5x: pairs=41 elig=336 T=0.007623 p=0.0064 ok (16s)
+[18:50:52] 101378 ge10x: pairs=0 skipped
+[18:50:52] 101410 ge5x: pairs=0 skipped
+[18:50:52] 101410 ge10x: pairs=0 skipped
+[18:50:52] 102057 ge5x: pairs=0 skipped
+[18:50:52] 102057 ge10x: pairs=0 skipped
+[18:50:52] 102272 ge5x: pairs=23 elig=1113 T=0.003935 p=0.574071 ok (16s)
+[18:50:52] 102272 ge10x: pairs=0 skipped
+[18:50:53] 102438 ge5x: pairs=32 elig=13993 T=0.004544 p=0.182041 ok (16s)
+[18:50:53] 102438 ge10x: pairs=0 skipped
+[18:50:53] 102478 ge5x: pairs=76 elig=170 T=nan p=nan too_few_sites (16s)
+[18:50:53] 102478 ge10x: pairs=70 elig=170 T=nan p=nan too_few_sites (16s)
+[18:50:53] 102492 ge5x: pairs=27 elig=2439 T=0.003964 p=0.900905 ok (17s)
+[18:50:53] 102492 ge10x: pairs=0 skipped
+[18:50:53] 102506 ge5x: pairs=17 elig=43994 T=0.008489 p=0.041948 ok (17s)
+[18:50:53] 102506 ge10x: pairs=0 skipped
+[18:50:53] 102545 ge5x: pairs=53 elig=1586 T=0.002258 p=0.101195 ok (17s)
+[18:50:54] 102545 ge10x: pairs=26 elig=1578 T=0.003965 p=0.173241 ok (17s)
+[18:50:54] 102549 ge5x: pairs=25 elig=1777 T=0.003157 p=0.842608 ok (18s)
+[18:50:54] 102549 ge10x: pairs=0 skipped
+[18:50:54] 102580 ge5x: pairs=28 elig=12096 T=0.006774 p=0.015849 ok (18s)
+[18:50:54] 102580 ge10x: pairs=0 skipped
+[18:50:54] 103022 ge5x: pairs=0 skipped
+[18:50:54] 103022 ge10x: pairs=0 skipped
+[18:50:55] 103439 ge5x: pairs=28 elig=7348 T=0.004049 p=0.140893 ok (18s)
+[18:50:55] 103439 ge10x: pairs=0 skipped
+[18:50:55] 103681 ge5x: pairs=38 elig=6728 T=0.002973 p=0.384631 ok (19s)
+[18:50:56] 103681 ge10x: pairs=25 elig=6728 T=0.006657 p=0.053147 ok (19s)
+[18:50:56] 103694 ge5x: pairs=0 skipped
+[18:50:56] 103694 ge10x: pairs=0 skipped
+[18:50:56] 103899 ge5x: pairs=24 elig=3643 T=0.004549 p=0.477176 ok (20s)
+[18:50:56] 103899 ge10x: pairs=0 skipped
+[18:50:56] gated runs done rows=95 (20s)
+[18:50:56] het 102438 <5x: samples=134 called=414196 intermediate_frac=0.1081
+[18:50:56] het 102438 5-10x: samples=59 called=572392 intermediate_frac=0.0816
+[18:50:56] het 102438 >=10x: samples=34 called=394471 intermediate_frac=0.0127
+[18:50:56] het 102057 <5x: samples=140 called=356655 intermediate_frac=0.1656
+[18:50:56] het 102057 5-10x: samples=31 called=366182 intermediate_frac=0.1630
+[18:50:56] het 102057 >=10x: samples=5 called=85162 intermediate_frac=0.1777
+[18:50:56] ALL DONE

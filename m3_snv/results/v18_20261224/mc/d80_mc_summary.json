@@ -1,0 +1,38 @@
+{
+ "epos": {
+  "n": 203,
+  "ratio_median": 1.03,
+  "ratio_q25": 1.015,
+  "ratio_q75": 1.068,
+  "ratio_min": 0.991,
+  "ratio_max": 1.256,
+  "power_at_d80_median": 0.673,
+  "power_at_d80_mean": 0.658,
+  "null_reject_median": 0.0,
+  "null_reject_mean": 0.0003
+ },
+ "loomba": {
+  "n": 69,
+  "ratio_median": 1.033,
+  "ratio_q25": 1.02,
+  "ratio_q75": 1.066,
+  "ratio_min": 1.005,
+  "ratio_max": 1.205,
+  "power_at_d80_median": 0.683,
+  "power_at_d80_mean": 0.668,
+  "null_reject_median": 0.001,
+  "null_reject_mean": 0.0008
+ },
+ "qin": {
+  "n": 31,
+  "ratio_median": 1.04,
+  "ratio_q25": 1.022,
+  "ratio_q75": 1.062,
+  "ratio_min": 0.999,
+  "ratio_max": 1.183,
+  "power_at_d80_median": 0.669,
+  "power_at_d80_mean": 0.666,
+  "null_reject_median": 0.002,
+  "null_reject_mean": 0.0017
+ }
+}

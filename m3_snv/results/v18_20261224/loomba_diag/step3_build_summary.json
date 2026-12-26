@@ -1,0 +1,23 @@
+{
+ "103681": {
+  "n_written": 6116,
+  "n_tested": 6116,
+  "n_tested_not_written": 0,
+  "n_carriers": 32,
+  "na_frac": 0.2187
+ },
+ "102506": {
+  "n_written": 56733,
+  "n_tested": 56733,
+  "n_tested_not_written": 0,
+  "n_carriers": 28,
+  "na_frac": 0.1352
+ },
+ "102321": {
+  "n_written": 23665,
+  "n_tested": 23665,
+  "n_tested_not_written": 0,
+  "n_carriers": 20,
+  "na_frac": 0.1625
+ }
+}

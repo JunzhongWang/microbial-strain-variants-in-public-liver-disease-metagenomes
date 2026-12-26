@@ -1,0 +1,19 @@
+[v4] metadata loaded: 237
+[v4] species detected in >=40 samples: 682
+[v4] passA chunks=25 species_seen=722
+[v4] passA chunks=50 species_seen=765
+[v4] passA chunks=75 species_seen=786
+[v4] passA chunks=100 species_seen=797
+[v4] analysable species (balanced breadth subset) = 305; excluded=377
+[v4] passB chunks=25 sites_written=10288
+[v4] passB chunks=50 sites_written=20625
+[v4] passB chunks=75 sites_written=30954
+[v4] passB chunks=100 sites_written=41109
+[v4] genotype files: species=40 sites=44416
+[v4] blocks to test = 32
+[v4] blocks 10/32 tested=34058
+[v4] blocks 20/32 tested=41984
+[v4] blocks 30/32 tested=44125
+[v4] GEMMA done: tested=44298 failed_blocks=0
+[v4] Bonferroni: tested=44298 alpha=1.129e-06 sig_sites=0
+[v4] STAGE2D ALL DONE

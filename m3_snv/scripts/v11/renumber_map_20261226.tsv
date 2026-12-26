@@ -1,0 +1,40 @@
+kind	old_label	new_label	old_number	new_number	first_line	first_section	first_evidence
+table	S28	S1	28	1	77	Abundance governs the callable space	Table S28
+table	S19	S2	19	2	77	Abundance governs the callable space	Table S19
+table	S30	S3	30	3	79	Abundance governs the callable space	Table S30
+table	S31	S4	31	4	81	Abundance governs the callable space	Table S31
+table	S1	S5	1	5	89	No site passes Bonferroni correction	Table S1
+table	S25	S6	25	6	91	No site passes Bonferroni correction	Table S25
+table	S22	S7	22	7	91	No site passes Bonferroni correction	Tables S22–S24
+table	S23	S8	23	8	91	No site passes Bonferroni correction	Tables S22–S24
+table	S24	S9	24	9	91	No site passes Bonferroni correction	Tables S22–S24
+table	S2	S10	2	10	99	Species-level excess appears in two cohorts without replication	Table S2
+table	S3	S11	3	11	103	Species-level excess appears in two cohorts without replication	Table S3
+table	S5	S12	5	12	115	Technical controls, batch structure and cohort confounding	Table S5
+table	S4	S13	4	13	119	Technical controls, batch structure and cohort confounding	Table S4
+table	S6	S14	6	14	121	Technical controls, batch structure and cohort confounding	Table S6
+table	S20	S15	20	15	129	Effect sizes, meta-analysis and cross-cohort concordance	Table S20
+table	S29	S16	29	16	131	Effect sizes, meta-analysis and cross-cohort concordance	Table S29
+table	S7	S17	7	17	133	Effect sizes, meta-analysis and cross-cohort concordance	Table S7
+table	S18	S18	18	18	135	Effect sizes, meta-analysis and cross-cohort concordance	Table S18
+table	S32	S19	32	19	135	Effect sizes, meta-analysis and cross-cohort concordance	Table S32
+table	S10	S20	10	20	143	Threshold sensitivity, robustness layers and matching schemes	Table S10
+table	S26	S21	26	21	145	Threshold sensitivity, robustness layers and matching schemes	Table S26
+table	S27	S22	27	22	145	Threshold sensitivity, robustness layers and matching schemes	Table S27
+table	S11	S23	11	23	147	Threshold sensitivity, robustness layers and matching schemes	Table S11A
+table	S12	S24	12	24	149	Threshold sensitivity, robustness layers and matching schemes	Table S12
+table	S13	S25	13	25	151	Threshold sensitivity, robustness layers and matching schemes	Table S13
+table	S14	S26	14	26	161	Equivalence, planning, severity and candidate 102057	Table S14
+table	S15	S27	15	27	163	Equivalence, planning, severity and candidate 102057	Table S15
+table	S9	S28	9	28	163	Equivalence, planning, severity and candidate 102057	Table S9
+table	S8	S29	8	29	163	Equivalence, planning, severity and candidate 102057	Tables S8 and S9
+table	S21	S30	21	30	163	Equivalence, planning, severity and candidate 102057	Table S21
+table	S16	S31	16	31	165	Equivalence, planning, severity and candidate 102057	Table S16
+table	S17	S32	17	32	297	Software	Table S17
+figure	S1	S1	1	1	91	No site passes Bonferroni correction	Fig. S1
+figure	S7	S2	7	2	91	No site passes Bonferroni correction	Fig. S7
+figure	S2	S3	2	3	105	Species-level excess appears in two cohorts without replication	Fig. S2
+figure	S3	S4	3	4	143	Threshold sensitivity, robustness layers and matching schemes	Fig. S3A
+figure	S4	S5	4	5	147	Threshold sensitivity, robustness layers and matching schemes	Fig. S4A–B
+figure	S5	S6	5	6	205	A design lesson: how an abundance proxy creates apparent significance	Fig. S5A
+figure	S6	S7	6	7	297	Software	Fig. S6

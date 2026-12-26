@@ -1,0 +1,4 @@
+species	n	n_case	n_control	sites_tested	min_p	n_p_lt_0_05	expected_p_lt_0_05	lambda_median	lambda_trim
+100033	40	20	20	5903	0.001258	152	295.2	0.86	0.88
+102492	42	22	20	1498	0.00457	69	74.9	1.17	0.99
+101346	42	21	21	1081	0.007971	10	54.1	0.42	0.66

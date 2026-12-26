@@ -310,6 +310,28 @@ chk('cover letter data availability updated to archive',
     'will be archived in a public repository' not in cl and 'tag v3.0.1' in cl
     and re.search(r'10\.5281/zenodo\.\d+', cl) is not None, 'CL archive')
 
+# --- 2026-12-23 23:2x: CRediT final (user-confirmed writing roles) ---
+chk('CRediT final writing roles: Junzhong Wang only',
+    has('Writing – original draft: Junzhong Wang. Writing – review & editing: Junzhong Wang.')
+    and 'Writing – original draft: Jing Zhang' not in md
+    and 'Writing – review & editing: all authors' not in md
+    and has('All authors read and approved the final manuscript.'), 'CRediT writing x2')
+
+# --- 2026-12-23 23:5x: workflow figure displayed as Fig. S6 must be titled S6 ---
+import fitz as _fitz
+_wfpdf = os.path.join(ROOT, 'docs/figures/figS5_workflow.pdf')
+_wftxt = ' '.join(_pg.get_text() for _pg in _fitz.open(_wfpdf))
+chk('workflow figure (displayed Fig. S6) internally titled S6, not S5',
+    "ax.set_title('Figure S6  Analysis workflow and decision chain'" in f5
+    and 'Figure S5  Analysis workflow' not in f5
+    and 'Figure S6  Analysis workflow and decision chain' in _wftxt and 'Figure S5' not in _wftxt,
+    'Fig. S6 title in image')
+_supp = _fitz.open(os.path.join(ROOT, 'docs/submission/pdf/M3A_Supplementary_Materials_v3.0.pdf'))
+_supp_txt = '\n'.join(_pg.get_text() for _pg in _supp)
+chk('supplementary PDF 60 pages with Fig. S6 workflow legend',
+    _supp.page_count == 60 and 'Figure S6. Analysis workflow and decision chain.' in _supp_txt
+    and 'Figure S5. Analysis workflow' not in _supp_txt, '60 pages, Fig. S6 legend')
+
 out = pd.DataFrame(checks)
 out.to_csv(os.path.join(V3, 'number_audit_v3.tsv'), sep='\t', index=False)
 print(out.to_string())

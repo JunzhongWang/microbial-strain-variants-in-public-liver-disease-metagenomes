@@ -1,0 +1,29 @@
+{
+ "qin": {
+  "n": 31,
+  "frac_ci_within_d80": 1.0,
+  "n_not_within": 0,
+  "median_ci_max_abs": 0.0179,
+  "median_d80": 0.0642,
+  "median_ratio": 0.076,
+  "max_ratio": 0.376
+ },
+ "loomba": {
+  "n": 69,
+  "frac_ci_within_d80": 0.986,
+  "n_not_within": 1,
+  "median_ci_max_abs": 0.0305,
+  "median_d80": 0.1097,
+  "median_ratio": 0.054,
+  "max_ratio": 0.593
+ },
+ "epos": {
+  "n": 203,
+  "frac_ci_within_d80": 0.995,
+  "n_not_within": 1,
+  "median_ci_max_abs": 0.0301,
+  "median_d80": 0.1053,
+  "median_ratio": 0.044,
+  "max_ratio": 0.467
+ }
+}

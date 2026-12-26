@@ -71,7 +71,7 @@ def main():
             story.append(Paragraph(B.inline(t), ST["body"]))
     doc = BaseDocTemplate(dst, pagesize=letter, leftMargin=78, rightMargin=72,
                           topMargin=70, bottomMargin=66,
-                          title="Cover Letter — A detectability boundary for microbial strain variants in public liver disease metagenomes",
+                          title="Cover Letter — A detectability boundary for 3×-called microbial strain variants in public liver disease metagenomes",
                           author="Junzhong Wang")
     fr = Frame(78, 66, letter[0] - 150, letter[1] - 136, id="f", leftPadding=0, rightPadding=0,
                topPadding=0, bottomPadding=0)
