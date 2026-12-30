@@ -134,7 +134,7 @@ ROWS = [
     [
         (4, 92, 'Readout',
          ['No portable strain-level signal at 4-8 Gb/sample depths; the design excludes, per species, a coherent allele-frequency',
-          'shift above its own delta80 (0.032-0.416 across 303 species; 0.072-0.154 for 102438); design rule D ~ 4.3 L / p.'],
+          'shift above its own delta80 (0.032-0.416 across 303 species; 0.072-0.154 for 102438); design rule $D_{\\mathrm{eff}} \\approx 4.3\\,L/p$.'],
          '#eef7ee', '#2e7d32', '#2e7d32'),
     ],
 ]
@@ -202,7 +202,8 @@ h_pair(0)
 h_pair(2)
 h_pair(3)
 
-ax.set_title('Figure S6  Analysis workflow and decision chain', fontsize=9.4, fontweight='bold', loc='left', pad=12)
+# No in-figure title: the caption/legend in the Supplementary Materials carries the
+# figure number and title ("Figure S7. Analysis workflow and decision chain").
 for ext in ['png', 'pdf']:
     fig.savefig(os.path.join(OUT, f'figS6_workflow.{ext}'))
 print(f'written  YLIM={YLIM:.1f}  FIG_H_IN={FIG_H_IN:.2f}  PTU_Y={PTU_Y:.3f}')

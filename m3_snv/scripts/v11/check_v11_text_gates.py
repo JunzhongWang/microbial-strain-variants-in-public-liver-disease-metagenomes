@@ -14,6 +14,7 @@ v11 = v10 with:
 import collections
 import csv
 import hashlib
+import json
 import os
 import re
 import zipfile
@@ -22,6 +23,13 @@ M3 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V10 = os.path.join(M3, "docs", "revision_v10")
 V11 = os.path.join(M3, "docs", "revision_v11")
 MAP = os.path.join(M3, "scripts", "v11", "renumber_map_20261226.tsv")
+DELTA = os.path.join(V11, "revision_delta_20261230.json")
+DELTA_MD5 = "bb1d2a715d3a32ddeb8a28f42cb7f372"
+# Pre-revision v11 snapshot (released as v11.0.1 / Zenodo 25655837); the 2026-12-30
+# Google-review revision is frozen as an exact line-level delta from this snapshot.
+SNAP_MD5 = {"M3A_manuscript_v11_mSystems_20261226.md": "b4b0c9579828d479d964a2e3ac475562",
+            "Cover_Letter_v11_mSystems_20261226.md": "2cfb97f2c442c9ad6bf5184c3bb52dca",
+            "Supplementary_Note_S1_v11.md": "b47adbbebd0ddf0d9e83b53523337234"}
 
 MAIN = "M3A_manuscript_v11_mSystems_20261226.md"
 COVER = "Cover_Letter_v11_mSystems_20261226.md"
@@ -65,7 +73,7 @@ COVER_CLOSE_V112 = ("no results, numerical values, figures or tables were altere
                     "renumbering described in item 10).")
 COVER_CLOSE_NEW = "these editorial changes altered no results, numerical values, figures or tables."
 TAG_OLD = "(tag v3.0.1)"
-TAG_NEW = "(tag v11.0.1)"  # v11.0.1 (2026-12-26): title-revert patch release; tag cited in text/10 S32 rows
+TAG_NEW = "(tag v11.0.2)"  # 2026-12-30 revision release (v11.0.1 texts + Google-review changes)
 
 BODY = (r"S\d+[A-C]?(?:(?:\s*,\s*|\s+and\s+|\s*[–—-]\s*)"
         r"(?:S\d+[A-C]?|[A-C](?![A-Za-z0-9])))*")
@@ -93,7 +101,9 @@ def skeleton(t):
     # v11.0.1 (2026-12-26) title revert: fold the dropped qualifier back to v10 phrasing
     t = t.replace("for 3×-called microbial strain variants", "for microbial strain variants")
     # v11.4 / v11.0.1 release-tag backfill: fold tag back to v10 phrasing
-    t = t.replace("tag v11.0.1", "tag v3.0.1").replace("tag v11.0", "tag v3.0.1")
+    t = t.replace("tag v11.0.2", "tag v3.0.1").replace("tag v11.0.1", "tag v3.0.1").replace("tag v11.0", "tag v3.0.1")
+    # 2026-12-30 Google review (m5): S32 C29 notes the printed table number of the S31 build script output
+    t = t.replace(" (printed as Table S4 after first-citation renumbering)", "")
     return RE_REF.sub(r"\1\2<REF>", t)
 
 
@@ -135,12 +145,27 @@ def main():
     print("[0] v10 frozen and map intact (S1..S32, Fig. S1..S7 bijections)")
 
     # ---------- 1. text skeleton equality (non-token text unchanged) ------
+    assert md5(DELTA) == DELTA_MD5, "revision delta changed"
+    delta = json.load(open(DELTA, encoding="utf-8"))
+
+    def as_snapshot(name, cur):
+        rec = delta[name]
+        assert hashlib.md5(cur.encode("utf-8")).hexdigest() == rec["current_md5"], (
+            name, "current text differs from frozen revision delta; re-freeze delta explicitly")
+        lines = cur.splitlines(keepends=True)
+        out, pos = [], 0
+        for j1, j2, old in rec["ops"]:
+            out.extend(lines[pos:j1]); out.extend(old); pos = j2
+        out.extend(lines[pos:])
+        return "".join(out)
+
     pairs = [("M3A_manuscript_v10_mSystems_20261226.md", MAIN, True),
              ("Cover_Letter_v10_mSystems_20261226.md", COVER, False),
              ("Supplementary_Note_S1_v10.md", NOTE, False)]
     for old, new, is_main in pairs:
         a = open(os.path.join(V10, old), encoding="utf-8").read()
-        b = open(os.path.join(V11, new), encoding="utf-8").read()
+        b = as_snapshot(new, open(os.path.join(V11, new), encoding="utf-8").read())
+        assert hashlib.md5(b.encode("utf-8")).hexdigest() == SNAP_MD5[new], (new, "snapshot reconstruction")
         assert len(RE_REF.findall(a)) == len(RE_REF.findall(b)), new
         if is_main:
             ca, cb = a.index("## Supplementary figure and table legends"), b.index("## Supplementary figure and table legends")
@@ -167,10 +192,11 @@ def main():
     bn = open(os.path.join(V11, NOTE), encoding="utf-8").read()
     checks = [
         (bn, "These checks are summarized in Tables S1, S3, S4, S18, S19, S21 and S22."),
-        (bm, "the nominal 80%-power boundary \u03b480"),
-        (bm, "ranged 0.032\u20130.416 (median 0.10)"),
+        (bm, "the nominal 80%-power boundary \u03b4<sub>80</sub>"),
+        (bm, "spanned 0.032\u20130.416 (median 0.10)"),
+        (bm, "ranged from 0.032 to 0.416 (median 0.10)"),
         (bc, "**Supplementary numbering by first citation.**"),
-        (bc, "The revised Abstract is 248 words and the Importance is 146 words."),
+        (bc, "The revised Abstract is 248 words and the Importance is 188 words."),
         (bc, COVER_ITEM9_NEW),
         (bc, COVER_CLOSE_NEW),
         (bc, "Figs. 1D, 3, 6, S4, S5, S6 and S7"),
@@ -192,11 +218,14 @@ def main():
     assert ("## Title\n\n**%s**" % TITLE) in bm
     assert ('**"%s,"**' % TITLE) in bc
     assert "3×-called" not in bm and "3×-called" not in bc
-    assert "(GT-Pro, 3× calls)" in bm and "under 3× GT-Pro calls" in bm
+    assert "(GT-Pro, 3× calls)" in bm and "under GT-Pro calls" in bm and "callable at ≥3× in 80% of samples" in bm
     assert "anchored to the 3× GT-Pro calling pipeline" in bm
     for t, s in [(bn, "Tables S26–S32"), (bn, "Tables S26 and S27"), (bn, "Tables S1, S3, S4, S16"),
-                 (bm, "the 80%-power boundary \u03b480"), (bc, "The revised Abstract is 250 words"),
+                 (bm, "the 80%-power boundary \u03b480"), (bm, "the 80%-power boundary δ<sub>80</sub>"),
+                 (bc, "The revised Abstract is 250 words"), (bc, "Importance is 146 words"), (bm, "1.96 SE"),
                  (bm, "Tables S22–S24"), (bm, "Tables S23 and S24"),
+                 (bm, "ranged 0.032\u20130.416 (median 0.10)"), (bm, "neighbouring"),
+                 (bm, "do not falsify"), (bm, "**Acknowledgements.**"), (bn, "artefacts"),
                  (bc, "Figs. 1D, 3, 6, S3, S4, S5 and S6"),
                  (bc, COVER_ITEM9_OLD), (bc, COVER_CLOSE_OLD),
                  (bc, COVER_ITEM9_V112), (bc, COVER_CLOSE_V112),
@@ -205,7 +234,20 @@ def main():
     ab = bm.split("## Abstract")[1].split("**Importance**")[0]
     wc = len(re.sub(r"<[^>]+>", "", ab).replace("_", "").split())
     assert wc == 248 and ("The revised Abstract is %d words" % wc) in bc, wc
-    print("[2] key rewrites present; old range/list phrasings gone; Abstract %d words = Cover statement" % wc)
+    imp = bm.split("**Importance**")[1].split("**Keywords**")[0]
+    iwc = len(re.sub(r"<[^>]+>", "", imp).replace("_", "").split())
+    assert iwc == 188 and ("the Importance is %d words" % iwc) in bc, iwc
+    # 2026-12-30 Google review (m1): formula variables must use <sub>, not plain underscores
+    ALLOWED_UNDERSCORE = {"mean_cov", "GCA_001916835", "GCF_001813525", "Firmicutes_A", "Haemophilus_D",
+                          "Blautia_A", "Ruminococcus_B", "GRCh38_noalt", "MIN_OKCOV", "config_index",
+                          "Table_number_map", "detect_adapter_for_pe", "GRCh38_noalt_as"}
+    for nm, t in (("main", bm), ("cover", bc), ("note", bn)):
+        raw = re.sub(r"!?\[[^\]]*\]\([^)]*\)", "", t)
+        toks = set(re.findall(r"[A-Za-z\u0370-\u03ff][A-Za-z0-9\u0370-\u03ff]*_[A-Za-z0-9_]+", raw))
+        left = sorted(toks - ALLOWED_UNDERSCORE)
+        assert not left, (nm, left)
+    print("[2] key rewrites present; old range/list phrasings gone; Abstract %d words / Importance %d words "
+          "= Cover statements; no plain-underscore formula variables" % (wc, iwc))
 
     # ---------- 3. first-citation order & legend order -------------------
     cut = bm.index("\n## Supplementary figure and table legends")
@@ -258,7 +300,8 @@ def main():
     # canonical content = v10 content modulo rename (only 3 cross-ref tables differ)
     edited = {"Table_S05_site_level_association.tsv",
               "Table_S31_minimum_reporting_items.tsv",
-              "Table_S32_reproducibility_manifest.tsv"}
+              "Table_S32_reproducibility_manifest.tsv",
+              "Table_S23A_sensitivity_layers_summary.tsv"}  # 2026-12-30: CI columns recomputed
     for f in os.listdir(os.path.join(V11, "tables_canonical")):
         if f == "Table_number_map.tsv" or f in edited:
             continue
@@ -273,12 +316,37 @@ def main():
     s32 = open(os.path.join(V11, "tables_canonical", "Table_S32_reproducibility_manifest.tsv")).read()
     assert "Tables S1 and S2" in s32 and "Tables S3 and S16" in s32 and "Tables S17 and S20" in s32
     src32 = open(os.path.join(V11, "tables", "Table_S17_reproducibility_v4.tsv"), encoding="utf-8").read()
-    assert s32.count("GitHub tag v11.0.1") == 10 and "tag v3.0.1" not in s32 and "tag v11.0;" not in s32, s32.count("GitHub tag v11.0.1")
-    assert src32.count("GitHub tag v11.0.1") == 10 and "tag v3.0.1" not in src32 and "tag v11.0;" not in src32
+    assert s32.count("GitHub tag v11.0.2") == 10 and "tag v3.0.1" not in s32 and "tag v11.0;" not in s32 and "tag v11.0.1" not in s32, s32.count("GitHub tag v11.0.2")
+    assert src32.count("GitHub tag v11.0.2") == 10 and "tag v3.0.1" not in src32 and "tag v11.0;" not in src32 and "tag v11.0.1" not in src32
+    # 2026-12-30 (Google review m5): C29 explains the printed number of the S31 build output
+    assert s32.count("printed as Table S4 after first-citation renumbering") == 1
+    assert md5(os.path.join(V11, "tables_canonical", "Table_S32_reproducibility_manifest.tsv")) == "a6436b0fdbf8b3105bd9ad6276cbccd8"
+    # 2026-12-30: S23A Spearman CIs recomputed (species bootstrap, B=2000; see recompute_s23a_rho_ci_20261230.py)
+    s23a_path = os.path.join(V11, "tables_canonical", "Table_S23A_sensitivity_layers_summary.tsv")
+    assert md5(s23a_path) == "6a721337cc71e8b63bb12443647be935"
+    assert md5(mp) == "6bb1cc053f00261270701757e7a6733c"
+    s23a_rows = list(csv.DictReader(open(s23a_path, encoding="utf-8"), delimiter="\t"))
+    assert len(s23a_rows) == 15 and all(
+        r["spearman_rho_ci_low"].strip() and r["spearman_rho_ci_high"].strip() for r in s23a_rows)
+    ci_exp = {("qin", "restricted"): (0.917, 0.997), ("epos", "coverage_adj"): (0.835, 0.929)}
+    for r in s23a_rows:
+        k = (r.get("cohort", ""), r.get("layer", ""))
+        if k in ci_exp:
+            got = (float(r["spearman_rho_ci_low"]), float(r["spearman_rho_ci_high"]))
+            assert all(abs(a - b) < 5e-4 for a, b in zip(got, ci_exp[k])), (k, got)
     print("[4b] canonical content identical to v10 except the 3 cross-referenced tables; "
-          "release tag v11.0.1 backfilled in main/Cover and 10 S32 rows; title without 3×-called")
+          "release tag v11.0.2 backfilled in main/Cover and 10 S32 rows; title without 3×-called")
 
     # ---------- 5. figures ------------------------------------------------
+    # 2026-12-27 (user instruction): the in-figure heading "Figure S6  Analysis
+    # workflow and decision chain" was removed from the workflow figure (its legend
+    # is "Figure S7. Analysis workflow and decision chain"; the S6 heading inside the
+    # image was a stale v4 number).  That one figure pair therefore differs from v10.
+    WF_NEW = {"figS7_workflow.pdf": "7cefa0cd681370ec0f7dbd37a5ae214b",
+              "figS7_workflow.png": "afdb12b41a5e37eb167f02ad1c35591d",
+              # 2026-12-30 (Google review m5): Fig. S5C label "|d|+1.96 SE=delta80" -> "upper 95% bound = delta80"
+              "figS5_sensitivity.pdf": "1b9b3e94945a7f9ca02dfc9081d0c9a8",
+              "figS5_sensitivity.png": "16e3e44b95b9727ea568153cd0d90b7b"}
     figs = sorted(os.listdir(os.path.join(V11, "figures")))
     assert len(figs) == 26, len(figs)
     for old, new in fmap.items():
@@ -288,8 +356,17 @@ def main():
             assert len(olds) == 1, (old, ext)
             slug = olds[0][len("figS%d_" % old):-len("." + ext)]
             nf = "figS%d_%s.%s" % (new, slug, ext)
+            if nf in WF_NEW:
+                assert md5(os.path.join(V11, "figures", nf)) == WF_NEW[nf], nf
+                continue
             assert md5(os.path.join(V11, "figures", nf)) == md5(os.path.join(V10, "figures", olds[0]))
-    print("[5] 26 figure files; supplementary figS<old> renamed and md5-identical")
+    import pymupdf as _pm
+    _wf = "".join(p.get_text() for p in _pm.open(os.path.join(V11, "figures", "figS7_workflow.pdf")))
+    assert "Figure S6" not in _wf and "Analysis workflow and decision chain" not in _wf and "Step 1" in _wf
+    _s5 = "".join(p.get_text() for p in _pm.open(os.path.join(V11, "figures", "figS5_sensitivity.pdf")))
+    assert "upper 95% bound" in _s5 and "1.96" not in _s5, "Fig. S5C label"
+    print("[5] 26 figure files; supplementary figS<old> renamed and md5-identical "
+          "(exception: figS7_workflow title-free, no 'Figure S6' heading in image)")
 
     # ---------- 6. DOCX ---------------------------------------------------
     m = bm
@@ -302,7 +379,8 @@ def main():
         root = __import__("lxml.etree", fromlist=["fromstring"]).fromstring(z.read("word/document.xml"))
         runs_sup = root.xpath('//w:r[w:rPr/w:vertAlign[@w:val="superscript"]]', namespaces=NS)
         runs_sub = root.xpath('//w:r[w:rPr/w:vertAlign[@w:val="subscript"]]', namespaces=NS)
-        assert len(runs_sup) == 116 and len(runs_sub) == 40
+        assert len(runs_sup) == sum(exp_sup.values()) and len(runs_sub) == sum(exp_sub.values()), (
+            fn, len(runs_sup), len(runs_sub))
         got_sup = collections.Counter("".join(r.xpath(".//w:t/text()", namespaces=NS)) for r in runs_sup)
         got_sub = collections.Counter("".join(r.xpath(".//w:t/text()", namespaces=NS)) for r in runs_sub)
         assert got_sup == exp_sup and got_sub == exp_sub
@@ -313,12 +391,13 @@ def main():
         assert x.count("<w:ins ") == 0 and x.count("<w:del ") == 0 and "commentReference" not in x
         media = [n for n in z.namelist() if n.startswith("word/media/")]
         assert len(media) == 6 and all(hashlib.md5(z.read(nn)).hexdigest() in fig_pngs for nn in media)
-    print("[6] both DOCX: sup 116 / sub 40, no tracked changes/comments, 6 figures embedded")
+    print("[6] both DOCX: sup %d / sub %d = markdown counts, no tracked changes/comments, 6 figures embedded"
+          % (sum(exp_sup.values()), sum(exp_sub.values())))
 
     # ---------- 7. PDFs ---------------------------------------------------
     import pymupdf
     d = pymupdf.open(os.path.join(V11, "M3A_manuscript_v11_mSystems_20261226.pdf"))
-    assert d.page_count == 37 and d.metadata.get("title") == TITLE
+    assert d.page_count == 38 and d.metadata.get("title") == TITLE
     tm = "".join(p.get_text() for p in d)
     nums = []
     for pg in d:
@@ -328,9 +407,9 @@ def main():
                     st = s["text"].strip()
                     if s["bbox"][0] < 62 and re.fullmatch(r"\d{1,4}", st):
                         nums.append(int(st))
-    assert nums == list(range(1, 1448)), ("line numbers", len(nums), nums[:3], nums[-3:])
+    assert nums == list(range(1, 1458)), ("line numbers", len(nums), nums[:3], nums[-3:])
     assert "Table S1" in tm and "Table S32" in tm
-    print("[7] main PDF: 37 pages, title OK, line numbers 1..1447 contiguous")
+    print("[7] main PDF: 38 pages, title OK, line numbers 1..1457 contiguous")
 
     dc = pymupdf.open(os.path.join(V11, "pdf", "M3A_Cover_Letter_v11_mSystems_20261226.pdf"))
     assert dc.page_count == 5 and dc.metadata.get("title") == "Cover Letter — " + TITLE
@@ -364,6 +443,10 @@ def main():
         assert nonws(tok) not in tn, tok
     assert nonws("C01 Species-level canonical") in tn and nonws("C33 v4 document build") in tn
     assert nonws("its linear-model estimate was not statistically significant (OR 11.4") in tn
+    # 2026-12-30: S23A CI columns printed; Fig. S5C relabelled; S10 header columns on one line
+    assert "Upper 95% bound of |δ|" in ds[6].get_text() and "1.96 SE" not in tn and "|δ|+1.96" not in tn
+    assert nonws("0.917") in tn and nonws("0.997") in tn and nonws("0.835") in tn and nonws("0.929") in tn
+    assert "qin callable median n" in ts.replace("\n", " ")
     assert nonws("the primary-flagged run per sample code") in tn
     # TOC page 1 first table entry = read-share fit, and S32 manifest present on p2 TOC
     assert "Table S1. Calibration and overdispersion" in ds[0].get_text()

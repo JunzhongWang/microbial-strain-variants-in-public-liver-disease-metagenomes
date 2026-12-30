@@ -1,0 +1,629 @@
+{
+ "Cover_Letter_v11_mSystems_20261226.md": {
+  "current_md5": "7f26dd0a64b063df83032cffce1ea2e6",
+  "n_changed_lines": 7,
+  "ops": [
+   [
+    9,
+    10,
+    [
+     "1. **Corrected depth-planning formula.** The previous text stated that making a species callable in 80% of samples requires *D* ≈ 2.3·*L*/*p*. Solving the Poisson model 1 − e<sup>−λ</sup>(1 + λ + λ<sup>2</sup>/2) = 0.80 gives λ ≈ 4.28, so the correct planning bound is D_eff ≈ 4.3·*L*/*p* — about 1.3 Gb at 1% abundance, 12.8 Gb at 0.1% and 128 Gb at 0.01% for *L* = 3 Mb. We now state explicitly that this is a lower bound on effective, host-filtered depth and that raw sequencing depth must be higher. The formula, numbers and figure annotations have been corrected everywhere (Abstract, Importance, Results, Discussion, Methods, Fig. 1D, Fig. S7 and Supplementary Note S1).\n"
+    ]
+   ],
+   [
+    11,
+    12,
+    [
+     "2. **An orthogonal abundance proxy replaces the circular Fig. 1D.** The abundance implied by the coverage model has been removed. Fig. 1D now plots observed callability against each species' mean share of GT-Pro-assigned reads, computed from raw read counts independently of the dosage matrix, for the 799 species with passing sites. Evaluating the Poisson prediction at each species' own per-sample read share, with no fitted parameter, gives Spearman ρ = 0.68 and a median observed/predicted ratio of 0.80 overall (0.96 across the 32 testable blocks). Testable blocks had a median read share of 0.22% versus 0.013% for other species (Table S2). We now also quantify the fit and where it fails: across the 799 species Pearson R<sup>2</sup> = 0.52, RMSE = 0.082 and OLS calibration slope 0.49; the model over-predicts at high abundance (median observed/predicted 0.33–0.50 across the upper five deciles) and under-predicts the low-abundance tail, where the 356 species with mean read share below 0.01% stay at a floor of 2/237 callable samples (median observed/predicted 35.5) with a 67-fold quasi-binomial dispersion index (Table S1). Across the upper five read-share deciles the observed fraction was 0.33–0.50 of the prediction; inverting the curve shows that the realized per-site coverage corresponds to 1.38–1.59× less effective depth than host-filtered bases imply (pooled median 1.45; the 32 testable blocks calibrated at 1.02). D_eff ≈ 4.3·L/p is therefore a lower bound, and designs targeting species above the median abundance should allow roughly 1.4–1.6× more effective depth. The Limitations note that the proxy derives from GT-Pro read counts and that no second profiler (such as MetaPhlAn 4 or Kraken 2) was run; they also record the residual model miscalibration (R<sup>2</sup> = 0.52; RMSE = 0.082; 67-fold dispersion in the low-abundance tail).\n"
+    ]
+   ],
+   [
+    13,
+    14,
+    [
+     "3. **Polarity-free analyses and a Monte Carlo check of δ80.** Because signed δ can cancel under strain replacement, all claims for δ and δ80 are now restricted to a coherent, sign-consistent shift, and we report the same-sign null expectation (32.5/73 species, 44.5%). Two polarity-invariant analyses were added: the cross-cohort correlation of site-level signed differences Δ_s on shared sites showed no concordance (median Spearman −0.08 for Qin–Loomba, −0.03 for Qin–EPoS and 0.00 for Loomba–EPoS; Table S18), and the unsigned δ_RMS remained below each species' own δ80 in every species (maximum ratio 0.98, 0.84 and 0.84; Table S10). A semi-synthetic Monte Carlo check (2,000 permutation draws per test, all 303 species–cohort tests) confirmed the null calibration (rejection at δ = 0 was 0.2%, 0.1% and <0.1% against nominal 0.16%, 0.07% and 0.025%) and showed the analytic δ80 to be mildly optimistic: the rejection rate at the analytic boundary was 0.67–0.68, and across species the Monte Carlo 80% boundary had median 1.03× the analytic value (IQR 1.02–1.07; maximum 1.26×, species 101294), with rejection below 0.55 in 50 of 303 species–cohort tests (16.5%; minimum 0.47). Against this conservative boundary, all 303 species–cohort tests lie within their bound (Table S15).\n"
+    ]
+   ],
+   [
+    15,
+    16,
+    [
+     "4. **More stable intervals and aligned sensitivity analyses.** The pair bootstrap was increased from 200 to 2,000 resamples. With the updated intervals, 95% bounds lie inside the species' own δ80 in 301 of 303 species–cohort tests (exceptions: Loomba 100133 and EPoS 100027, the latter by 0.0008; 40 of 42 nominal species), and in 303 of 303 using the Monte Carlo boundary. The three-cohort meta-analysis gives 4 nominal *P* < 0.05 (smallest 0.0050), none after BH, median *I*<sup>2</sup> = 0, 12 species with *I*<sup>2</sup> > 50%, and 30/73 with the same sign; for 102057 the pooled δ is −0.00013 (95% CI −0.0030 to 0.0027; *P* = 0.93). Empirical-Bayes shrinkage left no species with a credible interval excluding zero. To align Qin with Loomba and EPoS, we added a site-level LMM adjusting for mean coverage only: 42 sites at *P* < 10<sup>−3</sup>, 2,709 at *P* < 0.05 against 2,214.9 expected, λ = 1.20, no Bonferroni hit, and *P* values correlating closely with the main model (*r* = 0.86; Table S5).\n"
+    ]
+   ],
+   [
+    23,
+    24,
+    [
+     "8. **A direct test of the abundance-versus-disease claim.** The previous text stated without a test that callability tracks abundance rather than disease status. For each of 553 Qin species we now fitted a quasi-binomial model of the per-sample callable fraction on case status, log10 read share and log10 total GT-Pro-assigned reads (sample-level dispersion; Table S3). Dispersion was large (median φ 112, IQR 19–402). Abundance dominates: a tenfold read-share difference multiplies the odds of calling a site by a median 45-fold. At the same abundance, case status shifts them only slightly (median OR 0.96, IQR 0.78–1.17; meta-analysis 0.97, 95% CI 0.94–0.99; 53 of 553 species after BH, in both directions), slightly more in the 32 testable blocks (meta-analysis 0.89, 95% CI 0.86–0.93; spline 0.93, 0.91–0.96). Because Qin run accessions encode outcome (AUC 0.953), this small term cannot be cleanly separated from run-level technical structure; the Abstract, Importance and Introduction are now worded accordingly, and the analysis is reported in Results, Methods and Limitations. In the same pass we corrected three stale annotations in Fig. S7 (301/303 bounds, 2,000 resamples, seven Qin gates), fixed the 101378 LD span (27 bp), wrote the coverage-gate result into the 102057 paragraphs (with the note that the ≥5× gate leaves 8 pairs and δ80 ≈ 0.19), defined the 18,026/12,831 site denominators and the 308-run dosage matrix, and added Table S16 (titration detection counts at *P* < 0.05, 0.01 and 0.001). On the abundance scale the residual equals a 2–6% lower read share, slightly larger in the 32 testable block species (median OR 0.92; meta-analysis 0.89, 95% CI 0.86–0.93), and a count-level simulation imposing the gap on those species left the permutation null of T calibrated (median 95th-percentile ratio 0.999; type I error 0.049 at α = 0.05). Excluding the 29 species with |log OR| > 2 left the median OR at 0.967 and the meta-analytic OR at 0.972 (95% CI 0.948–0.997; 51 of 524 species after BH). The same model in EPoS (170 samples, 683 species) gave a similarly small negative case term: median OR 0.99 (IQR 0.84–1.17), 137 of 683 species nominal and 89 after BH, meta-analytic OR 0.973 (95% CI 0.950–0.996), spline OR 0.994 (0.979–1.010), 0.974 (0.952–0.997) after excluding 12 species with |log OR| > 2, and a nearly unchanged median OR of 0.993 (IQR 0.83–1.19) at slightly lower dispersion (median φ 102), with 99 of 682 species after BH on the 155 HiSeq 2500 samples (100 of 683 including one numerically degenerate fit; Table S4 now reports all-sample and HiSeq-2500 columns, OR per tenfold read share and the EPoS dispersion summary, median φ 110, IQR 19–376). Supplementary Note S1 was synchronized in the same pass (new section S1.5 on the coverage gates, read-share calibration and the case–callability test, and the 102057 paragraph now carries the ≥5× result).\n"
+    ]
+   ],
+   [
+    25,
+    26,
+    [
+     "9. **Second-round checks: LD structure, extreme odds ratios, tables and text hygiene.** We tested whether the strong shared-site Δ_s correlations, including the (−, −, +) sign pattern of species 102438, 103681 and 101378, reflect linkage disequilibrium. Thinning to one site per non-overlapping 5-kb or 10-kb window left median correlations near zero (−0.16, −0.05 and 0.00 at 5 kb; −0.10, 0.01 and 0.01 at 10 kb). The triad persisted for 102438 (5-kb ρ −0.39, −0.36 and 0.44) and 103681 (−0.26, −0.32 and 0.29; window-permutation q ≤ 0.011), so it reflects covariance across many windows rather than a single LD block; because Qin is opposite in sign to both non-Qin cohorts, it is cohort-specific structure and not a shared strain–disease axis. In 101378 (283–298 shared sites) only the Qin–Loomba correlation remained nominal at 5 kb (q = 0.027) and none at 10 kb (Table S19). We also re-exported Table S26 with its BH q columns (smallest q = 0.19 for Child–Pugh B/C − A and 0.81 for MELD) and stated that the analysis covers the 32 tested species (the 31 canonical species plus 102478); repaired the Fig. S4A label collision and duplicate baseline labels; corrected the Table S10 formatting, the Table S31 cross-references (now including Tables S19 and S30) and rounding in Tables S11C, S24, S27 and S29; and removed internal version labels and local paths from the manuscript text, figure legends and printed table cells (the command manifest is retained as executed, including its script paths and version labels, for reproducibility) and standardized spelling across the text, figures and tables. We also noted that the six quasi-complete-separation species with extreme case ORs (0, 237, 741, 9,709 or a spline OR of 1.07 × 10<sup>13</sup>) each carry <0.001% of the random-effects weight, so the exclusion sensitivity (29 species with |log OR| > 2) leaves the case summary unchanged (Table S3).\n"
+    ]
+   ],
+   [
+    31,
+    32,
+    [
+     "The revised Abstract is 248 words and the Importance is 146 words. All sequencing data are public; processed matrices, permutation outputs, revision analyses and scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v11.0.1) and archived at Zenodo (DOI 10.5281/zenodo.25568363); the revision analyses, extended tables and figure scripts accompany this submission. The manuscript is not published and is not under consideration elsewhere; all authors have approved the submission and declare no competing interests.\n"
+    ]
+   ]
+  ],
+  "snapshot_md5": "2cfb97f2c442c9ad6bf5184c3bb52dca"
+ },
+ "M3A_manuscript_v11_mSystems_20261226.md": {
+  "current_md5": "d3d68e3861f1d2a86e897d47b20739f1",
+  "n_changed_lines": 71,
+  "ops": [
+   [
+    20,
+    21,
+    [
+     "Strain-level variants are increasingly tested for association with liver disease in public gut metagenomes, yet shallow sequencing may not permit reliable calling. We assessed three public chronic liver disease cohorts—237 subjects in Qin, 86 in Loomba and 170 in EPoS—with per-site mixed models, an abundance-matched species statistic and a coverage-weighted allele-frequency difference δ. Callability was dominated by abundance: a tenfold read-share difference raised calling odds 45-fold in Qin and 34-fold in EPoS, whereas case–control status at the same abundance shifted them only slightly in Qin (553 species; median odds ratio 0.96; meta-analysis 0.97, 95% confidence interval 0.94–0.99) and EPoS (683 species; median 0.99; meta-analysis 0.973, 95% CI 0.950–0.996; spline 0.994), a residual inseparable from run-level structure in Qin. Most sites were callable in few subjects, and few species were testable. No site passed Bonferroni correction in any cohort, and the nominal species-level excess seen in Qin (8 of 31) did not replicate. One Qin species, Oscillibacter sp. (ID 102057), passed Bonferroni and false-discovery control but did not replicate in EPoS (*P* = 0.313) or meta-analysis (*P* = 0.93). Across 303 species–cohort tests (214 distinct species), the nominal 80%-power boundary δ80 for a coherent, sign-consistent shift (GT-Pro, 3× calls) ranged 0.032–0.416 (median 0.10); 95% bounds lay inside the boundary in 301 of 303, and no credible interval excluded zero after shrinkage. In the calibration species Parabacteroides distasonis (ID 102438), excluding δ = 0.05 would require 160–241 matched pairs, of which 26–95 exist. At 4.8–7.4 Gb, detectability limits strain-level inference.\n"
+    ]
+   ],
+   [
+    23,
+    24,
+    [
+     "Public stool metagenomes from patients with liver disease are usually sequenced at 4 to 8 Gb, well below the depth that strain-level association studies assume. We show that callability is governed mainly by species abundance: a tenfold read-share difference changes calling odds 45-fold in Qin and 34-fold in EPoS, whereas case–control status at the same abundance shifts them only slightly (median odds ratio 0.96 in Qin and 0.99 in EPoS; meta-analytic OR 0.97 and 0.973; spline OR 0.994 in EPoS), a residual inseparable from run-level structure in Qin. Most variant sites are callable in only a few samples, and many species cannot be tested even in a large cohort. Per-site mixed models and abundance-matched species tests find no reproducibly shared signal. A Poisson lower bound, D_eff ≈ 4.3·L/p, gives the depth for 80% callable samples under 3× GT-Pro calls. We also provide a short reporting checklist.\n"
+    ]
+   ],
+   [
+    35,
+    36,
+    [
+     "Here we assess this premise in three public chronic liver disease cohorts spanning three continents and three phenotypes: cirrhosis, fatty liver and biopsy-staged fibrosis. We quantify the callable fraction empirically and show that it tracks abundance, with disease status adding only a small further shift. We then ask whether variant–disease associations are recoverable, using per-site mixed models within species and a species-level allele-frequency differentiation statistic with label-permutation nulls and 1:1 abundance matching. In the Chinese cohort, 77 of 314 deposited runs are additional libraries from the same individuals. Because accessible metadata cannot exclude that such replicates share host biology, we analyze the primary-flagged run for each sample code (237 unique subjects) as the main dataset and report the run-level analysis as a sensitivity. Throughout, we treat detectability as the primary result. At these depths an association is often not under-powered but unmeasurable: for most species the test cannot be run, and nominal signals from one cohort do not replicate in another.\n"
+    ]
+   ],
+   [
+    51,
+    52,
+    [
+     "| Mean depth (Gb) | 4.78 | 7.21 | 7.4 |\n"
+    ]
+   ],
+   [
+    64,
+    67,
+    [
+     "| Species-level boundary δ80 (species 102438), matched (all-sample) | 0.072 (0.064) | 0.154 (0.128) | 0.072 (0.069) |\n",
+     "| Species with observed δ beyond own δ80 | 0/31 | 0/69 | 0/203 |\n",
+     "| Species with δ 95% CI inside own δ80 | 31/31 | 68/69 | 202/203 |\n"
+    ]
+   ],
+   [
+    68,
+    69,
+    [
+     "| Matched pairs needed to exclude δ = 0.05 (δ80 ≈ c/√P) | 175 | 197–241 | 160 |\n"
+    ]
+   ],
+   [
+    70,
+    71,
+    [
+     "Note: Three-cohort random-effects meta-analysis (δ pooled with pair-bootstrap SE, DerSimonian–Laird on the 31/69/203 canonical species): 73 species testable in ≥2 cohorts (57 in two, 16 in all three); 4 nominal *P* < 0.05, 0 after BH; median I<sup>2</sup> = 0; same direction in 30/73. Three-cohort titration (species 102438, matched design): 100% detection at *P* < 0.05 requires 4 (Qin), 40 (Loomba) and 8 (EPoS) injected sites. Sensitivity layers (within-pair sign-flip permutation, 5-kb and 1-kb thinning and site-wise coverage residualization) gave Spearman ρ 0.79–0.99 against baseline; the sensitivity row shows the 1-kb layer and the baseline column gives the main analysis. Equivalence and planning: upper 95% bounds of |δ| lay below the species' own δ80 in 301/303 species–cohort tests; dense subsampling (7–10 pair levels, 5 draws each) gave c = 0.66 (Qin) and 0.63 (EPoS) with R<sup>2</sup> 0.96 and 0.99, whereas the Loomba fit was unstable (c = 0.70, R<sup>2</sup> 0.09; 0.78 for pairs ≥20), so the pairs required to exclude δ = 0.05 are 175, 197–241 and 160, against 95, 26 and 77 available in species 102438. The Qin column is the 237-unique-subject analysis; run-level (314/308 runs) results serve as a sensitivity analysis. Abbreviations: BH-FDR, Benjamini–Hochberg false-discovery rate; CI, confidence interval; F, fibrosis stage; FL, fatty liver; LC, liver cirrhosis; LMM, linear mixed model; QC, quality control; SE, standard error.\n"
+    ]
+   ],
+   [
+    76,
+    77,
+    [
+     "For a species with effective host-filtered depth D_eff, genome length L ≈ 3 Mb and abundance p, Poisson per-site coverage has mean λ = D_eff·p/L and probability of ≥3× coverage 1 − e<sup>−λ</sup>(1 + λ + λ<sup>2</sup>/2). Under this model Qin (D_eff = 4.78 Gb, L ≈ 3 Mb, p = 0.1%) gives λ ≈ 1.59 and P ≈ 22% (51 of 237). Setting P = 0.80 gives λ ≈ 4.28, hence a planning bound D_eff ≈ 4.3·L/p: about 1.3 Gb for a species at 1% abundance, 12.8 Gb at 0.1% and 128 Gb at 0.01% (L = 3 Mb). Because host reads, quality filtering and unaligned reads reduce effective depth, raw sequencing depth must be higher. The model was tested against an abundance proxy computed without the dosage matrix: each species' share of GT-Pro-assigned reads (mean over the 237 primary runs), which is orthogonal to the per-site coverage and genotype tables. Predicted and observed callable fractions were strongly rank-correlated across the 799 species with passing sites (Spearman ρ = 0.68; Fig. 1D): evaluating the Poisson prediction at each species' own per-sample read share (λ_is = D_eff·p_is/L, no free parameter) gave a median observed/predicted ratio of 0.80 across species and 0.96 for the 32 breadth-selected testable blocks. Across the 799 species the fit explained about half the variance (Pearson R<sup>2</sup> = 0.52; RMSE = 0.082, fraction scale; OLS calibration slope 0.49, intercept 0.005), over-predicting callability at high abundance (median observed/predicted 0.33–0.50 across the upper five read-share deciles) and under-predicting the low-abundance tail, where the prediction approaches zero while the observed fraction stays at a floor of 2/237 samples (median 0.0084): among the 356 species with mean read share below 0.01%, the median prediction was 2.5 × 10<sup>−4</sup> (median ratio 35.5) and the quasi-binomial dispersion index was 67-fold (Table S1). This tail overdispersion partly reflects conditioning on a species contributing at least one QC-passing site, and we read it as a limit of the fixed-λ Poisson model rather than as biological variance. Inverting the same curve indicates that the realized per-site coverage is equivalent to 1.38–1.59× less effective depth than host-filtered bases imply (pooled median 1.45; the 32 testable blocks were calibrated at 1.02). The relation D_eff ≈ 4.3·L/p is therefore a lower bound on the effective depth needed, and designs targeting species above the median abundance should allow roughly 1.4–1.6× more, whatever mixture of k-mer uniqueness, residual host reads and coverage unevenness produces the shortfall. The read-share proxy also separated testable from untestable species (median 0.22% versus 0.013% of assigned reads; Table S2). Many species commonly invoked in dysbiosis mechanisms therefore sit below the depth these cohorts provide.\n"
+    ]
+   ],
+   [
+    78,
+    79,
+    [
+     "**Case–control status adds little callability beyond abundance.** We then asked directly whether disease status changes the probability that a site is called at comparable abundance. For each of the 553 Qin species with ≥50 eligible sites and reads in ≥30 subjects, the per-sample callable fraction (sites called over eligible sites) was fitted as a quasi-binomial with case status, log<sub>10</sub> read share and log<sub>10</sub> total GT-Pro-assigned reads as covariates and dispersion estimated at the sample level (Materials and Methods). Abundance dominated: a tenfold change in read share multiplied the odds that a site was called by a median 45-fold (IQR 20–82). Conditional on it, case status shifted the odds by a median OR of 0.96 (IQR 0.78–1.17); 97 of 553 species were nominal at *P* < 0.05 and 53 after BH correction, with effects in both directions, and inverse-variance meta-analysis gave OR 0.97 (95% CI 0.94–0.99); a cubic-spline model for read share gave a median OR of 0.95 (IQR 0.73–1.10). In the 32 testable block species the residual was slightly larger (median OR 0.92; meta-analysis 0.89, 95% CI 0.86–0.93; spline 0.93, 0.91–0.96). Because Qin sample identifiers and run accessions encode outcome almost perfectly and no library metadata exist, this case term cannot be cleanly separated from run-level technical structure (run accession alone classifies outcome with an area under the receiver operating characteristic curve (AUC) of 0.953, so no covariate adjustment is identifiable); it is equivalent to a 2–6% lower read share (see below) and does not change the abundance floor (Table S3). Dispersion was large (median φ 112, IQR 19–402), and excluding the 29 species with |log OR| > 2 left the estimates essentially unchanged (median OR 0.967; meta-analysis 0.972, 95% CI 0.948–0.997; 51 of 524 species after BH). The 29 excluded species included six with quasi-complete separation (case OR 9,709 for 101334, 741 for 101987 and 237 for 104194; numerically 0 for 100441, 103958 and 104507, with a spline OR of 1.07 × 10<sup>13</sup> for 100441), each carrying <0.001% of the random-effects weight; retaining or excluding them therefore leaves the case summary unchanged.\n"
+    ]
+   ],
+   [
+    80,
+    81,
+    [
+     "In EPoS the same model (170 samples; 683 species with ≥50 eligible sites and ≥30 samples with reads) gave a median case OR of 0.99 (IQR 0.84–1.17); 137 of 683 species were nominal and 89 after BH, and inverse-variance meta-analysis gave OR 0.973 (95% CI 0.950–0.996; I<sup>2</sup> = 76%); a cubic spline for read share gave a median OR of 0.98 (IQR 0.87–1.14) and meta-analytic OR 0.994 (95% CI 0.979–1.010). A tenfold read-share difference multiplied calling odds by a median 34-fold (IQR 17–69; Table S4). Excluding 12 species with |log OR| > 2 left the meta-analytic OR at 0.974 (0.952–0.997). Dispersion was comparable to Qin (median φ 110, IQR 19–376); seven species had φ > 10<sup>4</sup>, and excluding them left the meta-analytic OR at 0.973 (95% CI 0.950–0.996). Among the seven φ > 10<sup>4</sup> species, 103990 had the only large spline odds ratio (OR 6.9, *P* = 9.7 × 10<sup>−53</sup>); the other six had *P* ≥ 0.009 (smallest for 103813: spline OR 0.52, q = 0.050). This exploratory single-species effect was robust to depth (excluding the top depth decile: OR 7.2, *P* = 2.1 × 10<sup>−46</sup>) but driven by three read-share outliers (1.1–1.5% vs ≤0.061% for all others; two cases, one control; excluding them: linear φ 2.6, spline OR 0.79, *P* = 0.15), and its linear-model estimate was not statistically significant (OR 11.4, *P* = 0.70, q = 0.999). Restricting to the 155 HiSeq 2500 samples (all 15 excluded NovaSeq 6000 samples were controls) gave a nearly unchanged median OR of 0.993 (IQR 0.83–1.19; all-sample 0.992) at slightly lower dispersion (median φ 102); against the all-sample BH set, 25 species gained and 14 lost BH significance, or 24 gained and 14 lost after excluding one numerically degenerate fit (100162: OR 9.4 × 10<sup>−14</sup>, φ 6.1 × 10<sup>8</sup>, *P* and q numerically zero), giving 99 of 682 species after BH (100 of 683 if the degenerate fit is counted). The BH change therefore reflects precision reweighting rather than a larger case effect (Table S4).\n"
+    ]
+   ],
+   [
+    82,
+    83,
+    [
+     "On the abundance scale the residual equals a 2.2% lower read share across 553 species and 6.1% in the 32 block species, against a tenfold range. A count-level simulation that imposed this gap on the block species (1,000 replicates per species, conditioned on the total called samples per site as the permutation null is) left the null distribution of T unchanged (median 95th-percentile ratio 0.999 at OR 0.92; empirical type I error 0.049 at α = 0.05 and 0.011 at α = 0.01), so the residual neither inflates nor deflates the test. Abundance thus sets both what can be genotyped and how precisely it can be tested; against that background we asked whether any individual site carries a disease association within the resulting callable set.\n"
+    ]
+   ],
+   [
+    84,
+    85,
+    [
+     "![**Figure 1.** Abundance governs strain-level callability. (A) Subjects genotyped per cohort, stacked by group (123/114 Qin unique subjects; 50/36 Loomba; 84/86 EPoS), with mean depth annotated (4.78 / 7.21 / 7.4 Gb). (B) Species attrition in Qin: 881 catalog species → 862 detected → 682 carried (≥3×) in ≥40 subjects → 305 breadth-balanced (≥20 carriers per group) → 32 blocks with ≥50 passing sites; the matched species-level design retained 31 (Qin), 69 (Loomba) and 203 (EPoS) species. (C) Distribution of the number of subjects in which a qualifying variant site was callable (≥3× coverage) in Qin (6.42 million sites; log scale; median 7 of 237, IQR 4–15, 95th percentile 44; vertical lines: median 7 and 24 = 10% of subjects). (D) Observed callable fraction (median over sites of the fraction of samples with ≥3× coverage) against the species' mean share of GT-Pro-assigned reads (%, log scale), an abundance proxy computed from raw read counts independently of the dosage matrix, for the 799 species with passing sites; grey, other species; orange, the 32 testable blocks; dashed line with circles, Poisson prediction (probability of ≥3× coverage averaged over each species' own per-sample read shares, λ_is = D_eff·p_is/L, no fitted parameters; Spearman ρ = 0.68 against observed; median observed/predicted ratio 0.80 overall and 0.96 for the blocks; Pearson R<sup>2</sup> = 0.52, RMSE = 0.082 across the 799 species). Dotted line: 80% callable threshold.](docs/revision_v6/figures/fig1_callability.png)\n"
+    ]
+   ],
+   [
+    88,
+    89,
+    [
+     "Within the breadth-stratified species blocks that survived these gates, we fitted per-site linear mixed models (LMMs) using GEMMA (18), with block-level kinship and species coverage as covariates (plus age, sex and body mass index [BMI] in Qin). After breadth-stratified sample selection (Materials and Methods), 32 blocks containing 44,298 sites entered testing in Qin. No site passed Bonferroni correction (threshold 1.13 × 10<sup>−6</sup>; minimum *P* = 1.62 × 10<sup>−4</sup> at 100078|691942|A>T). The statistic was well calibrated: 40 sites had *P* < 10<sup>−3</sup> against 44.3 expected, 2,459 sites had *P* < 0.05 against 2,214.9 expected, and genomic inflation was λ = 1.15; the smallest Benjamini–Hochberg (19) false-discovery rate (BH-FDR) q was 0.88 (Table S5). Restricting the Qin model to mean species coverage as the only covariate (removing age, sex and BMI) gave the same picture: 44,298 sites in 32 blocks, minimum *P* = 6.09 × 10<sup>−5</sup> (101337|472306|T>C), 42 sites at *P* < 10<sup>−3</sup> and 2,709 at *P* < 0.05, λ = 1.20, and no Bonferroni hit; site-level *P* values correlated closely with the main model (r = 0.86 on −log<sub>10</sub> *P*; 16 sites at *P* < 10<sup>−3</sup> in common; Table S5).\n"
+    ]
+   ],
+   [
+    90,
+    91,
+    [
+     "Loomba yielded 3 blocks and 8,482 sites under the same breadth-stratified design (of 522 species carried in ≥40 subjects, 33 retained ≥20 carriers per group after the median-breadth split and 3 passed the within-set site filter), again with no hit (minimum *P* = 1.26 × 10<sup>−3</sup> at 100033|3044874|T>C against a threshold of 5.90 × 10<sup>−6</sup>), λ = 0.82 and 231 sites at *P* < 0.05 against 424.1 expected (Table S5; Fig. S1; Table S6). The initial 15-block Loomba run (133,740 sites), which used the mean-coverage carrier gate because the breadth-stratified rule retains too few blocks in this 86-subject cohort (Materials and Methods), also had no hit (minimum *P* = 2.08 × 10<sup>−6</sup> against 3.74 × 10<sup>−7</sup>), but its site-level *P*-value distribution was unusual: 4,002 sites at *P* < 0.05 against 6,687 expected, yet median-based λ = 1.25. Mean-imputation attenuation cannot by itself produce a high median together with a depleted tail, and block-level diagnostics showed that it does not explain the shape (Fig. S2; Tables S7–S9). Median-based λ ranged 0.51–1.65 across blocks (trimmed λ, after removing sites with *P* > 0.5, 0.59–1.42); 13 of 15 blocks had fewer *P* < 0.05 sites than expected, whereas two exceeded expectation (103681, 629 versus 306; 101374, 66 versus 48.5). Per-block call rate (mean 0.66–0.94) and the imputed-genotype fraction were uncorrelated with λ and with the *P* < 0.05 deficit (|Spearman ρ| ≤ 0.21). Removing kinship (linear model) left the pattern unchanged (633, 1,235 and 735 sites at *P* < 0.05 in blocks 103681, 102506 and 102321), as did a per-SNP complete-case Wald test deleting samples with a missing genotype (526, 1,332 and 733 sites). Label permutation of the same LMM pipeline reproduced the apparent paradox under the null: in block 103681 (1,000 permutations) the null median λ was 1.08 and the median count of *P* < 0.05 sites was 199 (95% range 33–626) rather than the nominal 306, and the two largest blocks behaved similarly (200 permutations each; null medians 2,194 and 673 against nominal 2,837 and 1,183). The observed count of 629 lay at the edge of this null (empirical *P* = 0.025) and its trimmed λ exceeded the null (1.42 versus median 0.99; empirical *P* = 0.007), but the smallest site-level *P* (0.00197) was typical of permutations (empirical *P* = 0.66), so no individual variant stood out. These empirical *P* values are unadjusted for the 15 blocks screened (Bonferroni threshold 0.05/15 = 0.0033) and for the three statistics reported per block, so the 103681 excess (empirical *P* = 0.007 for trimmed λ; 0.11 after a 15-block Bonferroni correction) is weak evidence of polygenic or population structure rather than a locus-specific signal. The distribution therefore reflects block heterogeneity and the null behavior of the small-sample binary-outcome Wald test rather than single-locus signal.\n"
+    ]
+   ],
+   [
+    92,
+    93,
+    [
+     "EPoS had 50 blocks and 167,501 sites, with a minimum *P* of 2.27 × 10<sup>−6</sup> (103694|1972446|T>C) against a Bonferroni threshold of 2.99 × 10<sup>−7</sup>, λ = 0.99, no BH hit (minimum q = 0.38) and 9,582 sites at *P* < 0.05 against 8,375 expected. Across the three cohorts, 220,281 sites entered site-level testing and none was significant (Fig. S1). No single site therefore reached multiplicity-level association in any cohort; because sparse calls spread information thinly across sites, we next asked whether aggregating sites within a species recovers a signal that per-site models dilute.\n"
+    ]
+   ],
+   [
+    98,
+    99,
+    [
+     "In Qin, 8 of 31 species showed *P* < 0.05 (expected 1.55; 5.2-fold; binomial *P* = 1.1 × 10<sup>−4</sup>; Fig. 2A), and one passed Bonferroni correction (0.05/31 = 1.61 × 10<sup>−3</sup>) and BH-FDR: species 102057 (*Oscillibacter* sp., GCA_001916835.1), *P* = 0.0008, q = 0.025 (Fig. 2B). It was tested on 75 matched pairs, with 4,000 of 18,026 eligible sites (sites called in ≥5 carriers per group among the 75 pairs) drawn, and had a signed δ of −0.00143 (standard error [SE] 0.00195). The remaining seven species were nominal only, with *P* between 0.011 and 0.044 (Table S10, Fig. 2). BH-FDR retained only 102057 (q = 0.025; next smallest 0.11). Permutation *P* showed no trend against species coverage (Spearman ρ = 0.08, *P* = 0.65; Fig. 2C).\n"
+    ]
+   ],
+   [
+    100,
+    101,
+    [
+     "Loomba yielded 69 testable species (20–36 matched pairs), with 6 of 69 nominal (expected 3.5; binomial *P* = 0.13), a minimum *P* of 0.0032 (103937) against a Bonferroni threshold of 7.2 × 10<sup>−4</sup> and a minimum q of 0.22. None of the eight Qin nominal species replicated: four were testable and had *P* = 0.51–0.83, and four were not testable. Top-ten species sets did not overlap (Fig. 3).\n"
+    ]
+   ],
+   [
+    102,
+    103,
+    [
+     "EPoS yielded 203 testable species (23–79 pairs) and 28 of 203 nominal against 10.2 expected (binomial *P* = 1.3 × 10<sup>−6</sup>), with a minimum *P* of 0.0008 (102993) against 2.5 × 10<sup>−4</sup> and a minimum q of 0.086. Of the eight Qin species, seven were testable in EPoS and none passed the per-species Bonferroni threshold; 102057 had *P* = 0.313, and only 101378 was nominally significant in both cohorts (*P* = 0.049; Table S10). The remaining one (102580) was not testable. Across shared species the permutation *P* values showed no detectable rank concordance (Qin–EPoS ρ = 0.26, n = 29, Fig. 3A; Qin–Loomba ρ = −0.30, n = 16, Fig. 3B; Loomba–EPoS ρ = −0.22, n = 60), and top-ten sets overlapped by zero in all three pairwise comparisons (Table S11).\n"
+    ]
+   ],
+   [
+    106,
+    107,
+    [
+     "![**Figure 2.** Species-level differentiation in Qin (31 species; 20,000 label permutations on 1:1 abundance-matched carriers). (A) −log<sub>10</sub> permutation *P*, ranked; dashed line: Bonferroni threshold (0.05/31 = 1.61 × 10<sup>−3</sup>); dotted line: 0.05; four highest-ranked species labeled. (B) T_obs against the Bonferroni null threshold of T (q_bon); dashed line, T_obs = q_bon; points above the diagonal exceed the null boundary (species 102057); inset, enlargement near the origin (species 102057: T_obs = 0.00774, q_bon = 0.00731). (C) −log<sub>10</sub> permutation *P* against the species' median mean coverage (Spearman ρ = 0.08, *P* = 0.65): significance shows no trend with coverage.](docs/revision_v6/figures/fig2_qin_species.png)\n"
+    ]
+   ],
+   [
+    112,
+    113,
+    [
+     "Four controls probed detectability and technical artifacts behind the Qin enrichment. An artificial signal (10% of the sites of species 102438 set to alternate homozygous in cases; 400 of 4,000) moved T from 0.0024 to 0.075 at the permutation floor (*P* = 5 × 10<sup>−5</sup>; Fig. 4A), and the all-sample titration recovered 8 altered sites out of 4,000 (δf = 0.062) in 20/20 draws at *P* < 0.05 and 40 sites (δf = 0.098) in 20/20 at *P* < 0.001 (Fig. 5A). Permuting labels within sex × age × BMI strata left the ranking unchanged (Spearman ρ = 0.99): nominal species stayed at 8 of 31 and 102057 kept its Bonferroni status (Fig. 4B). The signed coverage-weighted allele-frequency offset was ≈0 for the nominal species (median fraction of negative-direction sites 0.51 across species), and an abundance-level positive control showed that the cohort carries a conventional disease signal (next).\n"
+    ]
+   ],
+   [
+    118,
+    119,
+    [
+     "In EPoS, the 15 NovaSeq 6000 samples are all controls. Restricting to HiSeq 2500 gave 18 of 182 species nominal (9.9%, excess +4.9 percentage points above the 5% expectation; two-sided binomial *P* = 0.0057), down from 28 of 203 (13.8%, +8.8 points) unrestricted; requiring matched pairs within run-accession blocks gave 12 of 135 (8.9%, +3.9 points; two-sided binomial *P* = 0.047; Fig. 5B). T was preserved (ρ = 0.955 and 0.851) and showed no relation to the fraction of discordant pairs (ρ = 0.033 and 0.162), but the excess above expectation was more than halved once same-block pairs were required, so residual run-block structure accounts for a substantial share of, but does not eliminate, the EPoS excess (Table S13).\n"
+    ]
+   ],
+   [
+    120,
+    121,
+    [
+     "**Run-level versus unique-subject sensitivity.** Repeated libraries from the same subject inflate apparent sample size and can create pseudo-replication. Restricting the original 27-block probe to the 237 primary runs changed permutation *P* values modestly for most species. It removed all Bonferroni-level hits. Six species were nominal (*P* = 0.014–0.045), and the smallest BH q was 0.13 (Table S14). The fully re-parameterized analysis reported here (32 blocks, 31 canonical species including 102057; sites and minor-allele frequency [MAF] recomputed on the 237 subjects) supersedes that probe and is the source of every Qin number in the main text and figures. With the nominal excess intact under these controls, we asked how large a strain-level shift these cohorts could detect at all, and whether any observed shift approached that limit.\n"
+    ]
+   ],
+   [
+    124,
+    125,
+    [
+     "![**Figure 5.** Detectability boundary and batch diagnostics (supplementary analyses). (A) Positive-control titration in species 102438 (4,000 sites, 237 subjects; all-sample design; 20,000 permutations; 20 site draws per level): detection rate at *P* < 0.05 and *P* < 0.001 against the injected allele-frequency difference δf = √T (log scale; numbers above points = injected sites). Dashed vertical line: 95th percentile of the uninjected permutation null (δf = 0.054); shaded band: observed √T of the eight Qin nominal species. (B) EPoS nominal hits in the unrestricted analysis (28/203), restricted to Illumina HiSeq 2500 (18/182) and restricted to within-run-accession-block pairs (12/135), against the 5% expectation (grey bars).](docs/revision_v6/figures/fig5_extra.png)\n"
+    ]
+   ],
+   [
+    128,
+    129,
+    [
+     "For every species tested we defined the signed, coverage-weighted allele-frequency difference δ = Σw(p_case − p_ctrl)/Σw and its uncertainty by pair bootstrap (2,000 resamples). The permutation null of T was inverted into a detection boundary. The boundary δ80 = √(q<sub>1−α</sub>(T) − q<sub>20</sub>(T)) is the coherent shift of δ across sites that would be detected in 80% of experiments at the Bonferroni α. δ50 and δ95 were defined against q50 and q05. A semi-synthetic Monte Carlo check validated the null calibration and quantified the approximation: with 2,000 permutation draws per species and a coherent shift added to every site's case–control difference (T_alt = T + 2δM + δ<sup>2</sup>, where M is the weighted signed mean difference), the rejection rate at δ = 0 was 0.2% (Qin), 0.1% (Loomba) and <0.1% (EPoS) against nominal 0.16%, 0.07% and 0.025%; at the analytic δ80 it was 0.67, 0.68 and 0.67 rather than 0.80, and the Monte Carlo 80% boundary was 1.04×, 1.03× and 1.03× the analytic value (Table S15). Across the 303 species–cohort tests (31 Qin, 69 Loomba, 203 EPoS; 214 distinct species) the Monte Carlo boundary had median 1.032× the analytic value (IQR 1.016–1.067), reaching 1.26× (species 101294), and at the analytic δ80 the rejection rate fell below 0.55 in 50 of 303 tests (16.5%; minimum 0.47). The analytic δ80 is therefore optimistic by a median 3%, and the exclusions below are conservative. In species 102438, δ80 was 0.0725 for Qin (matched pairs; δ50–δ95 0.0698–0.0741), 0.154 for Loomba (0.148–0.157) and 0.0725 for EPoS (0.070–0.074); using all samples gave 0.0644, 0.1277 and 0.0686 (Fig. 6A). Across the 303 species–cohort tests, δ80 ranged 0.032–0.416 (median 0.10), and no species approached its own boundary (median |δ|/δ80 0.08, 0.05 and 0.04; maximum 0.38, 0.59 and 0.47; median |δ| 0.0051, 0.0059 and 0.0048; Table S10). In the lowest minor-allele-frequency bin (0.05–0.15), δ80 was 0.052, 0.105 and 0.053, against 0.092/0.192/0.092 in the mid and 0.094/0.192/0.076 in the high bin (Fig. 6B). The exclusion bound is therefore species-specific: for 102438 it rules out a coherent, sign-consistent shift above 7% (Qin, EPoS) or 15% (Loomba) at 80% power, and wider boundaries exclude larger shifts only.\n"
+    ]
+   ],
+   [
+    132,
+    133,
+    [
+     "A three-cohort random-effects meta-analysis (DerSimonian–Laird on δ with pair-bootstrap SE) (22, 23) covered 73 species testable in ≥2 cohorts (57 in two, 16 in all three). It gave 4 nominal *P* < 0.05 (smallest 0.0050, species 100076) but none after Benjamini–Hochberg (Table S17). 30 of 73 species (41%) carried the same sign—close to the null expectation of 32.5 of 73 (44.5%; 57 species in two cohorts × 0.5 plus 16 in three × 0.25). The median I<sup>2</sup> was 0, and 12 species had I<sup>2</sup> > 50%. The only Bonferroni-level Qin species, 102057, was testable in two cohorts (Qin, EPoS) and gave a pooled δ of −0.00013 (95% confidence interval [CI] −0.0030 to 0.0027; *P* = 0.93; I<sup>2</sup> = 0). Among the remaining Qin nominal species, 102545 gave the smallest pooled *P* (0.027) and 100271 the largest (0.65); 102580 was testable only in Qin (Fig. 6D). None survived multiplicity correction.\n"
+    ]
+   ],
+   [
+    134,
+    135,
+    [
+     "**Unsigned differentiation and site-level concordance.** Because the signed δ averages site-level differences, shifts in opposite directions cancel. We therefore examined two complementary quantities. The unsigned root-mean-square differentiation δ_RMS = √(max(T_obs − mean(T_null), 0)) was positive in 20/31 Qin species (median 0.022, maximum 0.062 for 102057), 27/69 Loomba (median 0, maximum 0.149 for 100133) and 131/203 EPoS (median 0.022, maximum 0.185 for 104533); in every species it stayed below its own δ80 (largest δ_RMS/δ80 0.98, 0.84 and 0.84; Table S10), so even sign-inconsistent differentiation did not reach the coherent-shift boundary. At site level, the signed difference Δ_s = p_case − p_ctrl on sites eligible in both cohorts showed no cross-cohort concordance: the median Spearman correlation across species was −0.08 (Qin–Loomba), −0.03 (Qin–EPoS) and 0.00 (Loomba–EPoS) for the 18, 29 and 61 species with ≥30 shared eligible sites (Table S18); restricting to sites shared by all three cohorts gave −0.11, −0.02 and −0.02 (18 species). Because neighbouring sites can be correlated, we repeated the comparison after thinning to one site per non-overlapping 5-kb or 10-kb window, which reduced the median site count per species to 116.5–175 and 87.5–132, respectively. Median correlations remained close to zero (−0.16, −0.05 and 0.00 at 5 kb; −0.10, 0.01 and 0.01 at 10 kb). The (−, −, +) sign triad of species 102438 (naive ρ −0.42, −0.39, 0.40) and 103681 (−0.26, −0.35, 0.26) persisted after thinning (102438: 5-kb ρ −0.39, −0.36, 0.44; 103681: −0.26, −0.32, 0.29; window-permutation q ≤ 0.011 at both windows), so it arises from covariance across many windows rather than one linked block. Because Qin carries the opposite sign to both non-Qin cohorts, the triad cannot be a shared strain–disease axis; it is consistent with cohort-specific population or technical structure, as the near-zero signed meta-analysis also indicates. In 101378, by contrast, the smaller shared set (283–298 sites; 35–37 windows at 10 kb) left only the Qin–Loomba correlation nominal at 5 kb (ρ −0.36, q = 0.027) and none after 10-kb thinning (q ≥ 0.12), consistent with linkage disequilibrium (LD) or small-sample structure (Table S19).\n"
+    ]
+   ],
+   [
+    136,
+    137,
+    [
+     "![**Figure 6.** Effect sizes and detectability in the three cohorts. (A) Boundary δ80 (80% power at the cohort's Bonferroni α) for species 102438 in Qin (blue), Loomba (red) and EPoS (green) (bar color = cohort, labeled on the x axis); for each cohort, left bar: matched-pair design (solid, dark); right bar: all-sample design (hatched, light); whiskers span δ50–δ95 (50%–95% power at the same α), numbers above bars are δ80. (B) δ80 of species 102438 by minor-allele-frequency stratum (0.05–0.15, 0.15–0.30, 0.30–0.50) in the matched design; site counts (Qin/Loomba/EPoS) are given under each stratum. (C) Titration of species 102438 in the three cohorts, shown as three vertically stacked line plots on shared axes (matched design): x, sites injected with a coherent shift (of 4,000; 11 levels on a log2 axis, 20 draws per level); y, draws detected at *P* < 0.01 (%). Dotted vertical lines mark the first level reaching 100% detection: 20 sites in Qin and EPoS and 80 sites in Loomba; Qin at 8 sites is 1/20 (arrow). At *P* < 0.01 the all-sample design gave the same counts except Qin at 8 sites (0/20 versus 1/20). (D) DerSimonian–Laird random-effects meta-analysis of signed δ for the 16 species testable in all three cohorts (points, pooled δ; bars, 95% CI); red, the four Qin nominal species (100271, 103694, 102545 and 101378); blue, the other 12 species. Values for the two Qin nominal species with a pooled *P* < 0.10 are printed in the panel: 102545, δ = −0.0067 (95% CI −0.0126 to −0.0008), *P* = 0.027; 101378, δ = −0.0063 (−0.0134 to 0.0009), *P* = 0.085. Across all 73 species testable in ≥2 cohorts: 4 nominal *P* < 0.05, 0 after BH, median I<sup>2</sup> = 0, same sign in 30/73.](docs/revision_v6/figures/fig6_v15.png)\n"
+    ]
+   ],
+   [
+    144,
+    145,
+    [
+     "**Coverage-threshold sensitivity.** Because a 3× call with a 0.2 alternate-dosage threshold can turn one error read in three into an apparent heterozygote, we repeated the species-level test with stricter coverage gates, restricting the baseline matched pairs to pairs in which both members had species mean coverage ≥5× or ≥10× (Table S21). At ≥5×, 31 species remained testable and 5 were nominal; at ≥10×, 26 were testable and 3 nominal (smallest *P* = 0.0034, 100041). No species reached Bonferroni significance at either gate, and species 102057 was no longer significant at ≥5× (8 pairs, *P* = 0.051) and was untestable at ≥10× (1 pair). A variant that re-matched pairs within the high-coverage pool left 22 (≥5×) and 4 (≥10×) species testable, with 4 and 1 nominal and no Bonferroni hit. As a single-species error-rate proxy, the fraction of intermediate-dosage calls (0.2 < dosage < 0.8) in species 102438 fell from 10.8% at species mean coverage <5× to 1.3% at ≥10×, whereas in 102057 it stayed at 16–18% (only five samples ≥10×; Table S22). The candidate signal therefore does not survive a stricter coverage gate, so the permissive 3× call sets only an upper bound on genotyping quality (a floor on genotyping error). At 8 pairs, however, the ≥5× design has little power: with δ80 ∝ 1/√P, the boundary for 102057 rises from 0.063 at 75 pairs to about 0.19, so the stricter gate fails to confirm the locus rather than refuting it.\n"
+    ]
+   ],
+   [
+    148,
+    149,
+    [
+     "**Matching scheme sensitivity.** Because 1:1 matching discards controls, the species analysis was repeated under other matching schemes (Table S24). Each case was matched to its two or three nearest unused controls in the same 0.25-SD caliper. The 1:1 caliper was narrowed to 0.10 SD or widened to 0.50 SD. The nominal excess persisted in Qin and EPoS, not in Loomba. Qin had 4–10 nominal species of 17–29 (binomial *P* ≤ 0.009), EPoS 21–33 of 139–203 (*P* ≤ 2.3 × 10<sup>−4</sup>) and Loomba 3–6 of 63–69 (*P* ≥ 0.13). In Loomba, the 1:2 and 1:3 schemes left no testable species. Nominal membership, however, changed with the scheme (Spearman ρ against baseline 0.04–0.88). In Qin, 102057 stayed nominal under 1:2 matching (*P* = 0.0028) and both 1:1 calipers (0.0020, 0.0093), was untestable under 1:3 matching, and was Bonferroni-significant only in the baseline scheme. Single-species thresholds are therefore not stable across matching choices; what persists is the cohort-level excess.\n"
+    ]
+   ],
+   [
+    156,
+    157,
+    [
+     "**Equivalence bounds.** Comparing each species' pair-bootstrap 95% CI of δ with its own δ80, the upper 95% bound of |δ| lay below δ80 in 301 of 303 species–cohort tests (31/31 Qin, 68/69 Loomba, 202/203 EPoS; median upper bound 0.0179, 0.0305 and 0.0301 against median δ80 of 0.064, 0.110 and 0.105; Fig. S5C). The exceptions were Loomba 100133 (δ = 0.150, CI 0.033–0.266, δ80 = 0.252, *P* = 0.020) and EPoS 100027 (δ = 0.110, CI −0.020 to 0.240, δ80 = 0.240, *P* = 0.034), the latter exceeding its bound by 0.0008; among the 42 nominal species across cohorts, 40 had bounds below the boundary. Using the Monte Carlo boundary of Table S15, the upper bound lay inside δ80 in all 303 tests. At the cohort's α this converts absence of association into an exclusion: a coherent, sign-consistent shift larger than δ80 is incompatible with these data in 301 of 303 tests.\n"
+    ]
+   ],
+   [
+    158,
+    159,
+    [
+     "**Planning curve.** Subsampling the matched pairs of species 102438 gave δ80 rising from 0.074 at 95 pairs to 0.190 at 10 pairs in Qin, and from 0.074 at 77 pairs to 0.204 at 9 pairs in EPoS, fitted by δ80 ≈ c/√P (c = 0.66 and 0.63; R<sup>2</sup> 0.96 and 0.99; Fig. S5D); Loomba, with 26 pairs, was noisy (R<sup>2</sup> 0.09). Inverting the relation gives 175, 197–241 and 160 pairs to exclude δ = 0.05 (Qin, Loomba, EPoS; Table 1), larger numbers for smaller shifts (Supplementary Note S1), against 95, 26 and 77 pairs available in 102438.\n"
+    ]
+   ],
+   [
+    162,
+    163,
+    [
+     "**Taxonomy and top-site structure.** The 73 species testable in ≥2 cohorts were dominated by Firmicutes_A (49) and Bacteroidota (16), with 19 of 73 butyrate producers; Veillonella, Klebsiella, Lactobacillus and Enterococcus were absent, whereas three Streptococcus species (S. salivarius, S. thermophilus and GCF_001813525.1) were present (Table S27). Species 102057 maps to *Oscillibacter* (GCA_001916835.1). For this species, the ten strongest site-level signals were placed on the predicted genes of the GT-Pro reference genomes; these signals come from exploratory matched-pair t tests on dosage (per site ≥5 genotyped pairs; 5–13 pairs for the ten sites), not from the site-level LMMs used for genome-wide testing (Table S28). Seven sites were synonymous, two missense and one intergenic (8 bp upstream of a gene); no nonsense change was found (Tables S28 and S29). Homology assigned the leading sites to scpB (condensin complex subunit, K06024; 88.8% identity), selB (selenocysteine-specific elongation factor, K03833; 97.3%) and recG (ATP-dependent DNA helicase, K03655; 90.0%). Two missense changes, G230S and L127F, lie in the selB coding sequence, and synonymous sites include I101I/I102I (scpB) and I144I (recG). The direction of effect was mixed and no top variant was functionally validated. Because these sites rest on 5–13 pairs and the species did not replicate, we do not interpret them functionally. Dosage linkage disequilibrium (LD) among the top sites was computed directly (Table S30): in 101378, seven of eight sites lay on one contig in two clusters (five spanning 27 bp; two 6 bp apart) and all 21 same-contig pairs had |r| = 0.62–1.00 (median 0.995); in 103694 the eight sites sat on two contigs with median same-contig |r| = 0.30 and one pair 6 bp apart at r = 1.00; in 102580 the eight sites were spread over five contigs (maximum |r| = 0.34 across contigs and 0.21 within a contig); and in 102057 the ten candidate sites lay on five contigs, with one pair 3 bp apart at r = 0.996 and three pairs at |r| ≥ 0.8, two of them across contigs. Top-site signals therefore either cluster on a few haplotypes or reflect coverage-linked dosage correlation, and short reads cannot separate true co-inheritance from shared abundance effects.\n"
+    ]
+   ],
+   [
+    164,
+    165,
+    [
+     "**Status of 102057.** We report 102057 as the only Qin species passing multiplicity correction. It had 17 of 12,831 testable sites (those genotyped in ≥5 matched pairs) at *P* < 10<sup>−3</sup> (12.8 expected; Table S28). It remained significant after multiplicity correction in Qin and in all four robustness layers, but not under the stricter species-coverage gates (≥5×: 8 pairs, *P* = 0.051; ≥10×: 1 pair, untestable; Table S21), where the loss of pairs also reduces power (δ80 rises from 0.063 to about 0.19). It did not replicate in EPoS (*P* = 0.313) and was not supported by the meta-analysis (*P* = 0.93). After shrinkage its credible interval included zero. Its fraction of intermediate-dosage calls (0.2 < dosage < 0.8) did not fall with depth (16.6% at <5×, 16.3% at 5–10× and 17.8% at ≥10×, the last in only five samples), whereas that of 102438 fell from 10.8% to 1.3% (Table S22); intermediate dosages that persist at high coverage point to mixed strains, paralogous or cross-mapping reads, or an imperfect reference genome rather than low-depth error alone. We therefore retain 102057 only as a hypothesis for independent cohorts, and Table S31 collects these quantities into a minimum reporting checklist for strain-level case–control claims.\n"
+    ]
+   ],
+   [
+    168,
+    169,
+    [
+     "Across three public cohorts at 4.8–7.4 Gb per sample, strain-level variant–disease association in chronic liver disease is limited first by measurement, not by statistical power. Whether a variant site can be called is governed by species abundance: in Qin, a tenfold read-share difference moves calling odds about 45-fold, whereas case status at comparable abundance shifts them only slightly (median odds ratio 0.96), a residual equivalent to a 2–6% lower read share that was also present in EPoS and cannot be separated from run-level structure. Because liver disease shifts the abundance of the very taxa invoked in dysbiosis—cirrhosis, for one, enriches low-abundance oral opportunists and depletes butyrate producers (10–13)—the species of greatest interest fall below the callable floor. Across the three cohort-wise scans (220,281 sites) no single variant passed Bonferroni correction; at the species level a nominal excess appeared in two cohorts without detectable cross-cohort rank concordance, and the single Qin species that passed multiplicity correction (102057) did not replicate in EPoS and lost support under shrinkage and stricter coverage gates. The informative result is therefore not a negative association but a detectability boundary: most strain–disease hypotheses these data can pose are unmeasurable, and those they can measure exclude coherent shifts above a species-specific δ80.\n"
+    ]
+   ],
+   [
+    170,
+    171,
+    [
+     "Existing work supplies both the motivation and the warning. Strain-resolved tools (2–5) and microbiome phenome-wide association studies (1) treat within-species variants as the next layer of disease information, and single-species analyses have reported cirrhosis-associated SNP patterns in *F. prausnitzii* (7). Shallow-shotgun studies showed that sequencing depth erodes information content (8, 9), and multi-cohort work has identified batch effects and limited portability as dominant obstacles to microbiome association (24, 25). What those literatures did not supply is a quantitative rule connecting depth and abundance to the smallest effect a study can detect, or a direct test of whether disease status itself changes what can be called. Our contribution is an explicit statement of that rule and its empirical calibration. The callability bound reduces to D_eff ≈ 4.3·L/p for 80% callable samples, but observed callability falls to 0.33–0.50 of the Poisson prediction at high abundance, so realized effective depth is 1.4–1.6× below host-filtered bases; conversely, δ80 ≈ c/√P, with P the number of matched pairs, means that pair number buys sensitivity only as a square root, whereas depth enters λ = D_eff·p/L directly and the probability of ≥3× coverage roughly as λ<sup>3</sup>/6 at low coverage. This shifts the question from whether a strain–disease association exists to the depth, abundance and pair count at which it becomes answerable—a planning problem that earlier work on public-data depth and cross-cohort portability has so far treated implicitly (8, 9, 24, 25), and one that the reporting checklist in Table S31 makes operational.\n"
+    ]
+   ],
+   [
+    172,
+    173,
+    [
+     "Three theoretical consequences follow. First, the observation model of strain-level epidemiology needs a coverage term: the measured quantity is not the true allele-frequency difference but its realization conditional on a site clearing the calling threshold, and that probability is a steep function of D_eff·p/L. Second, because callability rises with abundance, any disease that shifts abundance also shifts which taxa are measurable; taxa depleted in disease, or enriched from a low baseline, are the least observable, so abundance-driven designs systematically under-sample the ecological changes they seek to explain. Third, absence of association at these depths is informative only as an exclusion above δ80; below that boundary the data are silent. Our equivalence analysis converts the usual null into that statement. This view conflicts with the implicit premise that once species-level dysbiosis is established, within-species variants add an independent layer of disease information (1–5). Our abundance-level positive control recovers the canonical cirrhosis signature, so the species-level signal is present as expected—but the same abundance distribution that carries that signal also sets the measurement floor, and the two layers are not independent at 4–8 Gb. The boundary is also statistical: alternative matching schemes changed the membership of the nominal set, and hierarchical shrinkage left no species with a credible interval excluding zero. The results do not falsify the theory that strain-level selection contributes to liver disease; they define the measurement regime in which that theory is testable and locate most current public data outside it.\n"
+    ]
+   ],
+   [
+    174,
+    175,
+    [
+     "*Faecalibacterium prausnitzii* illustrates the same boundary. Chen et al. (7) reported that among 136 strains it was the only species with cirrhosis-associated SNP patterns; in Qin both *F. prausnitzii* A and B were nominal (*P* = 0.044 and 0.023; BH q = 0.17 and 0.11; Table S10), while A, C and D were depleted in abundance (q ≤ 0.0014; Table S12), so we do not contradict that observation. Neither passed cohort-level multiplicity correction, and neither was nominally significant in the independent cohorts where testable. More generally, a within-cohort difference that passes a nominal threshold is compatible with cohort-specific technical or population structure unless it survives abundance matching, permutation calibration and replication. Nychas et al. (24) found that even after pipeline unification and technical matching, species- and pathway-based NAFLD classifiers retained a cross-study portability of only 0–0.412, whereas in silico metabolic outputs restored it; Olenik et al. (25) review how validation that separates biological signal from batch effects, and how sampling and replication choices, set the limits of inference in microbiome association models. The near-zero cross-cohort permutation correlations and LD-thinned site concordance we observe extend that caution to the strain layer. The signed δ draws a further boundary: it measures allele-frequency differentiation at shared sites, so strain replacement can cancel, and top-site linkage disequilibrium is equally consistent with a few haplotypes or coverage-linked dosage correlation, which short reads cannot separate.\n"
+    ]
+   ],
+   [
+    176,
+    177,
+    [
+     "Several limits qualify the boundary rather than remove it. Qin sample identifiers and run accessions encode outcome almost perfectly (AUC 0.953), no library metadata exist, and 77 additional libraries from already-represented subjects were excluded; replicate-level and batch structure therefore cannot be fully separated from biology. Such structure inflates the permutation null, widening δ80 and making these exclusions conservative; it may also contribute to the small case–callability residual at comparable abundance (median OR 0.92 in the 32 testable block species; meta-analysis 0.89, 95% CI 0.86–0.93; equivalent to 2–6% lower read share), which was also present in EPoS (0.973, 95% CI 0.950–0.996) and, imposed in a count-level simulation, left the permutation null calibrated (type I error 0.049). Loomba's 20–36 matched pairs make non-replication there a statement about power, not falsity; phenotypes are dichotomized; and severity analyses without matching or coverage adjustment left no species surviving BH correction across the 32 tested species (smallest q = 0.19 for Child–Pugh B/C − A; MELD 0.81; Table S26). The permissive 3× call underpins the candidate 102057: it loses significance at a ≥5× species-coverage gate (8 pairs, *P* = 0.051; untestable at ≥10×; δ80 ≈ 0.19 at 8 pairs), and its intermediate-dosage fraction remains 17.8% at ≥10×, where species 102438 falls to 1.3%, pointing to mixed strains, paralogy or an impure reference rather than low-depth error alone. Beyond these, no orthogonal variant caller was compared, so δ80 and D_eff are anchored to the 3× GT-Pro calling pipeline and would shift with another caller; the read-share proxy rests on a single profiler, age, sex and BMI were available only in Qin, the fixed-λ Poisson model leaves about half the variance unexplained (R<sup>2</sup> = 0.52) and is overdispersed in the low-abundance tail, δ80 is mildly optimistic (Monte Carlo boundary up to 1.26× analytic; rejection at the analytic boundary about 0.67 rather than 0.80; power below 0.55 in 50 of 303 species–cohort tests, 16.5%), meta-analytic I<sup>2</sup> rests on k = 2 for most species, top-site annotations are computational, and the planning curve was calibrated in and extrapolated from one abundant species per cohort.\n"
+    ]
+   ],
+   [
+    186,
+    187,
+    [
+     "Public fecal metagenomes: Qin 2014 (314 runs from 237 unique subjects; 169 cirrhosis / 145 controls in the deposited table, 123 cirrhosis / 114 controls among the 237 primary runs; mean 4.78 Gb per primary run; metadata from deposited sample tables), Loomba 2017 (86; 41 fatty liver + 9 cirrhosis as cases, 36 controls; 7.21 Gb per sample), EPoS (16; 173 staged, 170 genotyped; 85 F≥2 / 88 F<2, genotyped 84 / 86; 7.4 Gb per sample). Reads were adapter- and quality-trimmed (fastp; 26; -q 20 -u 30 --detect_adapter_for_pe), host-depleted with bowtie2 (--very-fast) against GRCh38_noalt_as (unmapped pairs retained), and genotyped with GT-Pro (17) against its 881-species catalog; species names follow the Genome Taxonomy Database (GTDB) taxonomy (GTDB-Tk; 27). For EPoS, instrument model and run accession were taken from the European Nucleotide Archive (ENA) run metadata.\n"
+    ]
+   ],
+   [
+    188,
+    189,
+    [
+     "**Unique-subject selection.** Qin sample names encode sample codes; 77 of 314 deposited runs are additional libraries from the same code. Of the 308 runs with genotype calls, 237 carried the primary flag in the deposited sample metadata, one per sample code; we retained those runs, giving 237 unique subjects (123 cirrhosis, 114 controls). All Qin analyses reported in the main text (callability, site quality control, LMM, species-level probe, sensitivity layers, matching, shrinkage, equivalence, planning, severity, annotation) use these 237 subjects. The run-level sensitivity analysis (Table S14) uses the 308 of the 314 deposited runs that have genotype calls in the dosage matrix (the 237 primary runs plus 71 non-primary replicate libraries); six additional libraries of already-represented subjects lacked calls. The run-level analysis is retained only as this sensitivity and as the reference for the exploratory annotation history.\n"
+    ]
+   ],
+   [
+    196,
+    197,
+    [
+     "GEMMA 0.98.5 linear mixed models per site, per species block; kinship from block SNPs. Covariates were mean species coverage plus age, sex and BMI in Qin (the only cohort whose deposited metadata include them), and mean species coverage only in Loomba and EPoS. Sample inclusion used breadth-stratified selection: a subject's breadth for a species is the number of that species' sites genotyped in it; the analysis set comprises carriers (mean coverage ≥3×) with breadth at or above the species' median, requiring ≥20 carriers per group. This replaced the initial mean_cov ≥10× carrier gate (see \"A design lesson\"); blocks required ≥50 sites passing within-set filters (≥12 called per group, call rate ≥75%) with mean imputation of remaining missing genotypes. Qin (237 subjects): 32 blocks / 44,298 sites; EPoS: 50 blocks / 167,501 sites. In Loomba the breadth-stratified rule retained 3 blocks / 8,482 sites (522 species carried in ≥40 subjects; 33 retained ≥20 carriers per group after the median-breadth split; 3 passed the within-set site filter), and this 3-block analysis is the primary Loomba site-level result. The initial Loomba site-level run used the mean_cov ≥10× carrier gate (15 blocks / 133,740 sites; per-site call rate ≥50%; ≥20 sites and ≥20 carriers per block) and is retained only for the block-level distribution diagnostics (\"Diagnostics for the Loomba site-level distribution\"; Fig. S2; Tables S7–S9), because the 3-block breadth-stratified set is too small for a between-block analysis and because this gate yielded group-balanced carrier sets in Loomba (case:control ratios 1.0–2.5 across blocks, unlike the superseded Qin carrier-gate run). In Qin a covariate sensitivity model repeated the same 32 blocks and 44,298 sites with mean species coverage as the only covariate (age, sex and BMI omitted). Multiple testing: Bonferroni at 0.05/(sites tested in that cohort); BH-FDR; genomic inflation λ = median χ<sup>2</sup><sub>1</sub> / 0.4549.\n"
+    ]
+   ],
+   [
+    200,
+    201,
+    [
+     "These diagnostics apply to the initial Loomba carrier-gate run (15 blocks / 133,740 sites), not to the primary breadth-stratified 3-block run. Per-block summaries of that run used the median-based λ (median χ<sup>2</sup><sub>1</sub>/0.4549) and a trimmed λ (median χ<sup>2</sup><sub>1</sub> among sites with *P* ≤ 0.5 divided by 1.3233, the median of χ<sup>2</sup><sub>1</sub> truncated at *P* = 0.5), with observed and expected counts at *P* < 0.05 and *P* < 0.001, median *P* and the fraction *P* ≥ 0.999 (Fig. S2; Table S7). For each block we recomputed, for the carrier set analyzed by GEMMA, the per-site call rate, imputed fraction, carrier coverage and eigen-diagnostics of the kinship matrix, and correlated them with block-level λ and the *P* < 0.05 deficit (Spearman, n = 15 blocks). Three sensitivity analyses used the two largest blocks (102506, 102321) and the block with an excess of *P* < 0.05 sites (103681): (i) a linear model without kinship (GEMMA -lm 1); (ii) a per-SNP complete-case Wald test deleting samples with a missing genotype at that site, because GEMMA fills NA genotypes at the SNP mean internally (a GEMMA run on the un-imputed genotypes with -miss 1 reproduced the mean-imputed baseline): y_S = C_S b + x_S β + ε with covariance σ_e<sup>2</sup>(λK_SS + I), λ fixed at the block null-model estimate pve/(1 − pve) from GEMMA, and the Wald statistic referred to a t distribution with n − 3 df as in GEMMA; and (iii) label permutation of the outcome vector across carriers (1,000 permutations for 103681; 200 each for 102506 and 102321) through the same GEMMA LMM pipeline, recording the median-based λ, trimmed λ, count of *P* < 0.05 sites and minimum *P* (Tables S8 and S9).\n"
+    ]
+   ],
+   [
+    208,
+    209,
+    [
+     "Per species: sites with ≥5 genotyped samples per group; group allele frequency p = Σdosage/(2·n_called); T = Σ w·(p_case − p_ctrl)<sup>2</sup>/Σ w with w = 2·n_case·n_ctrl/(n_case + n_ctrl), the harmonic mean of per-group genotyped counts; label permutations within cohort; *P* = (1 + #{T_null ≥ T_obs})/(1 + N) with N = 20,000 in all three cohorts (minimum attainable *P* = 5 × 10<sup>−5</sup>); where more than 4,000 sites were eligible, 4,000 were drawn at random per species. Cases and controls matched 1:1 on log<sub>10</sub> species mean coverage (nearest neighbor, caliper 0.25 SD) before permutation. Qin: 31 species, 31–95 matched pairs; Loomba: 69 species, 20–36 pairs; EPoS: 203 species, 23–79 pairs. Per-site signed differences Δ_s = p_case − p_ctrl were retained for sites with ≥5 genotyped samples per group on the matched-pair analysis set; for each species-pair with ≥30 sites eligible in both cohorts, Δ_s values were correlated across cohorts (Pearson r and Spearman ρ; Table S18). Nominal species (permutation *P* < 0.05) were counted, and their excess over the 5% expectation was tested against the upper tail of the binomial distribution.\n"
+    ]
+   ],
+   [
+    212,
+    213,
+    [
+     "**LD-aware thinning of shared-site concordance.** For each cohort pair and each species with ≥30 shared sites (the Table S18 set), each shared site was placed on its reference contig through the variant dictionary (species, 0-based position → contig), and one site per non-overlapping 5-kb or 10-kb window was retained, choosing the site with the largest summed genotyped count across the two cohorts. The Spearman correlation of Δ_s across retained windows was compared with the per-site correlation; two-sided permutation *P* values (2,000 draws) shuffled the partner cohort's Δ_s across windows, taking the window as the exchangeable unit, and were BH-corrected within each cohort pair; 95% CIs are window-bootstrap intervals (2,000 resamples; Table S19).\n"
+    ]
+   ],
+   [
+    232,
+    233,
+    [
+     "For each species-level test the signed allele-frequency difference was δ = Σw(p_case − p_ctrl)/Σw, with p = Σdosage/(2n) per group at each site, w = 2·n_case·n_ctrl/(n_case + n_ctrl) from the genotyped samples of the matched-pair analysis set, and sites included only when each group had ≥5 genotyped samples. Uncertainty was a pair bootstrap: 2,000 multinomial resamples of the matched pairs as units, recomputing group counts, site frequencies, weights and δ. Unsigned differentiation was δ_RMS = √(max(T_obs − mean(T_null), 0)), the root-mean-square weighted site-level difference above the null mean. Detectability boundaries were read from the 20,000-permutation null of T: with q_x the x-quantile of T_null and α = 0.05/N_species (N = 31 Qin, 69 Loomba, 203 EPoS), δ80 = √(q<sub>1−α</sub> − q<sub>20</sub>), δ50 = √(q<sub>1−α</sub> − q<sub>50</sub>) and δ95 = √(q<sub>1−α</sub> − q<sub>05</sub>). The same quantities were computed for an all-sample design without matching (Bonferroni threshold unchanged; Qin all-sample boundary from the 237-subject null distribution). Per-site MAF was Σdosage/(2·Σ genotyped) over the analysis set; sites were stratified into 0.05–0.15, 0.15–0.30 and 0.30–0.50, and each stratum's T_null (20,000 permutations on the same site set) gave stratum-specific q and boundaries. Canonical results from the generic and Qin-block implementations were verified to reproduce the published tables (T and *P* differ by ≤5 × 10<sup>−5</sup>).\n"
+    ]
+   ],
+   [
+    234,
+    235,
+    [
+     "### Monte Carlo check of δ80\n"
+    ]
+   ],
+   [
+    236,
+    237,
+    [
+     "For each canonical species with δ80 > 0, the matched-pair site set (at most 4,000 eligible sites) was drawn through 2,000 label permutations, giving (T_k, M_k) pairs where T_k = Σw d<sup>2</sup>/Σw and M_k = Σw d/Σw for the permuted labels with the same per-permutation weights w. A coherent shift δ at every site maps each null draw to T_alt(k) = T_k + 2δM_k + δ<sup>2</sup>. For a grid δ = m·δ80 (m = 0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 2) the rejection rate was the fraction of draws with T_alt(k) ≥ q_bon (the same per-species Bonferroni threshold used in the main analysis). The Monte Carlo 80% boundary is the 80th percentile of the per-draw roots r_k = −M_k + √(M_k<sup>2</sup> + q_bon − T_k) (r_k = 0 when T_k ≥ q_bon). This keeps the observed overdispersion and site heterozygosity because the null draws come from the real genotype matrix; it ignores between-site correlation of the shift and treats the observed genotype structure as fixed (Table S15).\n"
+    ]
+   ],
+   [
+    252,
+    253,
+    [
+     "Each species-level test was re-computed under three modifications, using the same matched pairs and site set as the baseline unless stated. (i) Spatial thinning: each passing site was placed on its reference contig through the variant dictionary, contigs were cut into non-overlapping 5-kb or 1-kb windows, and one site per window (highest MAF) was retained; T and its 20,000-permutation *P* were recomputed on the thinned sites (windows with <20 sites were not evaluated). (ii) Within-pair restricted permutation: in each permutation every matched pair was reversed with probability 1/2 (case ↔ control), so the null preserves pair composition and is the exact randomization of the paired design; *P* = (1 + #{T_null ≥ T_obs})/(1 + 20,000). (iii) Coverage residualization: at each site the dosage was regressed on centered log<sub>10</sub> mean species coverage over genotyped samples and the residual substituted for the dosage before recomputing T and *P*. Seeds were 880000 + int(species) mod 100000, with +1 for permutations, +2 for the pair bootstrap and +3 for within-pair flips (scripts and outputs archived as described under Data availability).\n"
+    ]
+   ],
+   [
+    256,
+    257,
+    [
+     "Species-level δ estimates and their pair-bootstrap SEs were modeled as δ̂_i ~ N(δ_i, SE_i<sup>2</sup>) with δ_i ~ N(0, τ<sup>2</sup>) and a half-normal prior on τ (scale 0.05; sensitivity scales 0.02 and 0.10). τ was integrated on a grid of 600 points over 0–0.30; the posterior mean, SD, 95% credible interval and P(|δ| > 0.05) were computed per species and the posterior median τ per cohort (Table S25).\n"
+    ]
+   ],
+   [
+    260,
+    261,
+    [
+     "For each canonical species the pair-bootstrap 95% interval of δ was compared with the species' own δ80: a species lay within the boundary when max(|CI lower|, |CI upper|) < δ80. For the planning curve, species 102438 in each cohort was re-analyzed on 7–10 pair levels of its matched pairs (Qin 10–95 pairs, Loomba 10–26, EPoS 9–77), with 5 independent draws per level (100% level once); at each level the matched design was reconstructed and T_null (20,000 permutations) and δ80 recomputed. Level means were fitted as δ80 = c/√P through the origin and as log–log slopes; the number of pairs needed to reach a target boundary δ* was (c/δ*)<sup>2</sup> with c and its 95% CI from the fitted regression.\n"
+    ]
+   ],
+   [
+    280,
+    281,
+    [
+     "Per-site coverage ≈ Poisson(λ), λ = D_eff·p/L (D_eff effective, host-filtered per-sample bases; *p* species relative abundance; L genome length). Callable probability P(X ≥ 3) = 1 − e<sup>−λ</sup>(1 + λ + λ<sup>2</sup>/2). Setting P = 0.8 gives λ ≈ 4.28, hence D_eff ≈ 4.3·L/p. Self-consistency: Qin (D_eff = 4.78 Gb, L ≈ 3 Mb, p = 0.1%) predicts 22% callable (51/237), within the lower part of the range of observed per-species median callable counts (21–157/237, i.e. 9–66%, median 28%; Table S10; across all 799 species with passing sites the median species is callable in 2/237 subjects).\n"
+    ]
+   ],
+   [
+    284,
+    285,
+    [
+     "For each of the 237 Qin primary runs, raw GT-Pro genotype output was summed over both allele types per species (first six digits of the genotype identifier) and divided by that run's total count of assigned reads; the species-level proxy is the mean of these shares over the 237 runs. For Fig. 1D the Poisson probability of ≥3× coverage, 1 − e<sup>−λ_is</sup>(1 + λ_is + λ_is<sup>2</sup>/2) with λ_is = D_eff·p_is/L, was evaluated at each species' own per-sample share p_is (D_eff = 4.78 Gb, L = 3 Mb, no fitted parameter) and averaged over samples; observed callable fraction is the median over sites of the fraction of the 237 samples with ≥3× coverage (Table S2). Goodness of fit was quantified across the 799 species and separately for the 32 testable blocks as the squared Pearson correlation (R<sup>2</sup>; with Spearman ρ also reported), root-mean-square error (RMSE, fraction scale), mean bias and the ordinary least-squares calibration slope and intercept of observed against predicted callability. Overdispersion was summarized by the quasi-binomial dispersion index D_s = (y_s − p_s)<sup>2</sup>/[p_s(1 − p_s)/237], the squared deviation of the observed callable fraction y_s from its Poisson prediction p_s relative to the binomial sampling variance at n = 237 samples, reported as the median within read-share deciles and for species with mean read share below 0.01% (Table S1). Because a species enters the 799-species set only if it contributes at least one QC-passing site, the observed callable fraction can stay above the prediction at the lowest read shares; tail dispersion is therefore a descriptive measure of model miscalibration.\n"
+    ]
+   ],
+   [
+    288,
+    289,
+    [
+     "For each of the 553 Qin species with ≥50 eligible sites (prevalence ≥0.10 and minor-allele frequency ≥0.05 among the 237 primary runs) and reads in ≥30 subjects, the callable fraction of sample i was y_is = k_is/n_s, where k_is counts eligible sites with a non-NA dosage call and n_s is the number of eligible sites of the species. Per species we fitted a quasi-binomial model logit(y_is) = β<sub>0</sub> + β<sub>1</sub>·case_i + β<sub>2</sub>·log<sub>10</sub> s_is + β<sub>3</sub>·log<sub>10</sub> T_i, with s_is the species read share and T_i the total GT-Pro-assigned reads of the sample; binomial variance weights are n_s, and overdispersion φ = X<sup>2</sup>/(n_obs − 4) is estimated at the sample level, so that the 237 samples and not the sites set the precision. A spline variant replaced log<sub>10</sub> s_is with a 3-df cubic spline. Per-species case odds ratios exp β<sub>1</sub> were summarized and combined across species by DerSimonian–Laird random-effects meta-analysis (Table S3). For replication in EPoS the same procedure was applied to its 170 genotyped samples (84 F≥2, 86 F<2): read shares and total GT-Pro-assigned reads were computed from the raw GT-Pro outputs of the same 170 runs, and per-species models were fitted for all 683 species with ≥50 eligible sites (prevalence ≥0.10 and minor-allele frequency ≥0.05) and reads in ≥30 samples. Meta-analysis and BH correction followed the Qin specification, and the models were refitted on the 155 HiSeq 2500 samples (all 15 NovaSeq 6000 samples are controls; Table S4).\n"
+    ]
+   ],
+   [
+    292,
+    293,
+    [
+     "To ask whether the residual case–callability gap could bias the species-level permutation test, T was simulated at the level of per-site called counts for the 32 testable block species. For each QC-passing site (≤1,000 sites per species, drawn at random) with m called samples among the 237 primary runs, the number called among cases (k) was drawn from the Fisher noncentral hypergeometric distribution, which conditions on m exactly as label permutation does: central hypergeometric at the null, and odds ratio 0.96, 0.92 or 0.80 on the case group. Alt-allele counts were then drawn as Binomial(2k, p̂_s) and Binomial(2(m − k), p̂_s) in the two groups, with p̂_s the site's observed alt-allele frequency and no true allele-frequency difference; T was computed with the same harmonic-mean weights, calling thresholds and inclusion rule as in the main analysis. Its 95th, 99th and 99.9th percentiles were compared with the central null (1,000 replicates per species; 32,000 replicates pooled; code and outputs archived as described under Data availability).\n"
+    ]
+   ],
+   [
+    296,
+    297,
+    [
+     "GT-Pro (genotyping; 17); fastp (trimming; 26); bowtie2 (host-read depletion); GEMMA 0.98.5 (site-level LMM; 18); GTDB-Tk (taxonomy; 27); Python 3 with numpy/pandas/scipy (permutation, matching, titration and split-half pipelines). Functional annotation used pyrodigal, diamond and the UHGP-90 eggNOG 5.0 table. Analysis workflow in Fig. S7; reproducibility manifest in Table S32; definitions in Supplementary Note S1. Code and processed-data availability are described under Data availability.\n"
+    ]
+   ],
+   [
+    302,
+    303,
+    [
+     "All sequencing data are public: Qin 2014 (NCBI Sequence Read Archive [SRA]/ENA BioProject PRJEB6337 as deposited by the original authors; 10), Loomba 2017 (NCBI SRA as deposited; 14), and the EPoS metagenomes (ENA PRJEB55534; 16). Processed dosage matrices, per-species callability tables, permutation outputs, the sensitivity layers, equivalence bounds, dense planning subsamples, matching-sensitivity and shrinkage outputs, and all analysis scripts are available at https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes (tag v11.0.1) and archived at Zenodo (DOI 10.5281/zenodo.25568363); the revision analyses, extended tables and figure scripts accompany this submission.\n"
+    ]
+   ],
+   [
+    308,
+    309,
+    [
+     "**Acknowledgements.** We thank the investigators of the Qin 2014, Loomba 2017 and EPoS (European NAFLD Registry) cohorts for generating and sharing the public metagenomic data analyzed here, and the maintainers of GT-Pro and GTDB for the pangenome catalog and taxonomy.\n"
+    ]
+   ],
+   [
+    324,
+    325,
+    [
+     "- **Figure S1.** Site-level quantile–quantile (QQ) plots: Qin (44,298 sites; median-based λ = 1.15), Loomba (8,482 sites in 3 blocks; λ = 0.82; 231 sites at *P* < 0.05 against 424 expected) and EPoS (167,501 sites; λ = 0.99; 9,582 sites at *P* < 0.05 against 8,375 expected).\n"
+    ]
+   ],
+   [
+    326,
+    327,
+    [
+     "- **Figure S3.** *P*-value distributions. (Top) Species-level permutation *P* values in 10 bins for Qin (n = 31), Loomba (n = 69) and EPoS (n = 203); dashed step, uniform expectation; shading, *P* < 0.05 region. (Bottom) Site-level LMM *P* values in 20 bins for Qin (breadth-stratified, 32 blocks), Loomba (3 blocks) and EPoS; dashed line, 5% expectation; grey band, ±1.96 binomial SD. Nominal counts vs expectation are given in each panel.\n"
+    ]
+   ],
+   [
+    328,
+    329,
+    [
+     "- **Figure S5.** Sensitivity layers, equivalence bounds and planning curve. (A) Number of species with permutation *P* < 0.05 under the baseline (Table S10), within-pair sign-flip, 5-kb and 1-kb thinning and coverage residualization, for the three cohorts. (B) Baseline permutation *P* against the within-pair permutation *P* (log scale); diagonal, identity; Spearman ρ 0.98 (Qin), 0.96 (Loomba) and 0.96 (EPoS). (C) Upper 95% bound of |δ| against the species-specific boundary δ80; dashed diagonal, |δ| + 1.96 SE = δ80 (labeled along the line); points below the diagonal lie inside the boundary (301/303 species–cohort tests). (D) δ80 against the number of matched pairs P for species 102438 in Qin, Loomba and EPoS under dense pair subsampling (7–10 pair levels, 5 draws per level; symbols, mean; bars, SD; the 100% level is a single draw). Lines, δ80 ≈ c/√P fitted through the origin to the level means: c = 0.66 (Qin; R<sup>2</sup> 0.96), 0.63 (EPoS; R<sup>2</sup> 0.99) and 0.70 (Loomba; R<sup>2</sup> 0.09; the Loomba curve is noisy below 20 pairs, and restricting to ≥20 pairs gives c = 0.78). Triangles, pairs needed to exclude δ = 0.05: Qin 175, EPoS 160 and Loomba 197 (dense fit), with the horizontal segment marking the 197–241 range.\n"
+    ]
+   ],
+   [
+    330,
+    331,
+    [
+     "- **Figure S7.** Analysis workflow and decision chain. Three public cohorts → GT-Pro pangenome catalog (881 gut species) → Step 1 callability and inclusion gates (no disease labels: ≥3× callable fraction, carriers ≥40, breadth balance, LMM blocks 32 Qin / 50 EPoS / 3 Loomba and canonical species 31 Qin / 69 Loomba / 203 EPoS, 220,281 sites) → Step 2 site-level mixed models and species-level matched, permutation statistics (T; signed δ; pair bootstrap) → Step 3 replication and robustness (cross-cohort rank correlation; threshold sensitivity; site subsampling; split-half; Discovery/Validation; covariate stratification; spatial thinning 5 kb/1 kb; within-pair permutation; coverage residualization; Qin MELD/Child–Pugh severity) → Step 4 detectability and effect size (δ50/δ80/δ95; 301/303 95% bounds below the boundary; titration; planning curve δ80 ≈ c/√pairs) → Step 5 meta-analysis and annotation (DerSimonian–Laird on 73 species; pyrodigal/diamond/eggNOG annotation of 102057 top sites: 7 synonymous + 2 missense + 1 intergenic). Readout: no reproducible strain-level signal at 4–8 Gb; the design excludes a coherent allele-frequency shift above the species-specific δ80 (0.032–0.416 across the 303 species–cohort tests; 0.072–0.154 for the calibration species 102438); design rule D_eff ≈ 4.3·L/p.\n"
+    ]
+   ],
+   [
+    341,
+    342,
+    [
+     "- **Table S10.** Per-species callability and testability details (sites used, matched pairs, T, permutation *P*, BH q; callability columns: Qin only) for the three cohorts, with the signed allele-frequency difference δ, its pair-bootstrap SE, the species-specific 80%-power boundary δ80, the unsigned differentiation δ_RMS and the null mean T_null used to compute it.\n"
+    ]
+   ],
+   [
+    345,
+    347,
+    [
+     "- **Table S14.** Qin run-level versus unique-subject sensitivity (27-block run-level probe): matched pairs and permutation *P* under the 237 primary runs versus the 308 runs, with signed δ, SE, δ80 and BH q under the unique-subject analysis; no species remained significant after BH.\n",
+     "- **Table S15.** Semi-synthetic Monte Carlo check of δ80 per canonical species: analytic δ80, Monte Carlo 50%/80%/95% boundaries, their ratio, and the rejection rates at δ = 0 and δ = δ80.\n"
+    ]
+   ],
+   [
+    349,
+    351,
+    [
+     "- **Table S18.** Shared-site signed difference Δ_s across cohorts: for each cohort pair (Qin–Loomba, Qin–EPoS, Loomba–EPoS) and species with ≥30 sites eligible in both cohorts, the number of shared sites and the Pearson and Spearman correlations of Δ_s = p_case − p_ctrl; the lower block repeats the correlations on sites eligible in all three cohorts. Species enter this site-level panel on ≥30 shared eligible sites, not on the species-level testability criteria of Table S10 (16 of the 18 Qin–Loomba and 59 of the 61 Loomba–EPoS panel species are testable in both cohorts; 100133 is testable in Loomba and EPoS but has <30 shared sites, so it is not in the Loomba–EPoS panel); restricted to species testable in both cohorts the median correlations are −0.08, −0.03 and 0.01. The LD-thinned companion analysis (one site per non-overlapping 5-kb or 10-kb window; window-permutation *P*, BH q and window-bootstrap 95% CI) is in Table S19.\n",
+     "- **Table S19.** Linkage-disequilibrium-thinned shared-site concordance of Δ_s across cohorts (108 species–pair combinations with ≥30 shared sites): per pair and species, shared sites, per-site Spearman ρ and *P*, and after thinning to one site per non-overlapping 5-kb or 10-kb window, the number of windows, Spearman ρ, window-permutation *P* and BH q, and window-bootstrap 95% CI.\n"
+    ]
+   ],
+   [
+    354,
+    355,
+    [
+     "- **Table S23.** Sensitivity layers across the three cohorts. (A) Summary per cohort and layer (baseline, within-pair sign-flip permutation, 5-kb thinning, 1-kb thinning, coverage residualization): species evaluated, nominal *P* < 0.05 and Bonferroni counts, Spearman ρ against baseline with its species-bootstrap 95% CI, maximum and median |Δ*P*|, and nominal species lost or gained. (B) Candidate species (the eight Qin nominal species in Qin and the same species in Loomba and EPoS) with *P* and number of sites per layer.\n"
+    ]
+   ],
+   [
+    356,
+    357,
+    [
+     "- **Table S25.** Empirical-Bayes shrinkage of the species-level signed δ (normal–normal model per cohort, half-normal prior on the between-species SD τ, scale 0.05). The summary table gives, per cohort, n, posterior median τ (and its values under prior scales 0.02 and 0.10), maximum and median shrunken |δ|, number of species whose 95% credible interval excludes zero, and maximum posterior P(|δ| > 0.05); per-species posterior mean, SD, 95% credible interval, P(|δ| > 0.05), δ80 and permutation *P* for all 303 species–cohort tests are in the archived Table S25 TSV.\n"
+    ]
+   ],
+   [
+    365,
+    366,
+    [
+     "- **Supplementary Note S1.** How to read the null: definitions of δ80 and its 50%/95% variants, what the equivalence bounds and the planning relation δ80 ≈ c/√P do and do not exclude, the three sensitivity layers, the exploratory severity and taxonomy analyses, and the boundary around species 102057.\n"
+    ]
+   ]
+  ],
+  "snapshot_md5": "b4b0c9579828d479d964a2e3ac475562"
+ },
+ "Supplementary_Note_S1_v11.md": {
+  "current_md5": "f52a540306127ec91cab4ca69886777c",
+  "n_changed_lines": 12,
+  "ops": [
+   [
+    8,
+    9,
+    [
+     "For each species the statistic is T = Σ w (p_case − p_ctrl)<sup>2</sup> / Σ w and the signed effect is δ = Σ w (p_case − p_ctrl) / Σ w, with w the per-group genotyped counts and p the per-site alternate-allele frequency computed on the abundance-matched carriers. With q_x the x-quantile of the 20,000-permutation null of T and α the cohort's Bonferroni threshold (0.05/31 Qin, 0.05/69 Loomba, 0.05/203 EPoS), the boundary is\n"
+    ]
+   ],
+   [
+    10,
+    11,
+    [
+     "δ80 = √(q<sub>1−α</sub> − q<sub>20</sub>),  δ50 = √(q<sub>1−α</sub> − q<sub>50</sub>),  δ95 = √(q<sub>1−α</sub> − q<sub>05</sub>).\n"
+    ]
+   ],
+   [
+    12,
+    13,
+    [
+     "δ80 is the coherent, sign-consistent allele-frequency shift recovered with 80% power in this design; δ50 and δ95 are the analogous boundaries at 50% and 95% power and are the whiskers in Fig. 6A. For species 102438 δ80 is 0.0725 (Qin; matched pairs, δ50–δ95 0.0698–0.0741), 0.154 (Loomba; 0.148–0.157) and 0.0725 (EPoS; 0.070–0.074); using all samples at the same site panel gave 0.0644, 0.1277 and 0.0686. Across the 303 canonical species the median δ80 is 0.064, 0.110 and 0.105; the boundary is smaller in the lowest minor-allele-frequency stratum (0.05–0.15: 0.052, 0.105, 0.053) than in the mid (0.092, 0.192, 0.092) or high (0.094, 0.192, 0.076) strata.\n"
+    ]
+   ],
+   [
+    14,
+    15,
+    [
+     "The equivalence statement uses the pair-bootstrap 95% interval of δ (2,000 multinomial resamples of the matched pairs). A species lies within the boundary when max(|CI lower|, |CI upper|) < δ80. This held for 301 of 303 canonical species (31/31 Qin, 68/69 Loomba, 202/203 EPoS); the exceptions were Loomba species 100133 (δ = 0.150, 95% CI 0.033–0.266, δ80 = 0.252, *P* = 0.020) and EPoS species 100027 (δ = 0.110, 95% CI −0.020 to 0.240, δ80 = 0.240, *P* = 0.034), the latter exceeding its bound by 0.0008. Median upper bounds were 0.0179, 0.0305 and 0.0301 against median δ80 of 0.064, 0.110 and 0.105, and among the 42 nominal species across cohorts 40 had bounds below their boundary. A Monte Carlo check of the boundary (Table S15) gave species-level 80% boundaries with median 1.03× the analytic δ80 (IQR 1.02–1.07; maximum 1.26×, species 101294), and at the analytic δ80 the rejection rate fell below 0.55 in 50 of 303 species (16.5%; minimum 0.47). Against this conservative boundary all 303 species lay within their bound. No species had |δ| larger than its own δ80 (median |δ|/δ80 0.08, 0.05 and 0.04; maximum 0.38, 0.59 and 0.47). The excluded region is therefore \"a coherent shift of at least δ80\": smaller shifts are not excluded, and because δ80 presumes equal size and sign across sites it does not bound heterogeneous, site-specific effects, which T can register as excess dispersion. δ80 is read from the same permutation null that supplies the *P* value; it is a design-based exclusion, not an independent power calculation.\n"
+    ]
+   ],
+   [
+    16,
+    17,
+    [
+     "### S1.2 Planning: δ80 ≈ c/√P\n"
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     "Because both q<sub>20</sub> and q<sub>1−α</sub> of the null are fixed by the number of matched pairs P and the site set, the boundary scales with P. Subsampling the matched pairs of species 102438 across 7–10 pair levels (5 draws per level; design reconstructed and null recomputed at each subset) gave δ80 rising from 0.074 at 95 pairs to 0.190 at 10 in Qin (and from 0.074 at 77 to 0.204 at 9 in EPoS); fits of δ80 = c/√P gave c = 0.66 (95% CI 0.63–0.69; R<sup>2</sup> 0.96; slope −0.44) and 0.63 (0.62–0.64; R<sup>2</sup> 0.99; slope −0.49). In Loomba (10–26 pairs) the dense curve was noisy and shallower (c = 0.70, R<sup>2</sup> 0.09, slope −0.26; c = 0.78 for pairs ≥20), because eligible sites fall as pairs are removed. Inverting, P = (c/δ*)<sup>2</sup>, gives 175 (158–193), 197–241 and 160 pairs to exclude δ = 0.05, 274, 307–376 and 250 for 0.04, 487, 546–669 and 445 for 0.03, and 1,096, 1,229–1,505 and 1,001 for 0.02 (Qin, Loomba, EPoS). The present cohorts hold 95, 26 and 77 pairs in this species. The relation was calibrated in one abundant species per cohort and assumes the same site panel (up to 4,000 sites), minor-allele-frequency composition, matched design and α; it is a rule for planning and for reading non-significance, not a substitute for the species-specific δ80.\n"
+    ]
+   ],
+   [
+    22,
+    23,
+    [
+     "Each species-level test was recomputed on the same matched pairs under three perturbations. **Spatial thinning** placed every site on its reference contig and kept the highest-MAF site per non-overlapping 5-kb or 1-kb window, then recomputed T and 20,000 permutations on the thinned set (windows with <20 sites were not evaluated). **Within-pair restricted permutation** reversed each matched pair with probability 1/2 in every permutation, preserving pair composition; this is the exact randomization of the paired design. **Coverage residualization** regressed each site's dosage on centered log<sub>10</sub> mean species coverage and substituted the residual before recomputing T and *P*. Nominal counts (*P* < 0.05) for baseline, within-pair, 5-kb, 1-kb and coverage-adjusted analyses were 8, 9, 4, 6 and 9 of 31 (Qin; ρ 0.98, 0.90, 0.95, 0.99), 6, 6, 7, 8 and 5 of 69 (Loomba; 0.96, 0.79, 0.91, 0.89) and 28, 28, 23, 24 and 26 of 203 (EPoS; 0.96, 0.82, 0.91, 0.89). Baseline nominal species retained across the four layers ranged from 4/8 to 8/8 (Qin), 4/6 to 5/6 (Loomba) and 17/28 to 26/28 (EPoS). Thinning lowers the number of sites and hence power, which explains the movement of 103694 (0.0226 → 0.099 at 1 kb, 0.133 at 5 kb) and 102580 (0.0109 → 0.0037 at 1 kb, 0.036 at 5 kb), whereas 102057 stayed Bonferroni-significant in all four layers (restricted 0.0002, 5-kb 0.00095, 1-kb 0.00055, coverage-adjusted 0.0002; 29 species evaluated). The layers test three statistical artefacts — clustered sites, unpaired labeling and coverage differences — not batch or run effects, which are treated under Technical controls and cohort-private structure in Results.\n"
+    ]
+   ],
+   [
+    26,
+    27,
+    [
+     "**Hierarchical shrinkage.** δ̂_i was modeled as N(δ_i, SE_i<sup>2</sup>) with δ_i ~ N(0, τ<sup>2</sup>) and a half-normal prior on τ (scale 0.05; scales 0.02 and 0.10 gave the same conclusions), integrating τ on a grid of 600 points over 0–0.30 (Table S25). Posterior median τ was 0.0038 (Qin), 0.0015 (Loomba) and 0.0008 (EPoS); posterior mean |δ| was at most 0.0062, 0.0013 and 0.0007, and P(|δ| > 0.05) stayed below 3 × 10<sup>−8</sup> throughout. No species' 95% credible interval excluded zero (0 of 303), including 102057.\n"
+    ]
+   ],
+   [
+    34,
+    35,
+    [
+     "**Species 102057.** The single Bonferroni- and BH-significant species of the 31-species Qin canonical set (*P* = 0.0008, q_BH = 0.0248 against α = 0.00161) lies outside the earlier 27-block probe and was recovered by the re-parameterized 32-block analysis. Among 12,831 testable sites, 17 reached *P* < 10<sup>−3</sup> against 12.8 expected; its ten strongest sites include seven synonymous, two missense (selB G230S and L127F) and one intergenic change (Table S28). Homology assigned the leading sites to scpB (K06024), selB (K03833) and recG (K03655). It is not replicated in EPoS (*P* = 0.313), its meta-analytic pooled δ is −0.00013 (95% CI −0.0030 to 0.0027; *P* = 0.93), and its credible interval includes zero after shrinkage. It is recorded as a cohort-private candidate and a hypothesis for independent cohorts, not as a replicated finding. Under the stricter species-coverage gates it is no longer significant (≥5×: 8 pairs, *P* = 0.051; ≥10×: 1 pair, untestable; Table S21), where the loss of pairs raises δ80 to about 0.19; the candidate therefore also depends on the permissive 3× call threshold, and its intermediate-dosage fraction (16–18% of called sites) does not fall under the stricter gates (Table S22).\n"
+    ]
+   ],
+   [
+    38,
+    39,
+    [
+     "These checks are summarized in Tables S1, S3, S4, S18, S19, S21 and S22. **Coverage gates.** The abundance-matched species test was repeated after restricting the 31 Qin canonical species to sites with species mean coverage ≥5× or ≥10× in both members of a matched pair (baseline, the 3× per-site gate, unchanged). At ≥5×, 31 species remained testable and five were nominal (*P* < 0.05; smallest *P* = 0.0159, species 102580; 102057 had 8 pairs and *P* = 0.051) — no species reached the Bonferroni threshold; at ≥10×, 26 species were testable, three nominal, smallest *P* = 0.0034 (species 100041, 9 pairs; Table S21). Because δ80 scales as c/√P, reducing the pairs from 75 to 8 (about one-ninth) raises the boundary for 102057 from 0.063 to about 0.19, so the stricter condition is underpowered and is neither confirmation nor refutation. The fraction of intermediate-dosage calls (0.2 < dosage < 0.8; an error proxy) was tabulated by coverage bin (Table S22): it falls with coverage in 102438 (10.8% to 1.3% at ≥10×) but not in 102057 (16.6% to 17.8%).\n"
+    ]
+   ],
+   [
+    42,
+    43,
+    [
+     "**Case–callability test.** For each of the 553 Qin species with ≥50 eligible sites and reads in ≥30 subjects, the per-sample callable fraction was fitted as a quasi-binomial GLM: case status + log<sub>10</sub> read share + log<sub>10</sub> total GT-Pro-assigned reads, dispersion estimated at the sample level (df = n_obs − 4). Abundance dominated (odds ratio per tenfold read share, median 45, IQR 20–82); the case term was small: median OR 0.96 (IQR 0.78–1.17), 97/553 nominal, 53/553 after BH (both directions), inverse-variance meta-analysis 0.97 (95% CI 0.94–0.99); in the 32 testable block species 0.92 (meta-analysis 0.89, 95% CI 0.86–0.93). On the abundance scale this residual equals a 2–6% lower read share (Table S3). Dispersion was large (median φ 112, IQR 19–402); excluding the 29 species with |log OR| > 2, including six with quasi-complete separation that each carried <0.001% of the meta-analytic weight, left the median OR at 0.967 and the meta-analytic OR at 0.972 (95% CI 0.948–0.997; 51 of 524 species after BH). A simulation that imposed this callability gap on the 32 block species at the level of per-site called counts (1,000 replicates per species, conditioned on the total called samples per site as label permutation is) left the null distribution of T unchanged (median 95th-percentile ratio 0.999 at OR 0.92; empirical type I error 0.049 at α = 0.05 and 0.011 at α = 0.01; code and outputs archived as described under Data availability). In EPoS the same quasi-binomial model (170 genotyped samples; 683 species with ≥50 eligible sites and reads in ≥30 samples) gave a median case OR of 0.99 (IQR 0.84–1.17); 137 of 683 species were nominal and 89 after BH, and inverse-variance meta-analysis gave OR 0.973 (95% CI 0.950–0.996; I<sup>2</sup> = 76%). Dispersion was comparable to Qin (median φ 110, IQR 19–376); seven species had φ > 10<sup>4</sup>, and excluding them left the meta-analytic OR at 0.973 (95% CI 0.950–0.996). The cubic-spline variant gave a median OR of 0.98 (IQR 0.87–1.14) and meta-analytic OR 0.994 (95% CI 0.979–1.010). Excluding 12 species with |log OR| > 2 left the meta-analytic OR at 0.974 (0.952–0.997; 84 after BH). Restricting to the 155 HiSeq 2500 samples (all 15 NovaSeq 6000 samples are controls) gave a nearly unchanged median OR of 0.993 (IQR 0.83–1.19; all-sample 0.992) at slightly lower dispersion (median φ 102); against the all-sample BH set, 25 species gained and 14 lost BH significance, or 24 gained and 14 lost after excluding one numerically degenerate fit (100162: OR 9.4 × 10<sup>−14</sup>, φ 6.1 × 10<sup>8</sup>, *P* and q numerically zero; OR per tenfold share not estimable), giving 99 of 682 species after BH (100 of 683 if the degenerate fit is counted; Table S4). The BH change therefore reflects precision reweighting rather than a larger case effect. Among the seven φ > 10<sup>4</sup> species, 103990 had the only large spline odds ratio (OR 6.9, *P* = 9.7 × 10<sup>−53</sup>); the other six had *P* ≥ 0.009 (smallest for 103813: spline OR 0.52, q = 0.050). This exploratory single-species effect was robust to depth (excluding the top depth decile: OR 7.2, *P* = 2.1 × 10<sup>−46</sup>) but driven by three read-share outliers (1.1–1.5% vs ≤0.061% for all others; two cases, one control; excluding them: linear φ 2.6, spline OR 0.79, *P* = 0.15), and its linear-model estimate was not statistically significant (OR 11.4, *P* = 0.70, q = 0.999). The case term was similarly small and negative in both cohorts (median OR 0.96 in Qin, 0.99 in EPoS).\n"
+    ]
+   ],
+   [
+    44,
+    45,
+    [
+     "**LD-aware concordance.** The cross-cohort correlation of Δ_s (Table S18) was repeated after thinning to one site per non-overlapping 5-kb or 10-kb window (the site with the largest summed genotyped count across the two cohorts; reference contig and position from the variant dictionary). Across the 108 species–pair combinations with ≥30 shared sites, the median number of shared sites per species was 941–1,452 across pairs and fell to 116.5–175 at 5 kb and 87.5–132 at 10 kb. Median Spearman correlations remained close to zero (5 kb: −0.16, −0.05 and 0.00; 10 kb: −0.10, 0.01 and 0.01 for Qin–Loomba, Qin–EPoS and Loomba–EPoS). The (−, −, +) sign triad of species 102438 (5-kb ρ −0.39, −0.36, 0.44; q ≤ 0.011) and 103681 (−0.26, −0.32, 0.29; q ≤ 0.011) persisted, with the two Qin-containing pairs opposite in sign to the Loomba–EPoS pair. Window-level permutation treats each LD window, not each site, as exchangeable; persistence of these correlations therefore indicates multi-window covariance rather than a single LD block, and their pair-specific signs point to cohort-specific population or technical structure rather than a shared strain–disease axis. Species 101378 (283–298 shared sites) lost the triad after thinning: at 5 kb only Qin–Loomba remained nominal (ρ −0.36, q = 0.027), and at 10 kb no pair was significant (q ≥ 0.12), consistent with LD or small-sample structure (Table S19).\n"
+    ]
+   ]
+  ],
+  "snapshot_md5": "b47adbbebd0ddf0d9e83b53523337234"
+ }
+}

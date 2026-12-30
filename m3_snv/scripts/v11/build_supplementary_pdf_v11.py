@@ -500,7 +500,7 @@ def main():
     # Table S10: Per-species callability and testability details (three cohorts).
     tab_head("S10", "Per-species callability and testability details (three cohorts).")
     h, rows = tsv(TP("Table_S2_per_species_three_cohorts_v4.tsv"))
-    story.append(make_grid(h, rows, LW, para=False, font_size=6.0, col_min={2: 111.0}))
+    story.append(make_grid(h, rows, LW, para=False, font_size=6.0, col_min={2: 111.0, 8: 80.0}))
 
     # Table S11: Cross-cohort replication.
     tab_head("S11", "Cross-cohort replication.")

@@ -23,7 +23,7 @@ S19	Table_S19_ds_ld_thinned.tsv	tables	docs/revision_v11/tables/Table_S32_ds_ld_
 S20	Table_S20_species_inclusion_threshold.tsv	tables	docs/revision_v11/tables/Table_S10_threshold_sensitivity_v4.tsv		tsv	14	3cf07fbd57e6223ab3cbaa34af0c7223	printed
 S21	Table_S21_coverage_gate_sensitivity.tsv	tables	docs/revision_v11/tables/Table_S26_coverage_gate_v4.tsv		tsv	93	463ef71505f51cf9e97fa7a4a7a59a35	printed
 S22	Table_S22_intermediate_dosage.tsv	tables	docs/revision_v11/tables/Table_S27_intermediate_dosage_v4.tsv		tsv	6	07c37d0547afaf1bdca4adbd8e2ec59d	printed
-S23A	Table_S23A_sensitivity_layers_summary.tsv	tables	docs/revision_v11/tables/Table_S9a_robustness_summary.tsv		tsv	15	16531dcd30d80e02f8955c41ac2052da	printed (part A; first-submission no. S9a)
+S23A	Table_S23A_sensitivity_layers_summary.tsv	tables	docs/revision_v11/tables/Table_S9a_robustness_summary.tsv		tsv	15	6a721337cc71e8b63bb12443647be935	printed (part A; first-submission no. S9a)
 S23B	Table_S23B_sensitivity_layers_candidates.tsv	tables	docs/submission/tables/Table_S9b_robustness_candidates.tsv		tsv	19	2366a340a83f62caba59e77fb8980c30	printed (part B; first-submission no. S9b)
 S24	Table_S24_matching_scheme_sensitivity.tsv	tables	docs/submission/tables/Table_S14_matching_sensitivity.tsv		tsv	15	3fc67f4eb0b5b790845511fc77265c3e	printed (first-submission no. S14)
 S25	Table_S25_shrinkage_per_species_archived.tsv	archived_tables	docs/revision_v11/tables/Table_S13_shrinkage_v4.tsv		tsv	303	bbb5ea64c336ed10a423f2d8cf03c150	archived TSV only (full per-species; cited in main text as archived Table S25 TSV)
@@ -34,4 +34,4 @@ S28	Table_S28_species_102057_annotation.tsv	tables	docs/submission/tables/Table_
 S29	Table_S29_candidate_102057_annotation.tsv	tables	docs/submission/tables/Table_S7_candidate_annotation.tsv		tsv	1	b655e8af1adf5ac9f0eb38c69de7a6ff	printed (first-submission no. S7)
 S30	Table_S30_ld_top_sites.tsv	tables	docs/revision_v11/tables/Table_S21_ld_top_sites_v4.tsv		tsv	129	deb4bc4a40d29b0c1ff97184212a4dd6	printed
 S31	Table_S31_minimum_reporting_items.tsv	tables	docs/revision_v11/tables/Table_S15_minimum_reporting.tsv		tsv	12	8cd49697e5033d189c6314b3c0c4b53a	printed (first-submission no. S15)
-S32	Table_S32_reproducibility_manifest.tsv	tables	docs/revision_v11/tables/Table_S17_reproducibility_v4.tsv		tsv	73	bcf93d0b5cc08db275e0a2562ffbc056	printed (C01-C33 analysis commands; draft change log archived)
+S32	Table_S32_reproducibility_manifest.tsv	tables	docs/revision_v11/tables/Table_S17_reproducibility_v4.tsv		tsv	73	a6436b0fdbf8b3105bd9ad6276cbccd8	printed (C01-C33 analysis commands; draft change log archived)

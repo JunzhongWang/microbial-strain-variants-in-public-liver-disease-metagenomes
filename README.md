@@ -1,9 +1,9 @@
-# m3_snv — analysis code and derived data (release v11.0.1)
+# m3_snv — analysis code and derived data (release v11.0.2)
 
 Companion repository for the manuscript **“A detectability boundary for microbial strain
 variants in public liver disease metagenomes”** (submitted to *mSystems*, 2026).
 
-Release: `v11.0.1` (2026-12-26; patch of `v11.0`). This release updates the archive from `v3.0.1` to the final
+Release: `v11.0.2` (2026-12-30; patch of `v11.0.1`). This release updates the archive from `v3.0.1` to the final
 revised manuscript (v11): supplementary tables and figures are numbered in first-citation
 order (Table S1–S32, Fig. S1–S7), the source scripts and derived outputs of the revision
 analyses are included, and the manuscript, cover letter and Supplementary Materials PDF
@@ -17,6 +17,20 @@ metagenomes"), aligns the GitHub tag cited in the manuscript, cover letter and T
 with this release, and adds the MIT `LICENSE` file. The 3× GT-Pro scope qualifiers in
 the Abstract, Importance and Limitations are retained; no numerical value, result,
 figure or table changed relative to `v11.0`.
+
+Patch `v11.0.2` contains the post-submission editorial revision (Google review minor
+revision, second-round proofing and language polish; 2026-12-30): the Importance
+paragraph is rewritten (188 words; Abstract unchanged at 248 words), formula variables
+are typeset with HTML sub/superscripts, Table S23A gains species-bootstrap 95% CIs
+(B = 2,000; recomputed by `scripts/v11/recompute_s23a_rho_ci_20261230.py`), the Fig. S5C
+diagonal label reads "upper 95% bound = δ80", the Fig. S7 readout reads
+D_eff ≈ 4.3 L/p, Table S1 (EPoS mean depth) reads 7.40, and Table S10 header widths,
+Table S32 C29 and the language were corrected. Texts of the revised manuscript, cover
+letter and Supplementary Note are those in `docs/revision_v11`; the pre-revision v11
+texts are frozen as a line-level delta in `docs/revision_v11/revision_delta_20261230.json`
+(checked by the text gate). The tag cited in the manuscript, cover letter and Table S32
+is `v11.0.2`; no analysis output or conclusion changed relative to `v11.0.1` (the only
+new numerical values are the Table S23A confidence intervals).
 
 ## What the study does
 
@@ -124,6 +138,6 @@ Archived releases: https://doi.org/10.5281/zenodo.25568363 (concept DOI, resolve
 latest version on Zenodo; previous versions: v11.0 = 10.5281/zenodo.25653538,
 v3.0.1 = 10.5281/zenodo.25571177, v3.0.0 = 10.5281/zenodo.25568364). Code repository:
 https://github.com/JunzhongWang/microbial-strain-variants-in-public-liver-disease-metagenomes
-(tag `v11.0.1`). Please cite the manuscript and the archived release.
+(tag `v11.0.2`). Please cite the manuscript and the archived release.
 
 The release is distributed under the MIT License (see `LICENSE`).

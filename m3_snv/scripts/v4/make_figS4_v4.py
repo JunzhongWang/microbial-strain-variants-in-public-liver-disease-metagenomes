@@ -14,7 +14,7 @@ from matplotlib.ticker import NullLocator
 ROOT = '/Users/junzhongwang/WorkBuddy/2026-11-09-13-06-57/liver-mb-project/m3_snv'
 V = os.path.join(ROOT, 'results/v16')
 V18 = os.path.join(ROOT, 'results/v18_20261224')
-OUT = os.path.join(ROOT, 'docs/revision_v4/figures')
+OUT = os.environ.get('M3_FIG_OUT', os.path.join(ROOT, 'docs/revision_v4/figures'))
 plt.rcParams.update({'font.size': 7.4, 'axes.spines.top': False, 'axes.spines.right': False,
                      'axes.titlepad': 10, 'figure.dpi': 160, 'savefig.bbox': 'tight'})
 COL = {'qin': '#3b6ea5', 'loomba': '#c0392b', 'epos': '#2e8b57'}
@@ -123,7 +123,7 @@ a.plot([0, 0.30], [0, 0.30], '--', color='#555', lw=0.7)
 a.set_xlim(0, 0.40); a.set_ylim(0, 0.30)
 _ang = a.transData.transform_angles(np.array([45.0]), np.array([[0.0, 0.0]]))[0]
 # label centred on the midpoint of the drawn diagonal, just above the line
-a.annotate('$|\\delta|$+1.96 SE = $\\delta_{80}$', xy=(0.15, 0.15), xycoords='data',
+a.annotate('upper 95% bound = $\\delta_{80}$', xy=(0.15, 0.15), xycoords='data',
            xytext=(0, 4.2), textcoords='offset points',
            rotation=_ang, rotation_mode='anchor', fontsize=5.6, color='#444',
            ha='center', va='bottom')

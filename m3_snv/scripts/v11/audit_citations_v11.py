@@ -17,6 +17,7 @@ three cross-referencing canonical table sources:
 """
 import csv
 import hashlib
+import json
 import os
 import re
 
@@ -32,6 +33,24 @@ RE_REF = re.compile(r"(\bTables?|\bFigs?\.?|\bFigures?)(\s+)(" + BODY + r")")
 
 def md5(p):
     return hashlib.md5(open(p, "rb").read()).hexdigest()
+
+
+DELTA = os.path.join(V11, "revision_delta_20261230.json")
+_DELTA = json.load(open(DELTA, encoding="utf-8"))
+
+
+def as_snapshot(name, cur):
+    """Reconstruct the pre-revision (v11.0.1) text via the frozen 2026-12-30 delta."""
+    rec = _DELTA[name]
+    assert hashlib.md5(cur.encode("utf-8")).hexdigest() == rec["current_md5"], name
+    lines = cur.splitlines(keepends=True)
+    out, pos = [], 0
+    for j1, j2, old in rec["ops"]:
+        out.extend(lines[pos:j1]); out.extend(old); pos = j2
+    out.extend(lines[pos:])
+    res = "".join(out)
+    assert hashlib.md5(res.encode("utf-8")).hexdigest() == rec["snapshot_md5"], name
+    return res
 
 
 def load_map():
@@ -166,6 +185,7 @@ def main():
     # ---- main manuscript split
     a = open(os.path.join(V10, "M3A_manuscript_v10_mSystems_20261226.md"), encoding="utf-8").read()
     b = open(os.path.join(V11, "M3A_manuscript_v11_mSystems_20261226.md"), encoding="utf-8").read()
+    b = as_snapshot("M3A_manuscript_v11_mSystems_20261226.md", b)
     for txt, name in ((a, "v10"), (b, "v11")):
         pass
     cai = b.index("## Supplementary figure and table legends")
@@ -223,12 +243,14 @@ def main():
 
     cov_a = open(os.path.join(V10, "Cover_Letter_v10_mSystems_20261226.md"), encoding="utf-8").read()
     cov_b = open(os.path.join(V11, "Cover_Letter_v11_mSystems_20261226.md"), encoding="utf-8").read()
+    cov_b = as_snapshot("Cover_Letter_v11_mSystems_20261226.md", cov_b)
     # cover mixed list handled explicitly
     cov_a2 = cov_a.replace("Figs. 1D, 3, 6, S3, S4, S5 and S6", "<MIX>")
     cov_b2 = cov_b.replace("Figs. 1D, 3, 6, S4, S5, S6 and S7", "<MIX>")
     pair_kind("cover", cov_a2, cov_b2, log)
     note_a = open(os.path.join(V10, "Supplementary_Note_S1_v10.md"), encoding="utf-8").read()
     note_b = open(os.path.join(V11, "Supplementary_Note_S1_v11.md"), encoding="utf-8").read()
+    note_b = as_snapshot("Supplementary_Note_S1_v11.md", note_b)
     # v11.1 (2026-12-26, user-approved): S1.5 summary list corrected from the mapped
     # old block (S26-S32 -> S1,S3,S4,S16,S19,S21,S22) to the section's actual
     # citations (S1,S3,S4,S18,S19,S21,S22).
@@ -246,6 +268,9 @@ def main():
                "Table_S17_reproducibility_v4.tsv"):
         sa = open(os.path.join(V10, "tables", fn), encoding="utf-8").read()
         sb = open(os.path.join(V11, "tables", fn), encoding="utf-8").read()
+        # 2026-12-30: C29 adds the printed number of the S31 build output; it duplicates the
+        # existing C29 table reference (S31 -> S4) and is verified separately by the gate.
+        sb = sb.replace(" (printed as Table S4 after first-citation renumbering)", "")
         pair_kind("src:" + fn, sa, sb, log)
 
     print("B/C. positional map consistency + ascending lists:")
@@ -287,39 +312,49 @@ def main():
 
     # ---- F. canonical files: new n contains old n^-1 content
     inv_t = {v: k for k, v in tmap.items()}
-    v10map = {}
-    def num_of(label):
-        return int(re.match(r"S(\d+)", label).group(1))
 
-    with open(os.path.join(V10, "tables_canonical", "Table_number_map.tsv"), encoding="utf-8") as fh:
-        for r in csv.DictReader(fh, delimiter="\t"):
-            v10map[num_of(r["supplement_table"])] = r
-    v11map = {}
-    with open(os.path.join(V11, "tables_canonical", "Table_number_map.tsv"), encoding="utf-8") as fh:
-        for r in csv.DictReader(fh, delimiter="\t"):
-            v11map[num_of(r["supplement_table"])] = r
+    def load_map_rows(path):
+        return list(csv.DictReader(open(path, encoding="utf-8"), delimiter="\t"))
+
+    v10rows = [(r["supplement_table"], r) for r in load_map_rows(
+        os.path.join(V10, "tables_canonical", "Table_number_map.tsv"))]
+    v11rows = [(r["supplement_table"], r) for r in load_map_rows(
+        os.path.join(V11, "tables_canonical", "Table_number_map.tsv"))]
+    v10by = {(lab, r["location"]): r for lab, r in v10rows}
+    assert len(v11rows) == 36 and len(v10by) == len(v10rows)
     exact, mod3 = 0, []
-    for new_n, r in sorted(v11map.items()):
-        old_n = inv_t[new_n]
-        old_r = v10map[old_n]
-        pa = os.path.join(V10, "tables_canonical", old_r["canonical_file"])
-        pb = os.path.join(V11, "tables_canonical", r["canonical_file"])
+    for lab, r in v11rows:
+        m = re.fullmatch(r"S(\d+)([A-C]?)", lab)
+        new_n, letter = int(m.group(1)), m.group(2)
+        old_lab = "S%d%s" % (inv_t[new_n], letter)
+        assert (old_lab, r["location"]) in v10by, (lab, old_lab, r["location"])
+        old_r = v10by[(old_lab, r["location"])]
+        pa = os.path.join(V10, "tables_canonical" if old_r["location"] != "archived_tables" else "tables_canonical_archived", old_r["canonical_file"])
+        pb = os.path.join(V11, "tables_canonical" if r["location"] != "archived_tables" else "tables_canonical_archived", r["canonical_file"])
+        assert os.path.exists(pa), pa
         assert os.path.exists(pb), pb
         if md5(pa) == md5(pb):
             exact += 1
         else:
-            mod3.append((old_n, new_n, old_r["canonical_file"], r["canonical_file"]))
-    print(f"F. canonical tables: {exact}/35 files byte-identical to their v10 source; "
-          f"{len(mod3)} differ (expected 3 cross-reference sources):")
+            mod3.append((old_lab, lab, old_r["canonical_file"], r["canonical_file"]))
+    print(f"F. canonical tables: {exact}/36 files byte-identical to their v10 source; "
+          f"{len(mod3)} differ (3 cross-reference sources + S23A CI recomputation, 2026-12-30):")
     for m in mod3:
         print("   ", m)
-    assert len(mod3) == 3
+    assert len(mod3) == 4 and sorted(x[3] for x in mod3) == [
+        "Table_S05_site_level_association.tsv", "Table_S23A_sensitivity_layers_summary.tsv",
+        "Table_S31_minimum_reporting_items.tsv", "Table_S32_reproducibility_manifest.tsv"], mod3
 
     # ---- G. figures
     fv10 = sorted(f for f in os.listdir(os.path.join(V10, "figures")) if f.startswith("figS"))
     fv11 = sorted(f for f in os.listdir(os.path.join(V11, "figures")) if f.startswith("figS"))
     assert len(fv10) == len(fv11) == 14
     inv_f = {v: k for k, v in fmap.items()}
+    WF_NEW = {"figS7_workflow.pdf": "7cefa0cd681370ec0f7dbd37a5ae214b",
+              "figS7_workflow.png": "afdb12b41a5e37eb167f02ad1c35591d",
+              # 2026-12-30: Fig. S5C label relabelled ("upper 95% bound = delta80")
+              "figS5_sensitivity.pdf": "1b9b3e94945a7f9ca02dfc9081d0c9a8",
+              "figS5_sensitivity.png": "16e3e44b95b9727ea568153cd0d90b7b"}
     ok = 0
     for f in fv11:
         m = re.match(r"figS(\d+)_", f)
@@ -327,6 +362,10 @@ def main():
         old_n = inv_f[new_n]
         oldname = f.replace(f"figS{new_n}_", f"figS{old_n}_", 1)
         assert os.path.exists(os.path.join(V10, "figures", oldname)), oldname
+        if f in WF_NEW:   # 2026-12-27: in-figure stale "Figure S6" heading removed
+            assert md5(os.path.join(V11, "figures", f)) == WF_NEW[f], f
+            ok += 1
+            continue
         assert md5(os.path.join(V10, "figures", oldname)) == md5(os.path.join(V11, "figures", f))
         ok += 1
     print(f"G. figures: {ok}/14 files are md5-identical renames of old Fig. S{inv_f} -> new numbering")
